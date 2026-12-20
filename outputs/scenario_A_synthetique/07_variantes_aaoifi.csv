@@ -1,0 +1,5 @@
+variante,libelle,conforme,non_conforme,indetermine
+AAOIFI_SS21,"AAOIFI SS n°21 - capitalisation boursière, 30 % / 30 % / 5 % (variante principale)",201,148,41
+AAOIFI_actifs,"Seuils AAOIFI, dénominateur = total des actifs (décision d'équipe, sensibilité)",164,211,15
+MSCI_FTSE_actifs,"Type MSCI / FTSE - total des actifs, 33,33 % / 33,33 % / 5 % (interprétation d'indice)",192,181,17
+DJIM_SP_cap,"Type DJIM / S&P (depuis 2023) - capitalisation, dette 33 %, pas de critère trésorerie, 5 %",236,109,45

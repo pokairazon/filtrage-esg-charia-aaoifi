@@ -1,0 +1,42 @@
+﻿ticker,company_name,total_actifs,statut_dette,motif_exclusion
+CP,CANADIAN PACIFIC KANSAS CITY LTD/CN,,ligne_de_dette_sans_valeur_exercice,devise_non_usd
+MARPS,MARINE PETROLEUM TRUST,,bilan_non_disponible,depot_absent_des_fsds
+VSECU,VSE CORP,2028578000.0,calculee_somme_bilan,instrument_non_ordinaire
+KRFG,"King Resources Global, Inc.",3924.0,aucune_ligne_de_dette_au_bilan,"actifs_inferieurs_a_1,000,000"
+NOVTU,NOVANTA INC,1807106000.0,calculee_somme_bilan,instrument_non_ordinaire
+TXCP-PB,TEXAS CAPITAL BANCSHARES INC/TX,31540274000.0,calculee_somme_bilan,instrument_non_ordinaire
+ADIA,"Adia Med, Inc.",594826.0,calculee_somme_bilan,"actifs_inferieurs_a_1,000,000"
+IHETW,"iHeartMedia, Inc.",5126003000.0,calculee_somme_bilan,instrument_non_ordinaire
+CUEN,Cuentas Inc.,962000.0,calculee_somme_bilan,"actifs_inferieurs_a_1,000,000"
+BRVO,Bravo Multinational Inc.,111.0,aucune_ligne_de_dette_au_bilan,"actifs_inferieurs_a_1,000,000"
+STME,Stimcell Energetics Inc.,21222.0,aucune_ligne_de_dette_au_bilan,"actifs_inferieurs_a_1,000,000"
+GSTX,Graphene & Solar Technologies Ltd,313046.0,calculee_somme_bilan,"actifs_inferieurs_a_1,000,000"
+PVL,Permianville Royalty Trust,,bilan_non_disponible,depot_absent_des_fsds
+ARRT,"Artisan Consumer Goods, Inc.",9870.0,aucune_ligne_de_dette_au_bilan,"actifs_inferieurs_a_1,000,000"
+EDVA,"Endovia Health Sciences, Inc.",965694.0,calculee_somme_bilan,"actifs_inferieurs_a_1,000,000"
+SKYI,"Sky Century Investment, Inc.",111742.0,calculee_somme_bilan,"actifs_inferieurs_a_1,000,000"
+AHRT-PA,"AH Realty Trust, Inc.",2596510000.0,calculee_somme_bilan,instrument_non_ordinaire
+ODRS,"Outdoor Specialty Products, Inc.",19364.0,calculee_somme_bilan,"actifs_inferieurs_a_1,000,000"
+CAHO,Caro Holdings Inc.,468034.0,calculee_somme_bilan,"actifs_inferieurs_a_1,000,000"
+HSCT,HOOPS SCOUTING USA,76889.0,calculee_somme_bilan,"actifs_inferieurs_a_1,000,000"
+CPLX,Certiplex Corp,128735.0,calculee_somme_bilan,"actifs_inferieurs_a_1,000,000"
+NCRA,"NOCERA, INC.",10111219.0,aucune_ligne_de_dette_au_bilan,dette_indeterminee
+XRXDW,Xerox Holdings Corp,9823000000.0,calculee_somme_bilan,instrument_non_ordinaire
+BURUW,"Nuburu, Inc.",49819239.0,ligne_de_dette_sans_valeur_exercice,instrument_non_ordinaire
+HGASW,Global Gas Corp,55388.0,ligne_de_dette_sans_valeur_exercice,"actifs_inferieurs_a_1,000,000"
+PARAW,"Parabolic Technologies, Inc.",31631514.0,ligne_de_dette_sans_valeur_exercice,instrument_non_ordinaire
+TLSIW,"TriSalus Life Sciences, Inc.",35331000.0,calculee_somme_bilan,instrument_non_ordinaire
+CPTKW,Crown PropTech Acquisitions,5789667.0,aucune_ligne_de_dette_au_bilan,instrument_non_ordinaire
+RAKR,Rainmaker Worldwide Inc.,,bilan_non_disponible,depot_absent_des_fsds
+FBYDW,"Falcon's Beyond Global, Inc.",66702000.0,calculee_somme_bilan,instrument_non_ordinaire
+MGNC,Mag Magna Corp,144297.0,calculee_somme_bilan,"actifs_inferieurs_a_1,000,000"
+LGSP,"LEGEND SPICES, INC.",0.0,aucune_ligne_de_dette_au_bilan,actifs_nuls_ou_absents
+GAFC,Guru App Factory Corp,0.0,aucune_ligne_de_dette_au_bilan,actifs_nuls_ou_absents
+MDCXW,Medicus Pharma Ltd.,10061377.0,calculee_somme_bilan,instrument_non_ordinaire
+NUAIW,"New ERA Energy & Digital, Inc.",14136873.0,ligne_de_dette_sans_valeur_exercice,instrument_non_ordinaire
+VWAVW,"VisionWave Holdings, Inc.",2693013.0,calculee_somme_bilan,instrument_non_ordinaire
+MLCIL,Mount Logan Capital Inc.,1600718000.0,ligne_de_dette_sans_valeur_exercice,instrument_non_ordinaire
+PARK,"Park Dental Partners, Inc.",,bilan_non_disponible,depot_absent_des_fsds
+HCACR,Hall Chadwick Acquisition Corp,208559328.0,aucune_ligne_de_dette_au_bilan,instrument_non_ordinaire
+YSS,York Space Systems Inc.,,bilan_non_disponible,depot_absent_des_fsds
+FGIIU,FG Imperii Acquisition Corp.,163944.0,calculee_somme_bilan,"actifs_inferieurs_a_1,000,000"

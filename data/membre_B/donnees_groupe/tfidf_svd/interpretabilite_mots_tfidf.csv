@@ -1,0 +1,16 @@
+vers_exclue,coef+,vers_non_exclue,coef-
+tobacco,1.48,develop,-1.09
+regulators,1.23,product sales,-0.88
+gaming regulators,1.23,product,-0.88
+loans,1.1,game,-0.85
+gambling,1.09,industrial,-0.82
+consumers,1.07,gamers,-0.82
+credit,1.06,fresh food,-0.81
+commercial,1.04,fresh,-0.81
+adult,1.0,building,-0.79
+adult consumers,1.0,quick,-0.79
+government,0.93,quick service,-0.79
+market,0.89,video,-0.78
+shipments,0.89,video games,-0.78
+credit cards,0.89,delivery,-0.78
+cards,0.89,game purchases,-0.75

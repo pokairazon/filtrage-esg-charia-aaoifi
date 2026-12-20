@@ -1,0 +1,28 @@
+controle,statut,detail
+Textes : filtre de section,OK,section=item_1 : 801/801 passages
+"Textes : clé (cik, section, chunk_id) unique",OK,0 doublons de clé
+Textes : format reconnu,OK,chunks A2 (companies.csv)
+Textes : CIK présents,OK,0 CIK vides
+Textes : CIK uniques,OK,
+Textes : aucun Item 1 vide,OK,0 entreprises sans texte (écartées du filtre sémantique)
+Textes : longueur médiane (mots),OK,"512 mots (passages concaténés, chevauchements compris)"
+Finances : CIK présents,OK,0 CIK vides
+Finances : CIK uniques,OK,
+Finances : colonnes requises,OK,manquantes : []
+Finances : taux de remplissage,OK,"{'debt': 0.979, 'cash_inv': 1.0, 'interest_income': 0.946, 'impure_income_est': 0.0, 'revenue': 0.99, 'shares': 1.0, 'price': 0.941, 'market_cap': 0.941, 'total_assets': 1.0}"
+Finances : aucune valeur négative,OK,0 valeurs < 0
+Finances : capitalisation disponible,OK,"sans capitalisation, seule la base actifs est calculable"
+Embeddings chunks : même nombre de lignes que chunks.csv,OK,801 vecteurs / 801 passages
+Embeddings chunks : dimension,OK,dim=768 (attendu 768 pour intfloat/multilingual-e5-base)
+Embeddings chunks : normés (norme 1),OK,"normes dans [1.0000, 1.0000]"
+Embeddings chunks : aucune valeur manquante,OK,
+"Embeddings chunks : clé (cik, chunk_id) unique",OK,
+Requêtes : 5 catégories attendues,OK,"trouvées : ['alcool', 'armement', 'finance_a_interet', 'jeux_de_hasard', 'tabac']"
+Requêtes : même dimension que les chunks,OK,dimension(s) {768}
+Couverture CIK : finances,OK,"0 CIK de référence absents, 0 CIK inconnus"
+Couverture CIK : chunks embeddés (B),OK,"0 CIK de référence absents, 0 CIK inconnus"
+"Alignement chunks B <-> chunks A (cik, chunk_id)",OK,0 passages de B absents chez A
+Alignement chunks : textes identiques,OK,"100.0% identiques (si < 100 % : B a re-découpé les textes, les embeddings restent valides pour B)"
+Labels : valeurs 0/1,OK,
+Labels : au moins 30 annotations,OK,80 annotations
+Labels : deux classes présentes,OK,"{1: 50, 0: 30}"

@@ -1,0 +1,2 @@
+encoder,n_clusters,noise,silhouette,bertopic_topics,cv_ctfidf,cv_bertopic,ARI_hdbscan,ARI_kmeans,F1_holdout_dummy,F1_holdout_logreg_tfidf,F1_holdout_logreg_emb,F1_holdout_svm_emb
+tfidf_svd,13,0.0,0.962,38,0.944,0.92,0.983,0.977,0.434,0.963,0.917,0.955

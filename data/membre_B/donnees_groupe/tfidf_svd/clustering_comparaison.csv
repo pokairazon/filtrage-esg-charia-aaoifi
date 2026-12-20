@@ -1,0 +1,3 @@
+methode,n_clusters,noise_share,silhouette,davies_bouldin,calinski_harabasz,ARI,NMI
+UMAP5 + HDBSCAN,13,0.0,0.962,0.056,76700.426,0.983,0.987
+PCA50 + K-means (k=13),13,0.0,0.356,1.169,45.906,0.977,0.982

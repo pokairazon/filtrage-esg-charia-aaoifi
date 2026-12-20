@@ -1,0 +1,4 @@
+﻿Encodeur,Dimension,Entrée max.,Taille des chunks,Rôle
+TF-IDF (1-2 grammes) + SVD,100,illimitée,≈ 60 mots,"baseline lexicale, sans réseau de neurones"
+multilingual-e5-base,768,512 tokens,"≈ 200 mots, chevauchement 40",encodeur retenu (préfixes query:/passage:)
+paraphrase-multilingual-MiniLM-L12-v2,384,128 tokens,"≈ 80 mots, chevauchement 15","second encodeur neuronal, plus léger"

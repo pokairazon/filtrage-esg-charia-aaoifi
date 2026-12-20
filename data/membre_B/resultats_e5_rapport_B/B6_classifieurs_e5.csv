@@ -1,0 +1,5 @@
+﻿Modèle,F1 CV imbriquée (100 annotées),F1 hors échantillon (290),Précision,Rappel
+Dummy,"0,51 ± 0,11","0,434","0,406","0,467"
+LR TF-IDF,"0,91 ± 0,05","0,963","0,959","0,967"
+LR embeddings e5,"0,91 ± 0,06","0,979","0,983","0,975"
+SVM embeddings e5,"0,92 ± 0,06","0,983","0,983","0,983"

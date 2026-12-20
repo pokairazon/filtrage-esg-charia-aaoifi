@@ -1,0 +1,36 @@
+Entreprises : 396 ; dépôt trouvé dans les FSDS : 391
+Valeurs candidates retenues : 2129 ; tags écartés pour conflit de valeurs : 0
+
+Taux de remplissage par poste (sur les dépôts trouvés) :
+  total_actifs                  390 / 391  (100%)
+  chiffre_affaires              329 / 391  (84%)
+  tresorerie                    386 / 391  (99%)
+  placements_ct                  72 / 391  (18%)
+  depots_portant_interet         18 / 391  (5%)
+  dette_lt_totale                27 / 391  (7%)
+  dette_lt_noncourante          208 / 391  (53%)
+  dette_lt_courante             152 / 391  (39%)
+  emprunts_ct                    39 / 391  (10%)
+  dette_courante_totale          19 / 391  (5%)
+  billets_tresorerie              3 / 391  (1%)
+  avances_fhlb                    5 / 391  (1%)
+  revenus_interets              158 / 391  (40%)
+  dette_portant_interet         300 / 391  (77%)
+  tresorerie_et_placements      388 / 391  (99%)
+  actions                       388 / 391  (99%)
+
+Source du nombre d'actions : {'bilan_en_circulation': 328, 'bilan_emises_moins_propres': 41, 'bilan_emises': 16, 'absente': 3, 'dei_page_garde': 2, 'moyenne_ponderee_exercice': 1}
+Source de la dette retenue : {'somme_lignes_bilan': 300, 'absente': 91}
+Statut de la dette : {'calculee_somme_bilan': 300, 'aucune_ligne_de_dette_au_bilan': 72, 'ligne_de_dette_sans_valeur_exercice': 19}
+  dette incluant des locations financières regroupées : 43
+  dette vide car AUCUNE ligne de dette au bilan (0 présumé en A4) : 72
+  dépôts où un sous-total de dette a été retiré (double comptage évité) : 2
+  accord tags / somme du bilan (écart < 5 %) : 221 sur 264
+  écart > 25 % entre les deux méthodes (à relire UN PAR UN) : DDT (38%), FFIN (74%), CDE (95%), BUSEP (66%), MLAB (45%), UBSI (53%), EFSI (57%), WTFCN (93%), PAG (65%), TXCP-PB (35%), DKS (100%), OIS (97%), KUST (68%), TNL (38%), CHGG (100%), TKLS (91%), OBMT (65%), GSTX (61%), KPTIQ (58%), MRMD (96%), XYL (27%), SKYI (36%), ALOY (68%), IRLA (100%), DBGI (43%), CAHO (98%), SEI (83%), PSTL (89%), SPRU (32%), VOYG (100%), MEHA (43%), PACS (29%)
+  lignes de dette au bilan SANS valeur pour l'exercice (souvent « — ») : CP: LongTermDebtAndCapitalLeaseObligations;LongTermDebtAndCapitalLeaseObligationsCurrent, WWR: ConvertibleNotesPayableCurrent, MNST: LongTermDebtNoncurrent, CCOI: SecuredLongTermDebt;UnsecuredLongTermDebt, CNET: LongTermDebt, CRVW: NotesPayableCurrent, KKRS: LongTermDebt, IRT: DebtLongtermAndShorttermCombinedAmount, KALA: LongTermDebtCurrent;LongTermDebtNoncurrent, COMP: LinesOfCreditCurrent, ONCO: NotesPayableCurrent, BURUW: ConvertibleNotesPayableCurrent, HGASW: ConvertibleNotesPayableCurrent, PARAW: ConvertibleDebtCurrent, YHC: OtherNotesPayableCurrent, AGXI: ConvertibleNotesPayableCurrent;NotesPayableCurrent, ENHA: NotesPayableCurrent, NUAIW: ConvertibleDebtCurrent;LongTermNotesPayable, MLCIL: DebtLongtermAndShorttermCombinedAmount
+
+Contrôles de cohérence (à relire un par un, ticker (total actifs)) :
+  actifs <= 0 : LGSP (0), GAFC (0)
+  trésorerie > actifs : -
+  dette portant intérêt > actifs : EAF (1,028,789,000), GALT (19,532,000), ADIA (594,826), CYDY (18,047,000), CUEN (962,000), TKLS (3,112,234), GSTX (313,046), KPTIQ (108,416,000), EDVA (965,694), SKYI (111,742), ODRS (19,364), CAHO (468,034), EMBC (1,090,900,000), MGNC (144,297), VWAVW (2,693,013)
+  actifs < 1 million $ (micro-entreprise ou société coquille ?) : KRFG (3,924), ADIA (594,826), CUEN (962,000), BRVO (111), STME (21,222), GSTX (313,046), ARRT (9,870), EDVA (965,694), SKYI (111,742), ODRS (19,364), CAHO (468,034), HSCT (76,889), CPLX (128,735), HGASW (55,388), MGNC (144,297), LGSP (0), GAFC (0), FGIIU (163,944)

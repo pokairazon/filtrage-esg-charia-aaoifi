@@ -1,0 +1,24 @@
+﻿variable,type,unite,tags_candidats_par_priorite,definition
+total_actifs,instant,USD,Assets,"Total des actifs au bilan (dénominateur alternatif des ratios R1, R2)"
+chiffre_affaires,flux,USD,Revenues > RevenueFromContractWithCustomerExcludingAssessedTax > RevenueFromContractWithCustomerIncludingAssessedTax > SalesRevenueNet > SalesRevenueGoodsNet > SalesRevenueServicesNet > RevenuesNetOfInterestExpense > OperatingLeasesIncomeStatementLeaseRevenue > RegulatedAndUnregulatedOperatingRevenue,Chiffre d'affaires de l'exercice (dénominateur de R3)
+tresorerie,instant,USD,CashAndCashEquivalentsAtCarryingValue > CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents > Cash,Trésorerie et équivalents (numérateur de R2)
+placements_ct,instant,USD,ShortTermInvestments > MarketableSecuritiesCurrent > AvailableForSaleSecuritiesDebtSecuritiesCurrent > HeldToMaturitySecuritiesCurrent,"Placements à court terme portant intérêt (numérateur de R2, proxy)"
+depots_portant_interet,instant,USD,InterestBearingDepositsInBanks,"Dépôts portant intérêt auprès de banques (R2, surtout banques)"
+dette_lt_totale,instant,USD,LongTermDebt > LongTermDebtAndCapitalLeaseObligationsIncludingCurrentMaturities > DebtLongtermAndShorttermCombinedAmount > DebtAndCapitalLeaseObligations,"Dette financière à long terme, part courante incluse"
+dette_lt_noncourante,instant,USD,LongTermDebtNoncurrent > LongTermDebtAndCapitalLeaseObligations > LongTermNotesPayable > ConvertibleDebtNoncurrent > ConvertibleNotesPayable > SeniorLongTermNotes > SecuredLongTermDebt > UnsecuredLongTermDebt > OtherLongTermDebtNoncurrent > LongTermLineOfCredit > NotesPayable > LongTermLoansPayable > SubordinatedDebt,Dette long terme hors part courante (si dette_lt_totale absente)
+dette_lt_courante,instant,USD,LongTermDebtCurrent > LongTermDebtAndCapitalLeaseObligationsCurrent > NotesPayableCurrent > ConvertibleNotesPayableCurrent > ConvertibleDebtCurrent > LoansPayableCurrent,Part courante de la dette long terme (si dette_lt_totale absente)
+emprunts_ct,instant,USD,ShortTermBorrowings > LinesOfCreditCurrent > ShortTermBankLoansAndNotesPayable > OtherShortTermBorrowings,Emprunts à court terme (hors part courante de la dette LT)
+dette_courante_totale,instant,USD,DebtCurrent,"Dette courante TOTALE (part courante LT incluse) : utilisée seulement si aucun autre poste courant n'existe, pour ne pas compter deux fois"
+billets_tresorerie,instant,USD,CommercialPaper,Billets de trésorerie
+avances_fhlb,instant,USD,AdvancesFromFederalHomeLoanBanks,Avances de la Federal Home Loan Bank (banques)
+revenus_interets,flux,USD,InvestmentIncomeInterest > InvestmentIncomeInterestAndDividend > InterestAndDividendIncomeOperating > InterestIncomeOperating > InterestIncomeOther > InterestAndOtherIncome,"Revenus d'intérêts (proxy des revenus non permis, R3). InterestAndOtherIncome inclut d'autres produits : surestimation prudente"
+dette_portant_interet,calcul,USD,,"SOMME des lignes de dette de la face du bilan (pre.txt stmt=BS, tags propres compris), exercice clos, consolidée, USD. Inclut les lignes regroupant dette + locations financières ; exclut les locations opérationnelles et les lignes de location seules. Repli : méthode par tags. Vide si rien n'est trouvé (jamais 0 par défaut)"
+dette_par_tags,calcul,USD,,"Méthode de CONTRÔLE : un tag standard par poste (voir dette_lt_*, emprunts_ct...). Peut sous-estimer les bilans à plusieurs lignes de dette"
+dette_inclut_locations,contrôle,,,True si une ligne retenue regroupe dette et locations financières (non séparables)
+dette_zero_presumee,contrôle,,,True si le bilan ne contient aucune ligne de dette (dette vide ici ; règle appliquée en A4)
+tresorerie_et_placements,calcul,USD,,trésorerie + placements CT + dépôts portant intérêt (somme des postes présents)
+actions,instant/flux,shares,EntityCommonStockSharesOutstanding > CommonStockSharesOutstanding > CommonStockSharesIssued - TreasuryStockCommonShares > CommonStockSharesIssued > WeightedAverageNumberOfSharesOutstandingBasic,nombre d'actions ordinaires (somme des classes si déclaré par classe) ; source dans source_actions
+statut_dette,contrôle,,,calculee_somme_bilan / calculee_tags / ligne_de_dette_sans_valeur_exercice / aucune_ligne_de_dette_au_bilan / bilan_non_disponible
+dette_somme_bilan,calcul,USD,,"somme des lignes de dette du bilan, sous-totaux retirés (méthode principale de dette_portant_interet)"
+sous_totaux_retires,contrôle,,,tags de total retirés de la somme car égaux à la somme de leurs composantes (double comptage évité)
+dette_non_recourse,info,USD,,part de la dette portée par des lignes « NonRecourse... » (déjà incluse dans dette_somme_bilan)

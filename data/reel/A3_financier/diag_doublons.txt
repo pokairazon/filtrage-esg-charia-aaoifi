@@ -1,0 +1,211 @@
+
+==========================================================================================
+DDT (DILLARD'S, INC.) | dépôt 0000028917-25-000004 | clôture 20250131
+MÉTHODE 1 (tags standard) :
+   dette_lt_noncourante            321,567,000   <- OtherLongTermDebtNoncurrent
+   => dette_par_tags       = 321,567,000
+MÉTHODE 2 (somme des lignes du bilan) :
+   => dette_somme_bilan    = 521,567,000
+ÉCART = 38%
+TOTAL ACTIFS = 3,531,054,000
+LIGNES DU BILAN liées à la dette (35 lignes au bilan au total) :
+   [  ] DebtSecuritiesHeldToMaturityAmortizedCostAfterAllowanceForCreditLossCurrent        325,675,000
+   [  ] PropertyPlantAndEquipmentAndFinanceLeaseRightOfUseAssetAccumulatedDepreciationAndAmortization      2,774,081,000
+   [  ] PropertyPlantAndEquipmentAndFinanceLeaseRightOfUseAssetAfterAccumulatedDepreciationAndAmortization      1,002,248,000
+   [  ] OperatingLeaseRightOfUseAsset                                          33,562,000
+   [  ] AccountsPayableAndAccruedLiabilitiesCurrent                           795,023,000
+   [  ] OperatingLeaseLiabilityCurrent                                         11,411,000
+   [M2] OtherLongTermDebtNoncurrent                                           321,567,000
+   [  ] OperatingLeaseLiabilityNoncurrent                                      22,345,000
+   [M2] JuniorSubordinatedDebentureOwedToUnconsolidatedSubsidiaryTrustNoncurrent        200,000,000
+
+==========================================================================================
+MLAB (MESA LABORATORIES INC /CO/) | dépôt 0001437749-25-018586 | clôture 20250331
+MÉTHODE 1 (tags standard) :
+   dette_lt_noncourante                      0   <- ConvertibleDebtNoncurrent
+   dette_lt_courante                97,297,000   <- ConvertibleDebtCurrent
+   => dette_par_tags       = 97,297,000
+MÉTHODE 2 (somme des lignes du bilan) :
+   => dette_somme_bilan    = 177,949,000
+ÉCART = 45%
+TOTAL ACTIFS = 433,348,000
+LIGNES DU BILAN liées à la dette (34 lignes au bilan au total) :
+   [  ] AccountsPayableCurrent                                                  5,747,000
+   [M2] SecuredDebtCurrent                                                      3,750,000
+   [M2] ConvertibleDebtCurrent                                                 97,297,000
+   [M2] SecuredLongTermDebt                                                    66,902,000
+   [M2] LineOfCredit                                                           10,000,000
+   [M2] ConvertibleDebtNoncurrent                                                       0
+
+==========================================================================================
+UTL (UNITIL CORP) | dépôt 0001193125-26-042983 | clôture 20251231
+MÉTHODE 1 (tags standard) :
+   dette_lt_noncourante            632,600,000   <- LongTermDebtNoncurrent
+   dette_lt_courante                37,900,000   <- LongTermDebtCurrent
+   emprunts_ct                     255,700,000   <- ShortTermBorrowings
+   => dette_par_tags       = 926,200,000
+MÉTHODE 2 (somme des lignes du bilan) :
+   => dette_somme_bilan    = 2,168,400,000
+ÉCART = 57%
+TOTAL ACTIFS = 2,134,200,000
+LIGNES DU BILAN liées à la dette (51 lignes au bilan au total) :
+   [  ] OperatingLeaseRightOfUseAsset                                           7,000,000
+   [  ] AccountsPayableCurrent                                                 62,900,000
+   [M2] ShortTermBorrowings                                                   255,700,000
+   [M2] LongTermDebtCurrent                                                    37,900,000
+   [  ] OperatingLeaseLiabilityCurrent                                          2,100,000
+   [  ] InterestPayableCurrent                                                  9,400,000
+   [  ] AssetRetirementObligationsNoncurrent                                  153,000,000
+   [  ] OperatingLeaseLiabilityNoncurrent                                       4,900,000
+   [M2] LongTermDebtNoncurrent                                                632,600,000
+   [M2] CapitalizationLongtermDebtAndEquity                                 1,242,200,000
+
+==========================================================================================
+WPC (W. P. Carey Inc.) | dépôt 0001025378-26-000036 | clôture 20251231
+MÉTHODE 1 (tags standard) :
+   dette_lt_totale               8,722,690,000   <- LongTermDebt
+   => dette_par_tags       = 8,722,690,000
+MÉTHODE 2 (somme des lignes du bilan) :
+   => dette_somme_bilan    = 17,445,380,000
+ÉCART = 50%
+TOTAL ACTIFS = 17,990,232,000
+LIGNES DU BILAN liées à la dette (42 lignes au bilan au total) :
+   [  ] RealEstateInvestmentPropertyAtCostRealEstateLeased                 14,451,306,000
+   [  ] NetInvestmentsInDirectFinancingLeasesAndLoansReceivable             1,171,886,000
+   [  ] FiniteLivedIntangibleAssetAcquiredInPlaceLeasesNet                  2,466,199,000
+   [  ] FiniteLivedIntangibleAssetOffMarketLeaseFavorableNet                  668,707,000
+   [M2] SeniorNotes                                                         6,950,261,000
+   [M2] UnsecuredDebt                                                       1,196,366,000
+   [M2] LineOfCredit                                                          435,417,000
+   [M2] SecuredDebt                                                           140,646,000
+   [M2] LongTermDebt                                                        8,722,690,000
+   [  ] AccountsPayableAndAccruedLiabilitiesCurrentAndNoncurrent              670,038,000
+   [  ] BelowMarketLeaseNet                                                   104,055,000
+   [  ] DividendsPayableCurrentAndNoncurrent                                  207,487,000
+
+==========================================================================================
+TNL (Travel & Leisure Co.) | dépôt 0001361658-26-000009 | clôture 20251231
+MÉTHODE 1 (tags standard) :
+   dette_lt_totale               3,474,000,000   <- DebtAndCapitalLeaseObligations
+   => dette_par_tags       = 3,474,000,000
+MÉTHODE 2 (somme des lignes du bilan) :
+   => dette_somme_bilan    = 5,598,000,000
+ÉCART = 38%
+TOTAL ACTIFS = 6,760,000,000
+LIGNES DU BILAN liées à la dette (37 lignes au bilan au total) :
+   [  ] NotesReceivableNet                                                  2,638,000,000
+   [  ] AccountsPayableCurrentAndNoncurrent                                    62,000,000
+   [M2] NonRecourseVacationOwnershipDebtVIE                                 2,124,000,000
+   [M2] DebtAndCapitalLeaseObligations                                      3,474,000,000
+
+==========================================================================================
+KPTIQ (Karyopharm Therapeutics Inc.) | dépôt 0001193125-26-049397 | clôture 20251231
+MÉTHODE 1 (tags standard) :
+   dette_lt_noncourante             94,795,000   <- SecuredLongTermDebt
+   => dette_par_tags       = 94,795,000
+MÉTHODE 2 (somme des lignes du bilan) :
+   => dette_somme_bilan    = 226,895,000
+ÉCART = 58%
+TOTAL ACTIFS = 108,416,000
+LIGNES DU BILAN liées à la dette (41 lignes au bilan au total) :
+   [  ] AvailableForSaleSecuritiesDebtSecuritiesCurrent                         3,204,000
+   [  ] OperatingLeaseRightOfUseAsset                                           4,548,000
+   [  ] AccountsPayableCurrent                                                  4,003,000
+   [M2] ConvertibleSeniorNotesDueTwoThousandTwentyFive                                  0
+   [M2] SecuredDebtCurrent                                                     21,010,000
+   [  ] OperatingLeaseLiabilityCurrent                                            969,000
+   [M2] ConvertibleSeniorNotesDueTwoThousandTwentyNine                         89,973,000
+   [M2] ConvertibleSeniorNotesDueTwoThousandTwentyEight                        21,117,000
+   [M2] SecuredLongTermDebt                                                    94,795,000
+   [  ] DeferredRoyaltyObligationNoncurrent                                    72,338,000
+   [  ] OperatingLeaseLiabilityNoncurrent                                       5,743,000
+
+==========================================================================================
+XYL (Xylem Inc.) | dépôt 0001524472-26-000012 | clôture 20251231
+MÉTHODE 1 (tags standard) :
+   dette_lt_noncourante          1,408,000,000   <- LongTermDebtNoncurrent
+   => dette_par_tags       = 1,408,000,000
+MÉTHODE 2 (somme des lignes du bilan) :
+   => dette_somme_bilan    = 1,942,000,000
+ÉCART = 27%
+TOTAL ACTIFS = 17,634,000,000
+LIGNES DU BILAN liées à la dette (37 lignes au bilan au total) :
+   [  ] AccountsPayableCurrent                                              1,013,000,000
+   [M2] ShortTermDebtAndLongTermDebtCurrentMaturities                         534,000,000
+   [M2] LongTermDebtNoncurrent                                              1,408,000,000
+
+==========================================================================================
+MEHA (Functional Brands Inc.) | dépôt 0001213900-26-035675 | clôture 20251231
+MÉTHODE 1 (tags standard) :
+   dette_lt_courante                   402,650   <- LoansPayableCurrent
+   emprunts_ct                           8,109   <- LinesOfCreditCurrent
+   => dette_par_tags       = 410,759
+MÉTHODE 2 (somme des lignes du bilan) :
+   => dette_somme_bilan    = 716,910
+ÉCART = 43%
+TOTAL ACTIFS = 9,108,302
+LIGNES DU BILAN liées à la dette (43 lignes au bilan au total) :
+   [  ] AccountsPayableAndAccruedLiabilitiesCurrent                             1,554,243
+   [M2] LinesOfCreditCurrent                                                        8,109
+   [  ] GovernmentLoansCurrent                                                      3,595
+   [  ] OperatingLeaseLiabilityCurrent                                            371,272
+   [M2] LoansPayableRelatedPartiesCurrent                                          61,642
+   [M2] LoansPayableCurrent                                                       402,650
+   [  ] OperatingLeaseLiabilityNoncurrent                                       1,435,505
+   [  ] GovernmentLoansNetOfNoncurrentLiabilities                                 136,873
+   [M2] LoanPayablerelatedPartiesNetOfCurrent                                     244,509
+   [M2] ConvertibleDebtNoncurrent                                           (sans valeur)
+
+==========================================================================================
+FUN (Six Flags Entertainment Corporation/NEW) | dépôt 0001999001-26-000048 | clôture 20251231
+MÉTHODE 1 (tags standard) :
+   dette_lt_noncourante          5,166,072,000   <- LongTermDebtNoncurrent
+   dette_lt_courante                15,038,000   <- LongTermDebtCurrent
+   => dette_par_tags       = 5,181,110,000
+MÉTHODE 2 (somme des lignes du bilan) :
+   => dette_somme_bilan    = 10,347,182,000
+ÉCART = 50%
+TOTAL ACTIFS = 7,799,202,000
+LIGNES DU BILAN liées à la dette (45 lignes au bilan au total) :
+   [  ] PropertyPlantAndEquipmentAndFinanceLeaseRightOfUseAssetBeforeAccumulatedDepreciationAndAmortization      7,350,144,000
+   [  ] PropertyPlantAndEquipmentAndFinanceLeaseRightOfUseAssetAccumulatedDepreciationAndAmortization      3,055,385,000
+   [  ] PropertyPlantAndEquipmentAndFinanceLeaseRightOfUseAssetAfterAccumulatedDepreciationAndAmortization      4,294,759,000
+   [  ] OperatingLeaseRightOfUseAsset                                         214,986,000
+   [M2] LongTermDebtCurrent                                                    15,038,000
+   [  ] AccountsPayableCurrent                                                 74,181,000
+   [  ] InterestPayableCurrent                                                 47,413,000
+   [  ] OperatingAndFinanceLeaseLiabilityNoncurrent                           219,290,000
+   [M2] LongTermLineOfCredit                                                  258,386,000
+   [M2] OtherLongTermDebtNoncurrent                                         1,445,809,000
+   [M2] LongTermNotesPayable                                                3,461,877,000
+   [M2] LongTermDebtNoncurrent                                              5,166,072,000
+
+==========================================================================================
+PACS (PACS Group, Inc.) | dépôt 0002001184-26-000005 | clôture 20251231
+MÉTHODE 1 (tags standard) :
+   dette_lt_noncourante            244,803,000   <- OtherLongTermDebtNoncurrent
+   dette_lt_courante                 4,463,000   <- LongTermDebtCurrent
+   emprunts_ct                               0   <- LinesOfCreditCurrent
+   => dette_par_tags       = 249,266,000
+MÉTHODE 2 (somme des lignes du bilan) :
+   => dette_somme_bilan    = 349,266,000
+ÉCART = 29%
+TOTAL ACTIFS = 5,584,034,000
+LIGNES DU BILAN liées à la dette (39 lignes au bilan au total) :
+   [  ] PropertyPlantAndEquipmentAndFinanceLeaseRightOfUseAssetAfterAccumulatedDepreciationAndAmortization      1,201,096,000
+   [  ] OperatingLeaseRightOfUseAsset                                       2,968,176,000
+   [  ] AccountsPayableCurrent                                                192,232,000
+   [  ] OperatingLeaseLiabilityCurrent                                        153,066,000
+   [M2] LongTermDebtCurrent                                                     4,463,000
+   [M2] LinesOfCreditCurrent                                                            0
+   [  ] OperatingLeaseLiabilityNoncurrent                                   2,939,854,000
+   [M2] LongTermLineOfCredit                                                  100,000,000
+   [M2] OtherLongTermDebtNoncurrent                                           244,803,000
+
+==========================================================================================
+ENTREPRISES ABSENTES DES FSDS (5) :
+   MARPS    MARINE PETROLEUM TRUST                        0001193125-25-222224
+   PVL      Permianville Royalty Trust                    0001104659-26-033412
+   RAKR     Rainmaker Worldwide Inc.                      0001493152-26-050246
+   PARK     Park Dental Partners, Inc.                    0001104659-26-034593
+   YSS      York Space Systems Inc.                       0001628280-26-019923

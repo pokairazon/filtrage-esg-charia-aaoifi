@@ -1,0 +1,2 @@
+encoder,dim,n_chunks,ARI_hdbscan,ARI_kmeans,n_clusters,noise,bertopic_topics,bertopic_noise,ARI_bertopic_entreprise,cv_ctfidf,cv_bertopic,F1_holdout_dummy,F1_holdout_logreg_tfidf,F1_holdout_logreg_emb,F1_holdout_svm_emb
+tfidf_svd,100,4019,0.967,0.994,14,0.0,57,0.068,0.746,0.939,0.862,0.488,0.971,0.962,0.963

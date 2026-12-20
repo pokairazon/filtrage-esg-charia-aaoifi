@@ -1,0 +1,5 @@
+source,topics,c_v,c_npmi
+c-TF-IDF clusters entreprises,pipeline,0.939,0.32
+c-TF-IDF clusters entreprises,aleatoire,0.41,-0.357
+BERTopic chunks,pipeline,0.862,0.35
+BERTopic chunks,aleatoire,0.409,-0.375

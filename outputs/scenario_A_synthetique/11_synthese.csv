@@ -1,0 +1,22 @@
+résultat,valeur,statut
+Interfaces A/B/C : erreurs bloquantes,0,vérifié
+[B] ARI HDBSCAN avec E5 (corpus du groupe),"0,972",rapport de B (PC de B)
+[B] F1 hors échantillon LR / SVM sur E5 (100 annotées simulées),"0,979 / 0,983",rapport de B (PC de B)
+[B] F1 CV logreg_emb sur les 80 annotations humaines,0.941 ± 0.041,code de B exécuté ici
+[B] F1 hors échantillon logreg_emb (310),0.953,code de B exécuté ici
+"AUC globale du score z_max (390, vérité)",0.991,"corpus synthétique, vrai modèle E5"
+"Kappa de Fleiss (15 communes, 3 annotateurs)",1.0,annotation humaine réelle
+"F1 CV 5x10, seuil global retenu (80 annotées)",0.947 ± 0.047,"corpus synthétique, annotations réelles"
+"F1 hors échantillon, seuil global retenu (310)",0.908,corpus synthétique
+"Rappel hors échantillon, seuil global retenu (310)",0.967,corpus synthétique
+Filtre financier : conformes / non conformes / indéterminées,201/148/41,SIMULÉ
+Verdicts modifiés capitalisation -> actifs,30.8%,SIMULÉ
+Fusion stricte : précision / rappel / F1,0.957/0.797/0.870,SIMULÉ
+Fusion + relecture des désaccords C/B : précision / rappel / F1,0.963/0.746/0.841,SIMULÉ
+Kappa Q / F,0.107,SIMULÉ
+[RÉEL] Finances A3 : entreprises analysées,355,"réel (FSDS, membre A)"
+[RÉEL] Base actifs : conformes / non conformes / indéterminées,42/174/139,"réel, partiel (R3 souvent non calculable)"
+[RÉEL] Variante principale (capitalisation),non calculable : cours A4.1 attendus,à venir
+[RÉEL] Textes A2 : entreprises / passages,396 / 29396,"réel, validé"
+[RÉEL] Ratios : nos calculs = code A4.2 de A,"écart 0 (sauf 13 dettes, règle à trancher)","réel, vérifié"
+[RÉEL] Filtre sémantique et fusion,calcul E5 à lancer sur le PC (section 10.4),à venir

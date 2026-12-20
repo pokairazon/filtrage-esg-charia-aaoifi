@@ -1,0 +1,6 @@
+type,effectif,dummy,logreg_tfidf,logreg_emb,svm_emb
+exclue,112,54.5,100.0,100.0,100.0
+jeux_video,14,35.7,0.0,0.0,0.0
+mixte_marginale,8,62.5,0.0,12.5,25.0
+mixte_significative,8,25.0,50.0,37.5,50.0
+neutre,148,43.9,2.0,2.0,2.0

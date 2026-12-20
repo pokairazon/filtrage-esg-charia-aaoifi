@@ -1,0 +1,4 @@
+﻿Bruit r,2,4,5,6,8
+UMAP + HDBSCAN,"1,00","0,98","0,68","0,14","0,02"
+PCA + K-means (k connu par silhouette),"1,00","1,00","0,98","0,77","0,08"
+Part de bruit HDBSCAN,0 %,0 %,10 %,24 %,26 %

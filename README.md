@@ -1,2 +1,99 @@
-# filtrage-esg-charia-aaoifi
-Filtrage semantique des activites et conformite financiere AAOIFI n21 
+# Filtrage sémantique et conformité charia (AAOIFI n°21) : projet intégré
+
+> Chaque section du notebook indique son auteur (membre A, B, C ou intégration). Le tableau « Qui a fait quoi »
+> est en tête du notebook et dans `docs/METHODOLOGIE.md`, section 0.
+
+Projet de Machine Learning « Filtrage des entreprises selon leurs activités et leur conformité financière
+à la charia ». Ce dossier **intègre** les travaux des trois membres dans une seule pipeline :
+
+- **Membre A** (données et finance) : Item 1 des 10-K, données FSDS, ratios AAOIFI -> `companies`, `ratios`.
+- **Membre B** (embeddings et non supervisé) : 3 encodeurs comparés (E5 retenu), UMAP, HDBSCAN, baseline PCA + K-means,
+  BERTopic, cohérence, embeddings gaussiens, corpus synthétique interne, classifieur léger (CV imbriquée) et interprétabilité.
+  Son code est intégré **sans modification** dans `src/partie_B/`, ses sorties dans `data/membre_B/`.
+- **Membre C** (filtrage, validation, intégration) : requêtes, similarités, seuils, annotation, kappas, fusion.
+
+> **Ce qui est réel et ce qui est simulé.** Les résultats sur **données réelles** (10-K 2025, SEC) sont : la validation
+> des textes A2 et des finances A3, et les ratios AAOIFI sur la base actifs pour 355 entreprises, vérifiés contre le
+> code de A (section 10.2 du notebook, `outputs/scenario_B_reel/financier/`). Le filtre sémantique réel attend
+> l'encodage E5, à lancer sur le PC (section 10.4) : **aucun chiffre sémantique réel n'est présenté** avant cela.
+> Tous les autres résultats chiffrés portent sur le **corpus synthétique** du groupe (scénario A) : embeddings,
+> clusters et annotations y sont de vrais calculs sur des textes fictifs, et les variables financières brutes sont
+> **simulées**.
+
+## Contenu
+
+| Livrable demandé | Où |
+|---|---|
+| 1. Notebook principal exécutable | `notebooks/projet_principal.ipynb` (déjà exécuté, sorties incluses) |
+| 2. Dossier de données synthétiques | `data/synthetique/` (voir son README) |
+| 3. Module pour les données réelles | `src/esg_charia/pipeline.py` + `run_pipeline.py reel` ; `data/reel/README.md` |
+| 4. Calcul et validation des ratios AAOIFI | `src/esg_charia/aaoifi.py` (formules, variantes, NA, indicateur, tests) |
+| 5. Tableaux de résultats | `outputs/scenario_A_synthetique/*.csv` (simulés), `outputs/scenario_B_reel/financier/*.csv` (réels) |
+| 6. Graphiques d'évaluation | `outputs/scenario_A_synthetique/figures/*.png` |
+| 7. Interprétation | notebook (lectures après chaque étape, section 11) et `docs/METHODOLOGIE.md` |
+| 8. Documentation des étapes et des choix | `docs/METHODOLOGIE.md` |
+
+```
+esg_charia_integre/
+├── run_pipeline.py              # ligne de commande : preparer-synthetique | synthetique | reel-financier | reel
+├── scripts/partie_B_reel.py     # partie B (clusters, topics, classifieurs) sur les données réelles
+├── requirements.txt
+├── src/esg_charia/
+│   ├── config.py                # catégories, variantes AAOIFI, seuils, graines (tous les choix)
+│   ├── io_validation.py         # chargement + contrôles d'interface (CIK, colonnes, alignement)
+│   ├── synthetic.py             # scénario A : finances simulées, annotateurs simulés, export au format A
+│   ├── semantic.py              # requêtes, cosinus, normalisation, seuils, CV, classifieur léger
+│   ├── aaoifi.py                # ratios R1 R2 R3, variantes, données manquantes, ICQ, tests de formules
+│   ├── fusion.py                # règle de décision, situations S1..S8
+│   ├── evaluation.py            # métriques, AUC, bootstrap, Cohen, Fleiss, analyse d'erreurs
+│   ├── plots.py                 # figures
+│   └── pipeline.py              # chaîne complète du scénario B
+├── src/partie_B/                # code du membre B, copié tel quel (embed, cluster, classify, synth, plots)
+├── notebooks/projet_principal.ipynb   (+ _construire_notebook.py qui le régénère)
+├── data/synthetique/            # corpus du groupe, embeddings E5 (C), annotations, finances simulées
+├── data/membre_B/               # toutes les sorties de B (TF-IDF, gaussiens, corpus interne) + tableaux E5 de son rapport
+├── data/reel/                   # données réelles de A : A1 (provisoire), A2 textes, A3 finances
+├── outputs/                     # tableaux et figures produits
+├── docs/METHODOLOGIE.md
+├── tests/test_pipeline.py
+└── contributions/               # travaux d'origine conservés (C) et références (A, B)
+```
+
+## Installation et lancement dans PyCharm
+
+1. **File > Open** : choisir le dossier `esg_charia_integre` dézippé.
+2. **Settings > Project > Python Interpreter > Add Interpreter > Virtualenv** (Python 3.10 à 3.13), ou réutiliser
+   le `.venv` du projet `esg_partie_B` (il contient déjà les paquets).
+3. Onglet **Terminal** de PyCharm (en bas), à la racine du projet :
+   ```
+   pip install -r requirements.txt
+   python tests/test_pipeline.py          # 9 tests, une minute environ
+   ```
+4. Ouvrir `notebooks/projet_principal.ipynb` dans PyCharm et cliquer sur **Run All** (environ 1 minute,
+   rien n'est téléchargé : les embeddings E5 sont déjà fournis).
+5. Version « ligne de commande » du scénario A (même code que le scénario B) :
+   `python run_pipeline.py synthetique`
+
+## Données réelles (scénario B)
+
+Tout ce que A a livré est dans `data/reel/` : textes A2 (`A2_textes/companies.parquet`, 396 entreprises,
+29 396 passages), finances A3 (`A3_financier/`, 355 entreprises), métadonnées A1. Détail : `data/reel/README.md`.
+
+1. **Déjà calculé ici** : `python run_pipeline.py reel-financier` donne les ratios AAOIFI réels sur le total des
+   actifs (`outputs/scenario_B_reel/financier/`), vérifiés contre le script A4.2 de A (écart 0).
+2. **À lancer une fois sur le PC** (calculs lourds, il faut `pip install sentence-transformers umap-learn gensim`) :
+   ```
+   python run_pipeline.py reel --encoder      # encode les passages de A avec E5 (30-60 min), scores, fusion, échantillon à annoter
+   python scripts/partie_B_reel.py            # partie B : UMAP + HDBSCAN, K-means, c-TF-IDF, figure
+   ```
+   Les vecteurs sont sauvegardés dans `data/reel/embeddings_e5/` : les lancements suivants ne ré-encodent rien.
+3. **Annoter** `outputs/scenario_B_reel/complet/annotation/a_annoter_A|B|C.csv` (un fichier par annotateur, 15
+   entreprises communes), consolider en `data/reel/labels.csv` (`cik, label_exclu, categorie`), puis :
+   ```
+   python run_pipeline.py reel --labels data/reel/labels.csv
+   python scripts/partie_B_reel.py --labels data/reel/labels.csv
+   ```
+   Les seuils sont alors appris sur ces annotations et les métriques calculées. Relancer ensuite le notebook :
+   la section 10.4 affiche automatiquement les résultats réels.
+4. **Quand A livre les cours** : ajouter `--cours data/reel/cours_2025-12-31.csv` aux commandes ; la décision passe
+   alors sur la variante principale (capitalisation).

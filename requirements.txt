@@ -1,0 +1,14 @@
+numpy
+pandas>=2.0
+scikit-learn>=1.3
+matplotlib
+pyarrow
+joblib
+jupyter
+nbformat
+# Calculs lourds sur données réelles (sur le PC) : encodage E5 et partie B
+sentence-transformers
+umap-learn
+gensim
+# optionnel : BERTopic sur les passages (python scripts/partie_B_reel.py --bertopic)
+# bertopic

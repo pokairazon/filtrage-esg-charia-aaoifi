@@ -1,0 +1,67 @@
+
+==========================================================================================
+GALT (GALECTIN THERAPEUTICS INC) | dépôt 0001140361-26-012155 | clôture 20251231
+MÉTHODE 1 (tags standard) :
+   => dette_par_tags       = (vide)
+MÉTHODE 2 (somme des lignes du bilan) :
+   => dette_somme_bilan    = 133,735,000
+ÉCART : non calculable
+TOTAL ACTIFS = 19,532,000
+LIGNES DU BILAN liées à la dette (40 lignes au bilan au total) :
+   [  ] AccountsPayableCurrent                                                  3,245,000
+   [M2] ConvertibleNotePayableAndAccruedInterestNetOfDebtDiscountRelatedPartyCurrent                  0
+   [  ] DividendsPayableCurrent                                                    63,000
+   [M2] ConvertibleNotePayableAndAccruedInterestNetOfDebtDiscountRelatedPartyNonCurrent         32,702,000
+   [M2] BorrowingAndAccruedInterestUnderLineOfCreditNetOfDebtDiscountRelatedPartyNoncurrent        101,033,000
+
+==========================================================================================
+CYDY (CytoDyn Inc.) | dépôt 0001558370-25-009617 | clôture 20250531
+MÉTHODE 1 (tags standard) :
+   dette_lt_courante                27,200,000   <- ConvertibleDebtCurrent
+   => dette_par_tags       = 27,200,000
+MÉTHODE 2 (somme des lignes du bilan) :
+   => dette_somme_bilan    = 27,200,000
+ÉCART = 0%
+TOTAL ACTIFS = 18,047,000
+LIGNES DU BILAN liées à la dette (34 lignes au bilan au total) :
+   [  ] AccountsPayableCurrent                                                 14,692,000
+   [  ] AccruedCompensationAndNonFinancingLiabilities                           2,206,000
+   [  ] InterestPayableCurrent                                                 18,151,000
+   [  ] DividendsPayableCurrent                                                 8,269,000
+   [M2] ConvertibleDebtCurrent                                                 27,200,000
+   [  ] OperatingLeaseLiabilityNoncurrent                                               0
+
+==========================================================================================
+TKLS (Trutankless, Inc.) | dépôt 0001477932-26-003397 | clôture 20251231
+MÉTHODE 1 (tags standard) :
+   dette_lt_noncourante                      0   <- LongTermNotesPayable
+   dette_lt_courante                   765,000   <- NotesPayableCurrent
+   => dette_par_tags       = 765,000
+MÉTHODE 2 (somme des lignes du bilan) :
+   => dette_somme_bilan    = 8,722,253
+ÉCART = 91%
+TOTAL ACTIFS = 3,112,234
+LIGNES DU BILAN liées à la dette (45 lignes au bilan au total) :
+   [  ] OperatingLeaseRightOfUseAsset                                             811,599
+   [  ] AccountsPayableAndAccruedLiabilitiesCurrent                             1,466,317
+   [  ] AdvancesPayableRelatedParties                                               7,500
+   [  ] OperatingLeaseLiabilityCurrent                                            211,035
+   [  ] InterestPayableCurrent                                                    453,274
+   [  ] InterestPayableRelatedPartiesCurrent                                      973,888
+   [  ] RoyaltyLiabilitiesPayable                                                 599,997
+   [M2] NotesPayableCurrent                                                       765,000
+   [M2] NotesPayableRelatedPartiesCurrent                                       6,459,753
+   [M2] ConvertibleNotesPayableCurrent                                            747,500
+   [M2] ConvertibleNotesPayableRelatedPartiesCurrent                              750,000
+   [  ] OperatingLeaseLiabilityNoncurrent                                         628,779
+   [M2] LongTermNotesPayable                                                            0
+   [M2] NotesPayablesRelatedPartiesNoncurrent                                           0
+   [M2] ConvertibleLongTermNotesPayable                                                 0
+
+==========================================================================================
+ENTREPRISES ABSENTES DES FSDS (5) :
+   MARPS    MARINE PETROLEUM TRUST                        0001193125-25-222224
+   PVL      Permianville Royalty Trust                    0001104659-26-033412
+   RAKR     Rainmaker Worldwide Inc.                      0001493152-26-050246
+   PARK     Park Dental Partners, Inc.                    0001104659-26-034593
+   YSS      York Space Systems Inc.                       0001628280-26-019923

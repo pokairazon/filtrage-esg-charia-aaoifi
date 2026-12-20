@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-19T23:44:35",
+  "input": "data/item1_entreprises.csv",
+  "tokenizer": "intfloat/multilingual-e5-base",
+  "params": {
+    "TARGET": 200,
+    "OVERLAP": 40,
+    "MIN_TOKENS": 50,
+    "MERGE_MAX": 300,
+    "TABLE_RUN": 3
+  },
+  "exclude_tickers": [
+    "EZBC",
+    "GDLC",
+    "HZEN",
+    "UUP"
+  ],
+  "reviewed_keep": [
+    "AHRT-PA",
+    "IRT",
+    "MARPS",
+    "PSTL",
+    "PVL",
+    "RWTS",
+    "UHT"
+  ],
+  "sections": "",
+  "n_entreprises": 396,
+  "n_chunks": 29396,
+  "versions": {
+    "python": "3.15.3",
+    "pandas": "3.1.2",
+    "pyarrow": "26.0.1",
+    "transformers": "5.27.1"
+  }
+}

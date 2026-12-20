@@ -1,0 +1,10 @@
+controle,statut,detail
+Finances : CIK présents,OK,0 CIK vides
+Finances : CIK uniques,OK,
+Finances A3 : lignes marquées exclues par A,OK,"0 lignes avec motif_exclusion (gardées, signalées)"
+Finances A3 : règle de dette,OK,"{'dette_mesuree': 279, 'zero:aucune_ligne_de_dette_au_bilan': 63, 'indeterminee:ligne_de_dette_sans_valeur_exercice': 13} ; 13 écarts avec dette_finale de A"
+Finances A3 : dépôt trouvé dans les FSDS,OK,0 dépôts absents
+Finances : colonnes requises,OK,manquantes : []
+Finances : taux de remplissage,OK,"{'debt': 0.963, 'cash_inv': 1.0, 'interest_income': 0.411, 'impure_income_est': 0.0, 'revenue': 0.865, 'shares': 0.992, 'price': 0.0, 'market_cap': 0.0, 'total_assets': 1.0}"
+Finances : aucune valeur négative,OK,0 valeurs < 0
+Finances : capitalisation disponible,ALERTE,"sans capitalisation, seule la base actifs est calculable"

@@ -1,0 +1,7 @@
+situation,decision,description,n,part
+S1,CONFORME,aucune activité exclue et ratios conformes,115,0.295
+S2,EXCLUE,"activité exclue détectée, ratios conformes : exclue par le seul filtre sémantique",86,0.221
+S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",69,0.177
+S4,EXCLUE,activité exclue et ratios non conformes : exclue par les deux filtres,79,0.203
+S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",19,0.049
+S6,EXCLUE,"activité exclue détectée, données financières incomplètes",22,0.056

@@ -1,0 +1,27 @@
+Entreprises : 396 (exclues : 4)
+Par section (entreprises avec au moins un passage, nombre de passages) :
+         entreprises  chunks
+section                     
+item_1           396   29396
+Item 1A (Risk Factors) coupé en tête de A2 : 7 entreprises -> FBYDW (78.8 %), CLMB (68.9 %), JSDA (67.3 %), ICE (66.0 %), PHIO (64.5 %), DBGI (59.5 %), EFSI (50.0 %)
+Chunks : 29396
+Chunks par entreprise : {'50%': 58.0, 'min': 4.0, 'max': 378.0}
+Tokens par chunk :
+count    29396.0
+mean       173.9
+std         24.2
+min         50.0
+5%         126.0
+50%        180.0
+95%        199.0
+max        271.0
+Chunks < 50 tokens : 0
+Chunks > 512 tokens (limite du modèle) : 0   (attendu : 0)
+Sections sans aucun chunk : 0
+Textes courts (< 3000 car.) : 1
+Part de texte retirée par le nettoyage : médiane 0.4 %, max 19.8 %
+  LETTRES perdues (indicateur principal) : médiane 0.33 %, max 2.82 %
+  caractères visibles : médiane 0.4 %, max 15.9 %
+  caractères retirés : pages 53201, tableaux 44417, pieds de page 7547, sommaires de tête 1386, titres de fin 131
+Entreprises avec un sommaire de tête retiré : 2, avec un titre de fin retiré : 2
+Chunks (hors 1er) avec chevauchement : 55.2% ; chevauchement médian quand il existe : 29 tokens (0 quand la phrase précédente dépasse 40 tokens : on ne coupe jamais une phrase)

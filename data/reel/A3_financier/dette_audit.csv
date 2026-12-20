@@ -1,0 +1,397 @@
+﻿ticker,company_name,accession,statut_dette,regle_dette,dette_portant_interet,dette_non_recourse,dette_finale,total_actifs,sous_totaux_retires,ticker_cours
+ACU,ACME UNITED CORP,0001193125-26-102079,calculee_somme_bilan,somme_lignes_bilan,12306898.0,,12306898.0,170998209.0,,ACU
+ALCO,"ALICO, INC.",0000003545-25-000140,calculee_somme_bilan,somme_lignes_bilan,85547000.0,,85547000.0,201527000.0,,ALCO
+AFL,AFLAC INC,0001628280-26-011402,calculee_somme_bilan,somme_lignes_bilan,8409000000.0,,8409000000.0,116470000000.0,,AFL
+ADI,ANALOG DEVICES INC,0000006281-25-000153,calculee_somme_bilan,somme_lignes_bilan,8591705000.0,,8591705000.0,47992712000.0,,ADI
+ATROB,ASTRONICS CORP,0000008063-26-000021,calculee_somme_bilan,somme_lignes_bilan,334451000.0,,334451000.0,706678000.0,,ATROB
+ADP,AUTOMATIC DATA PROCESSING INC,0000008670-25-000037,calculee_somme_bilan,somme_lignes_bilan,8744200000.0,,8744200000.0,53369300000.0,,ADP
+DOMH,Dominari Holdings Inc.,0001213900-26-036897,aucune_ligne_de_dette_au_bilan,zero_presume:aucune_ligne_de_dette_au_bilan,,,0.0,112907000.0,,DOMH
+BF-A,BROWN FORMAN CORP,0000014693-25-000062,calculee_somme_bilan,somme_lignes_bilan,2733000000.0,,2733000000.0,8086000000.0,,BF-A
+BRT,BRT Apartments Corp.,0000014846-26-000007,calculee_somme_bilan,somme_lignes_bilan,508266000.0,,508266000.0,709813000.0,,BRT
+CP,CANADIAN PACIFIC KANSAS CITY LTD/CN,0000016875-26-000008,ligne_de_dette_sans_valeur_exercice,zero_presume:ligne_de_dette_sans_valeur_exercice,,,0.0,,,CP
+STZ,"CONSTELLATION BRANDS, INC.",0000016918-25-000022,calculee_somme_bilan,somme_lignes_bilan,11497700000.0,,11497700000.0,21652300000.0,,STZ
+KO,COCA COLA CO,0001628280-26-010047,calculee_somme_bilan,somme_lignes_bilan,45492000000.0,,45492000000.0,104816000000.0,,KO
+CAG,CONAGRA BRANDS INC.,0001558370-25-009180,calculee_somme_bilan,somme_lignes_bilan,8067600000.0,,8067600000.0,20933900000.0,,CAG
+TAP-A,MOLSON COORS BEVERAGE CO,0000024545-26-000006,calculee_somme_bilan,somme_lignes_bilan,6299500000.0,,6299500000.0,22738400000.0,,TAP-A
+CXT,"Crane NXT, Co.",0000025445-26-000009,calculee_somme_bilan,somme_lignes_bilan,1139500000.0,,1139500000.0,3116400000.0,,CXT
+DDT,"DILLARD'S, INC.",0000028917-25-000004,calculee_somme_bilan,somme_lignes_bilan,521567000.0,,521567000.0,3531054000.0,,DDT
+FFIN,FIRST FINANCIAL BANKSHARES INC,0001193125-26-071549,calculee_somme_bilan,somme_lignes_bilan,84636000.0,,84636000.0,15446476000.0,,FFIN
+USB-PS,US BANCORP \DE\,0000036104-26-000011,calculee_somme_bilan,somme_lignes_bilan,77926000000.0,,77926000000.0,692345000000.0,,USB
+FMC,FMC CORP,0000037785-26-000041,calculee_somme_bilan,somme_lignes_bilan,4074900000.0,,4074900000.0,9687200000.0,,FMC
+GIS,GENERAL MILLS INC,0001193125-25-147079,calculee_somme_bilan,somme_lignes_bilan,14878600000.0,,14878600000.0,33071100000.0,,GIS
+GRC,GORMAN RUPP CO,0001193125-26-084820,calculee_somme_bilan,somme_lignes_bilan,307531000.0,,307531000.0,860055000.0,,GRC
+GGG,GRACO INC,0000042888-26-000081,calculee_somme_bilan,somme_lignes_bilan,24696000.0,,24696000.0,3274270000.0,,GGG
+HAS,"HASBRO, INC.",0000046080-26-000011,calculee_somme_bilan,somme_lignes_bilan,3264900000.0,,3264900000.0,5552000000.0,,HAS
+ITW,ILLINOIS TOOL WORKS INC,0000049826-26-000008,calculee_somme_bilan,somme_lignes_bilan,8969000000.0,,8969000000.0,16148000000.0,,ITW
+GAMG,"Global Asset Management Group, Inc.",0001477932-26-002281,calculee_somme_bilan,somme_lignes_bilan,120132.0,,120132.0,10202775.0,,GAMG
+KMT,KENNAMETAL INC,0000055242-25-000068,calculee_somme_bilan,somme_lignes_bilan,597765000.0,,597765000.0,2545412000.0,,KMT
+LZB,LA-Z-BOY INC,0000057131-25-000029,aucune_ligne_de_dette_au_bilan,zero_presume:aucune_ligne_de_dette_au_bilan,,,0.0,1922162000.0,,LZB
+LECO,LINCOLN ELECTRIC HOLDINGS INC,0000059527-26-000006,calculee_somme_bilan,somme_lignes_bilan,1294008000.0,,1294008000.0,3777577000.0,,LECO
+LPX,LOUISIANA-PACIFIC CORP,0000060519-26-000012,calculee_somme_bilan,somme_lignes_bilan,348000000.0,,348000000.0,2627000000.0,,LPX
+MARPS,MARINE PETROLEUM TRUST,0001193125-25-222224,bilan_non_disponible,absente,,,,,,MARPS
+MAT,MATTEL INC /DE/,0001628280-26-010716,calculee_somme_bilan,somme_lignes_bilan,2331675000.0,,2331675000.0,6640382000.0,,MAT
+FIZZ,NATIONAL BEVERAGE CORP,0001437749-25-022007,aucune_ligne_de_dette_au_bilan,zero_presume:aucune_ligne_de_dette_au_bilan,,,0.0,672860000.0,,FIZZ
+NPKI,NPK International Inc.,0000071829-26-000009,calculee_somme_bilan,somme_lignes_bilan,16862000.0,,16862000.0,441758000.0,,NPKI
+ORI,OLD REPUBLIC INTERNATIONAL CORP,0000074260-26-000008,calculee_somme_bilan,somme_lignes_bilan,1589900000.0,,1589900000.0,29862700000.0,,ORI
+PEP,PEPSICO INC,0000077476-26-000007,calculee_somme_bilan,somme_lignes_bilan,49182000000.0,,49182000000.0,107399000000.0,,PEP
+BCO,BRINKS CO,0000078890-26-000010,calculee_somme_bilan,somme_lignes_bilan,4214300000.0,,4214300000.0,7339200000.0,,BCO
+NPK,NATIONAL PRESTO INDUSTRIES INC,0001437749-26-008214,calculee_somme_bilan,somme_lignes_bilan,23624000.0,,23624000.0,500729000.0,,NPK
+RLI,RLI CORP,0001104659-26-018013,calculee_somme_bilan,somme_lignes_bilan,100000000.0,,100000000.0,6161486000.0,,RLI
+ROG,ROGERS CORP,0000084748-26-000007,aucune_ligne_de_dette_au_bilan,zero_presume:aucune_ligne_de_dette_au_bilan,,,0.0,1429900000.0,,ROG
+TRV,"TRAVELERS COMPANIES, INC.",0000086312-26-000065,calculee_somme_bilan,somme_lignes_bilan,9267000000.0,,9267000000.0,143708000000.0,,TRV
+SCI,SERVICE CORP INTERNATIONAL,0001628280-26-007695,calculee_somme_bilan,somme_lignes_bilan,5139817000.0,,5139817000.0,18654512000.0,,SCI
+MLI,MUELLER INDUSTRIES INC,0000089439-26-000008,calculee_somme_bilan,somme_lignes_bilan,0.0,,0.0,3733029000.0,,MLI
+SODI,SOLITRON DEVICES INC,0001437749-25-018346,calculee_somme_bilan,somme_lignes_bilan,3917000.0,,3917000.0,24436000.0,,SODI
+STT-PG,STATE STREET CORP,0000093751-26-000124,calculee_somme_bilan,somme_lignes_bilan,28964000000.0,,28964000000.0,366047000000.0,,STT
+ACNT,ASCENT INDUSTRIES CO.,0000095953-26-000040,calculee_somme_bilan,somme_lignes_bilan,433000.0,,433000.0,111937000.0,,ACNT
+RTX,RTX Corp,0000101829-26-000006,calculee_somme_bilan,somme_lignes_bilan,37904000000.0,,37904000000.0,171079000000.0,,RTX
+VMI,VALMONT INDUSTRIES INC,0000102729-26-000007,calculee_somme_bilan,somme_lignes_bilan,795663000.0,,795663000.0,3369329000.0,,VMI
+VSECU,VSE CORP,0000102752-26-000015,calculee_somme_bilan,somme_lignes_bilan,292804000.0,,292804000.0,2028578000.0,,VSECU
+VECO,VEECO INSTRUMENTS INC,0001104659-26-019711,calculee_somme_bilan,somme_lignes_bilan,226009000.0,,226009000.0,1325795000.0,,VECO
+VFC,V F CORP,0000103379-25-000023,calculee_somme_bilan,somme_lignes_bilan,3978145000.0,,3978145000.0,9377536000.0,,VFC
+VSH,VISHAY INTERTECHNOLOGY INC,0000103730-26-000019,calculee_somme_bilan,somme_lignes_bilan,950893000.0,,950893000.0,4234160000.0,,VSH
+WW,"WW INTERNATIONAL, INC.",0001193125-26-107176,calculee_somme_bilan,somme_lignes_bilan,465466000.0,,465466000.0,946758000.0,,WW
+WMK,WEIS MARKETS INC,0000105418-26-000024,aucune_ligne_de_dette_au_bilan,zero_presume:aucune_ligne_de_dette_au_bilan,,,0.0,2027359000.0,,WMK
+CDE,"Coeur Mining, Inc.",0000215466-26-000004,calculee_somme_bilan,somme_lignes_bilan,340533000.0,,340533000.0,4695682000.0,,CDE
+ITT,ITT INC.,0000216228-26-000012,calculee_somme_bilan,somme_lignes_bilan,782800000.0,,782800000.0,6310400000.0,,ITT
+GWW,"W.W. GRAINGER, INC.",0000277135-26-000011,calculee_somme_bilan,somme_lignes_bilan,2488000000.0,,2488000000.0,8962000000.0,,GWW
+CSX,CSX CORP,0000277948-26-000006,calculee_somme_bilan,somme_lignes_bilan,18873000000.0,,18873000000.0,43682000000.0,,CSX
+BUSEP,FIRST BUSEY CORP /NV/,0000314489-26-000013,calculee_somme_bilan,somme_lignes_bilan,290529000.0,,290529000.0,18104736000.0,,BUSE
+COKE,"Coca-Cola Consolidated, Inc.",0001628280-26-009057,calculee_somme_bilan,somme_lignes_bilan,2786009000.0,,2786009000.0,4302998000.0,,COKE
+WSM,WILLIAMS SONOMA INC,0001628280-25-015037,aucune_ligne_de_dette_au_bilan,zero_presume:aucune_ligne_de_dette_au_bilan,,,0.0,5301607000.0,,WSM
+RJF,RAYMOND JAMES FINANCIAL INC,0000720005-25-000093,calculee_somme_bilan,somme_lignes_bilan,4220000000.0,,4220000000.0,88230000000.0,,RJF
+CULP,CULP INC,0000950170-25-095233,calculee_somme_bilan,somme_lignes_bilan,12714000.0,,12714000.0,123370000.0,,CULP
+MLAB,MESA LABORATORIES INC /CO/,0001437749-25-018586,calculee_somme_bilan,somme_lignes_bilan,177949000.0,,177949000.0,433348000.0,,MLAB
+BCHT,Birchtech Corp.,0001477932-26-001835,aucune_ligne_de_dette_au_bilan,zero_presume:aucune_ligne_de_dette_au_bilan,,,0.0,9237718.0,,BCHT
+UBSI,UNITED BANKSHARES INC/WV,0001193125-26-081470,calculee_somme_bilan,somme_lignes_bilan,531817000.0,,531817000.0,33660281000.0,,UBSI
+UNH,UNITEDHEALTH GROUP INC,0000731766-26-000062,calculee_somme_bilan,somme_lignes_bilan,78389000000.0,,78389000000.0,309581000000.0,,UNH
+CAC,CAMDEN NATIONAL CORP,0000750686-26-000010,calculee_somme_bilan,somme_lignes_bilan,644295000.0,,644295000.0,6974584000.0,,CAC
+UTL,UNITIL CORP,0001193125-26-042983,calculee_somme_bilan,somme_lignes_bilan,926200000.0,,926200000.0,2134200000.0,,UTL
+CFG-PI,CITIZENS FINANCIAL GROUP INC/RI,0000759944-26-000028,calculee_somme_bilan,somme_lignes_bilan,11282000000.0,,11282000000.0,226351000000.0,,CFG
+LYTS,LSI INDUSTRIES INC,0001437749-25-028862,calculee_somme_bilan,somme_lignes_bilan,48557000.0,,48557000.0,396362000.0,,LYTS
+MO,"ALTRIA GROUP, INC.",0000764180-26-000017,calculee_somme_bilan,somme_lignes_bilan,25709000000.0,,25709000000.0,35017000000.0,,MO
+DOC,"HEALTHPEAK PROPERTIES, INC.",0001628280-26-005044,calculee_somme_bilan,somme_lignes_bilan,9847894000.0,,9847894000.0,20336018000.0,,DOC
+ABM,ABM INDUSTRIES INC /DE/,0000771497-25-000031,calculee_somme_bilan,somme_lignes_bilan,1566500000.0,,1566500000.0,5269500000.0,,ABM
+ACRG,"American Clean Resources Group, Inc.",0001213900-26-037525,calculee_somme_bilan,somme_lignes_bilan,105000.0,,105000.0,3948492.0,,ACRG
+KRFG,"King Resources Global, Inc.",0001683168-25-005108,aucune_ligne_de_dette_au_bilan,zero_presume:aucune_ligne_de_dette_au_bilan,,,0.0,3924.0,,KRFG
+DLHC,DLH Holdings Corp.,0000785557-25-000159,calculee_somme_bilan,somme_lignes_bilan,128033000.0,,128033000.0,290663000.0,,DLHC
+MSFT,MICROSOFT CORP,0000950170-25-100235,calculee_somme_bilan,somme_lignes_bilan,43151000000.0,,43151000000.0,619003000000.0,,MSFT
+PAMT,PAMT CORP,0001437749-26-007960,calculee_somme_bilan,somme_lignes_bilan,333869000.0,,333869000.0,697912000.0,,PAMT
+UHT,UNIVERSAL HEALTH REALTY INCOME TRUST,0001193125-26-071594,calculee_somme_bilan,somme_lignes_bilan,374635000.0,,374635000.0,564907000.0,,UHT
+MHO,"M/I HOMES, INC.",0000799292-26-000006,calculee_somme_bilan,somme_lignes_bilan,973156000.0,,973156000.0,4777125000.0,,MHO
+AIFF,"FIREFLY NEUROSCIENCE, INC.",0001437749-26-010500,calculee_somme_bilan,somme_lignes_bilan,0.0,,0.0,10477000.0,,AIFF
+KALU,KAISER ALUMINUM CORP,0001193125-26-059575,calculee_somme_bilan,somme_lignes_bilan,1059600000.0,,1059600000.0,2564800000.0,,KALU
+JCI,Johnson Controls International plc,0000833444-25-000097,calculee_somme_bilan,somme_lignes_bilan,9880000000.0,,9880000000.0,37939000000.0,,JCI
+POWI,POWER INTEGRATIONS INC,0000833640-26-000037,aucune_ligne_de_dette_au_bilan,zero_presume:aucune_ligne_de_dette_au_bilan,,,0.0,772207000.0,,POWI
+CASK,"SEMPREON, INC",0000835011-26-000031,calculee_somme_bilan,somme_lignes_bilan,252318000.0,,252318000.0,1235864000.0,,CASK
+WWR,"WESTWATER RESOURCES, INC.",0001104659-26-032111,ligne_de_dette_sans_valeur_exercice,zero_presume:ligne_de_dette_sans_valeur_exercice,,,0.0,194533000.0,,WWR
+DCOM-P,"Dime Commercial Bancshares, Inc. /NY/",0000846617-26-000013,calculee_somme_bilan,somme_lignes_bilan,780503000.0,,780503000.0,15341631000.0,,DCOM
+BHE,BENCHMARK ELECTRONICS INC,0001193125-26-064849,calculee_somme_bilan,somme_lignes_bilan,210576000.0,,210576000.0,2071715000.0,,BHE
+MNST,Monster Beverage Corp,0001104659-26-020831,ligne_de_dette_sans_valeur_exercice,zero_presume:ligne_de_dette_sans_valeur_exercice,,,0.0,9988945000.0,,MNST
+ESE,ESCO TECHNOLOGIES INC,0001104659-25-117276,calculee_somme_bilan,somme_lignes_bilan,186000000.0,,186000000.0,2410388000.0,,ESE
+GBCI,"GLACIER BANCORP, INC.",0000868671-26-000023,calculee_somme_bilan,somme_lignes_bilan,678965000.0,,678965000.0,31978063000.0,,GBCI
+IONS,IONIS PHARMACEUTICALS INC,0000874015-26-000115,calculee_somme_bilan,somme_lignes_bilan,431948000.0,,431948000.0,3523836000.0,,IONS
+STRL,"STERLING INFRASTRUCTURE, INC.",0000874238-26-000024,calculee_somme_bilan,somme_lignes_bilan,291049000.0,,291049000.0,2633831000.0,,STRL
+MNRO,"MONRO, INC.",0001562762-25-000146,calculee_somme_bilan,somme_lignes_bilan,100989000.0,,100989000.0,1641823000.0,,MNRO
+INCY,INCYTE CORP,0000879169-26-000010,aucune_ligne_de_dette_au_bilan,zero_presume:aucune_ligne_de_dette_au_bilan,,,0.0,6957973000.0,,INCY
+EFSI,EAGLE FINANCIAL SERVICES INC,0000880641-26-000004,calculee_somme_bilan,somme_lignes_bilan,69579000.0,,69579000.0,1888626000.0,,EFSI
+PRSU,"Pursuit Attractions & Hospitality, Inc.",0001193125-26-071582,calculee_somme_bilan,somme_lignes_bilan,155020000.0,,155020000.0,965425000.0,,PRSU
+OFIX,Orthofix Medical Inc.,0001193125-26-065189,calculee_somme_bilan,somme_lignes_bilan,157391000.0,,157391000.0,850647000.0,,OFIX
+VCEL,Vericel Corp,0001628280-26-012013,aucune_ligne_de_dette_au_bilan,zero_presume:aucune_ligne_de_dette_au_bilan,,,0.0,487969000.0,,VCEL
+CENTA,CENTRAL GARDEN & PET CO,0000887733-25-000041,calculee_somme_bilan,somme_lignes_bilan,1191703000.0,,1191703000.0,3625643000.0,,CENTA
+PTEN,PATTERSON UTI ENERGY INC,0000889900-26-000013,calculee_somme_bilan,somme_lignes_bilan,1221038000.0,,1221038000.0,5570466000.0,,PTEN
+ENVB,"Enveric Biosciences, Inc.",0001493152-26-013294,aucune_ligne_de_dette_au_bilan,zero_presume:aucune_ligne_de_dette_au_bilan,,,0.0,5095941.0,,ENVB
+MTCH,"Match Group, Inc.",0000891103-26-000025,calculee_somme_bilan,somme_lignes_bilan,3972679000.0,,3972679000.0,4460811000.0,,MTCH
+FLL,FULL HOUSE RESORTS INC,0000891482-26-000007,calculee_somme_bilan,somme_lignes_bilan,473646000.0,,473646000.0,649809000.0,,FLL
+EXE,EXPAND ENERGY Corp,0000895126-26-000011,calculee_somme_bilan,somme_lignes_bilan,5009000000.0,,5009000000.0,28287000000.0,,EXE
+ELS,EQUITY LIFESTYLE PROPERTIES INC,0001628280-26-008722,calculee_somme_bilan,somme_lignes_bilan,3321613000.0,,3321613000.0,5745393000.0,,ELS
+MNKD,MANNKIND CORP,0001193125-26-073516,calculee_somme_bilan,somme_lignes_bilan,354641000.0,,354641000.0,792182000.0,,MNKD
+BYD,BOYD GAMING CORP,0001437749-26-004908,calculee_somme_bilan,somme_lignes_bilan,2045569000.0,,2045569000.0,6574690000.0,,BYD
+MCRI,MONARCH CASINO & RESORT INC,0001104659-26-018717,aucune_ligne_de_dette_au_bilan,zero_presume:aucune_ligne_de_dette_au_bilan,,,0.0,712849000.0,,MCRI
+CNTY,CENTURY CASINOS INC /CO/,0000911147-26-000009,calculee_somme_bilan,somme_lignes_bilan,328931000.0,,328931000.0,1147271000.0,,CNTY
+PENN,"PENN Entertainment, Inc.",0000921738-26-000008,calculee_somme_bilan,somme_lignes_bilan,2887100000.0,,2887100000.0,14268500000.0,,PENN
+PPLC,PPL Corp,0000922224-26-000008,calculee_somme_bilan,somme_lignes_bilan,19350000000.0,,19350000000.0,45244000000.0,,PPLC
+GBX,GREENBRIER COMPANIES INC,0001193125-25-253612,calculee_somme_bilan,somme_lignes_bilan,1750900000.0,,1750900000.0,4360600000.0,,GBX
+CWCO,Consolidated Water Co. Ltd.,0001104659-26-028587,calculee_somme_bilan,somme_lignes_bilan,73503.0,,73503.0,257565345.0,,CWCO
+RWTS,REDWOOD TRUST INC,0000930236-26-000007,calculee_somme_bilan,somme_lignes_bilan,22291413000.0,,22291413000.0,23701114000.0,,RWTS
+EAF,GRAFTECH INTERNATIONAL LTD,0000931148-26-000017,calculee_somme_bilan,somme_lignes_bilan,1094706000.0,,1094706000.0,1028789000.0,,EAF
+LMT,LOCKHEED MARTIN CORP,0001628280-26-004195,calculee_somme_bilan,somme_lignes_bilan,21700000000.0,,21700000000.0,59840000000.0,,LMT
+CLMB,"Climb Global Solutions, Inc.",0001437749-26-006072,calculee_somme_bilan,somme_lignes_bilan,191000.0,,191000.0,460233000.0,,CLMB
+RVP,RETRACTABLE TECHNOLOGIES INC,0001104659-26-036053,calculee_somme_bilan,somme_lignes_bilan,895645.0,,895645.0,142630289.0,,RVP
+SAM,BOSTON BEER CO INC,0001193125-26-067467,aucune_ligne_de_dette_au_bilan,zero_presume:aucune_ligne_de_dette_au_bilan,,,0.0,1193595000.0,,SAM
+WAT,WATERS CORP /DE/,0001193125-26-062604,calculee_somme_bilan,somme_lignes_bilan,1407445000.0,,1407445000.0,5076550000.0,,WAT
+GEOS,GEOSPACE TECHNOLOGIES CORP,0001437749-25-036009,aucune_ligne_de_dette_au_bilan,zero_presume:aucune_ligne_de_dette_au_bilan,,,0.0,153037000.0,,GEOS
+KVHI,KVH INDUSTRIES INC \DE\,0001007587-26-000004,aucune_ligne_de_dette_au_bilan,zero_presume:aucune_ligne_de_dette_au_bilan,,,0.0,151500000.0,,KVHI
+TTEC,"TTEC Holdings, Inc.",0001104659-26-020532,calculee_somme_bilan,somme_lignes_bilan,905000000.0,,905000000.0,1499082000.0,,TTEC
+STRA,"Strategic Education, Inc.",0001013934-26-000006,aucune_ligne_de_dette_au_bilan,zero_presume:aucune_ligne_de_dette_au_bilan,,,0.0,2038540000.0,,STRA
+OPCH,"Option Care Health, Inc.",0001014739-26-000008,calculee_somme_bilan,somme_lignes_bilan,1160832000.0,,1160832000.0,3455769000.0,,OPCH
+WTFCN,WINTRUST FINANCIAL CORP,0001015328-26-000007,calculee_somme_bilan,somme_lignes_bilan,4481477000.0,,4481477000.0,71142046000.0,,WTFC
+PAG,"PENSKE AUTOMOTIVE GROUP, INC.",0001628280-26-012830,calculee_somme_bilan,somme_lignes_bilan,6259800000.0,,6259800000.0,17597700000.0,,PAG
+DXPE,DXP ENTERPRISES INC,0001628280-26-012382,calculee_somme_bilan,somme_lignes_bilan,827056000.0,,827056000.0,1685155000.0,,DXPE
+NUS,"NU SKIN ENTERPRISES, INC.",0001140361-26-005130,calculee_somme_bilan,somme_lignes_bilan,224187000.0,,224187000.0,1405313000.0,,NUS
+STLD,STEEL DYNAMICS INC,0001104659-26-021395,calculee_somme_bilan,somme_lignes_bilan,4211163000.0,,4211163000.0,16419780000.0,,STLD
+WPC,W. P. Carey Inc.,0001025378-26-000036,calculee_somme_bilan,somme_lignes_bilan,8722690000.0,,8722690000.0,17990232000.0,LongTermDebt,WPC
+KRC,KILROY REALTY CORP,0001628280-26-007051,calculee_somme_bilan,somme_lignes_bilan,4589459000.0,,4589459000.0,10915076000.0,,KRC
+ALV,AUTOLIV INC,0001193125-26-058162,calculee_somme_bilan,somme_lignes_bilan,2153000000.0,,2153000000.0,8644000000.0,,ALV
+ISRG,INTUITIVE SURGICAL INC,0001035267-26-000010,aucune_ligne_de_dette_au_bilan,zero_presume:aucune_ligne_de_dette_au_bilan,,,0.0,20458700000.0,,ISRG
+RL,RALPH LAUREN CORP,0001037038-25-000011,calculee_somme_bilan,somme_lignes_bilan,1142600000.0,,1142600000.0,7047300000.0,,RL
+RMTI,"ROCKWELL MEDICAL, INC.",0001628280-26-021186,calculee_somme_bilan,somme_lignes_bilan,9090000.0,,9090000.0,57145000.0,,RMTI
+NHC,NATIONAL HEALTHCARE CORP,0001437749-26-005910,calculee_somme_bilan,somme_lignes_bilan,40000000.0,,40000000.0,1526419000.0,,NHC
+DMC,DEL MONTE CORP,0001047340-26-000015,calculee_somme_bilan,somme_lignes_bilan,177700000.0,,177700000.0,3059000000.0,,DMC
+MAR,MARRIOTT INTERNATIONAL INC /MD/,0001048286-26-000007,calculee_somme_bilan,somme_lignes_bilan,16204000000.0,,16204000000.0,27540000000.0,,MAR
+INO,"INOVIO PHARMACEUTICALS, INC.",0001055726-26-000008,aucune_ligne_de_dette_au_bilan,zero_presume:aucune_ligne_de_dette_au_bilan,,,0.0,74310035.0,,INO
+MTEX,MANNATECH INC,0001437749-26-012430,calculee_somme_bilan,somme_lignes_bilan,2750000.0,,2750000.0,29993000.0,,MTEX
+AXON,"AXON ENTERPRISE, INC.",0001628280-26-011360,calculee_somme_bilan,somme_lignes_bilan,1810722000.0,,1810722000.0,7000313000.0,,AXON
+KTOS,"KRATOS DEFENSE & SECURITY SOLUTIONS, INC.",0001069258-26-000013,calculee_somme_bilan,somme_lignes_bilan,0.0,,0.0,2467200000.0,,KTOS
+CNC,CENTENE CORP,0001071739-26-000049,calculee_somme_bilan,somme_lignes_bilan,17401000000.0,,17401000000.0,76747000000.0,,CNC
+NOVTU,NOVANTA INC,0001193125-26-064230,calculee_somme_bilan,somme_lignes_bilan,250829000.0,,250829000.0,1807106000.0,,NOVTU
+TXCP-PB,TEXAS CAPITAL BANCSHARES INC/TX,0001077428-26-000010,calculee_somme_bilan,somme_lignes_bilan,950575000.0,,950575000.0,31540274000.0,,TXCP-PB
+HOFT,HOOKER FURNISHINGS Corp,0001185185-25-000321,calculee_somme_bilan,somme_lignes_bilan,21717000.0,,21717000.0,313942000.0,,HOFT
+JSDA,JONES SODA CO.,0001493152-26-014195,calculee_somme_bilan,somme_lignes_bilan,3022000.0,,3022000.0,15230000.0,,JSDA
+DKS,"DICK'S SPORTING GOODS, INC.",0001089063-25-000012,calculee_somme_bilan,somme_lignes_bilan,1484217000.0,,1484217000.0,10458694000.0,,DKS
+UPS,UNITED PARCEL SERVICE INC,0001628280-26-008432,calculee_somme_bilan,somme_lignes_bilan,24127000000.0,,24127000000.0,73090000000.0,,UPS
+SWBI,"SMITH & WESSON BRANDS, INC.",0000950170-25-088157,calculee_somme_bilan,somme_lignes_bilan,79096000.0,,79096000.0,559612000.0,,SWBI
+TDY,TELEDYNE TECHNOLOGIES INC,0001094285-26-000017,calculee_somme_bilan,somme_lignes_bilan,2475400000.0,,2475400000.0,15285300000.0,,TDY
+MDLZ,"Mondelez International, Inc.",0001628280-26-005345,calculee_somme_bilan,somme_lignes_bilan,21205000000.0,,21205000000.0,71487000000.0,,MDLZ
+QLYS,"QUALYS, INC.",0001107843-26-000008,aucune_ligne_de_dette_au_bilan,zero_presume:aucune_ligne_de_dette_au_bilan,,,0.0,1095081000.0,,QLYS
+VC,VISTEON CORP,0001111335-26-000006,calculee_somme_bilan,somme_lignes_bilan,301000000.0,,301000000.0,3386000000.0,,VC
+IPGP,IPG PHOTONICS CORP,0001111928-26-000040,aucune_ligne_de_dette_au_bilan,zero_presume:aucune_ligne_de_dette_au_bilan,,,0.0,2424280000.0,,IPGP
+TROW,PRICE T ROWE GROUP INC,0001628280-26-008002,aucune_ligne_de_dette_au_bilan,zero_presume:aucune_ligne_de_dette_au_bilan,,,0.0,14341800000.0,,TROW
+BBW,BUILD-A-BEAR WORKSHOP INC,0001437749-25-012234,aucune_ligne_de_dette_au_bilan,zero_presume:aucune_ligne_de_dette_au_bilan,,,0.0,289956000.0,,BBW
+PI,IMPINJ INC,0001193125-26-042813,calculee_somme_bilan,somme_lignes_bilan,280886000.0,,280886000.0,545186000.0,,PI
+OIS,"OIL STATES INTERNATIONAL, INC",0001121484-26-000007,calculee_somme_bilan,somme_lignes_bilan,55040000.0,,55040000.0,883431000.0,,OIS
+GALT,GALECTIN THERAPEUTICS INC,0001140361-26-012155,calculee_somme_bilan,somme_lignes_bilan,133735000.0,,133735000.0,19532000.0,,GALT
+WTW,WILLIS TOWERS WATSON PLC,0001193125-26-069307,calculee_somme_bilan,somme_lignes_bilan,6306000000.0,,6306000000.0,29530000000.0,,WTW
+CCOI,"COGENT COMMUNICATIONS HOLDINGS, INC.",0001104659-26-017968,ligne_de_dette_sans_valeur_exercice,zero_presume:ligne_de_dette_sans_valeur_exercice,,,0.0,3099784000.0,,CCOI
+JBLU,JETBLUE AIRWAYS CORP,0001158463-26-000007,calculee_somme_bilan,somme_lignes_bilan,8498000000.0,,8498000000.0,16570000000.0,,JBLU
+ADIA,"Adia Med, Inc.",0001683168-26-002531,calculee_somme_bilan,somme_lignes_bilan,600000.0,,600000.0,594826.0,,ADIA
+RRGB,RED ROBIN GOURMET BURGERS INC,0001628280-26-011733,calculee_somme_bilan,somme_lignes_bilan,164741000.0,,164741000.0,563527000.0,,RRGB
+DMLP,"DORCHESTER MINERALS, L.P.",0001437749-26-005376,aucune_ligne_de_dette_au_bilan,zero_presume:aucune_ligne_de_dette_au_bilan,,,0.0,309554000.0,,DMLP
+CYDY,CytoDyn Inc.,0001558370-25-009617,calculee_somme_bilan,somme_lignes_bilan,27200000.0,,27200000.0,18047000.0,,CYDY
+SONM,"DNA X, Inc.",0001493152-26-016659,calculee_somme_bilan,somme_lignes_bilan,5065000.0,,5065000.0,43898000.0,,SONM
+MXCT,"MAXCYTE, INC.",0001104659-26-034557,aucune_ligne_de_dette_au_bilan,zero_presume:aucune_ligne_de_dette_au_bilan,,,0.0,202507000.0,,MXCT
+MORN,"Morningstar, Inc.",0001289419-26-000013,calculee_somme_bilan,somme_lignes_bilan,1072600000.0,,1072600000.0,3590200000.0,,MORN
+TPB,"Turning Point Brands, Inc.",0001437749-26-006405,calculee_somme_bilan,somme_lignes_bilan,293625000.0,,293625000.0,763750000.0,,TPB
+EXLS,"ExlService Holdings, Inc.",0001297989-26-000008,calculee_somme_bilan,somme_lignes_bilan,298598000.0,,298598000.0,1702235000.0,,EXLS
+DLB,"Dolby Laboratories, Inc.",0001308547-25-000007,aucune_ligne_de_dette_au_bilan,zero_presume:aucune_ligne_de_dette_au_bilan,,,0.0,3227760000.0,,DLB
+GPRE,Green Plains Inc.,0001309402-26-000019,calculee_somme_bilan,somme_lignes_bilan,399500000.0,,399500000.0,1578396000.0,,GPRE
+BLDR,"Builders FirstSource, Inc.",0001193125-26-054643,calculee_somme_bilan,somme_lignes_bilan,4441367000.0,,4441367000.0,11237530000.0,,BLDR
+PEN,Penumbra Inc,0001321732-26-000007,aucune_ligne_de_dette_au_bilan,zero_presume:aucune_ligne_de_dette_au_bilan,,,0.0,1826519000.0,,PEN
+GME,GameStop Corp.,0001628280-25-014731,calculee_somme_bilan,somme_lignes_bilan,16900000.0,,16900000.0,5875400000.0,,GME
+BCC,BOISE CASCADE Co,0001328581-26-000006,calculee_somme_bilan,somme_lignes_bilan,445405000.0,,445405000.0,3241943000.0,,BCC
+ACR-PD,ACRES Commercial Realty Corp.,0001193125-26-098916,calculee_somme_bilan,somme_lignes_bilan,1544938000.0,,1544938000.0,2162364000.0,,ACR
+CROX,"Crocs, Inc.",0001334036-26-000006,calculee_somme_bilan,somme_lignes_bilan,1230885000.0,,1230885000.0,4174750000.0,,CROX
+STUB,"StubHub Holdings, Inc.",0001628280-26-014844,calculee_somme_bilan,somme_lignes_bilan,1506957000.0,,1506957000.0,5054053000.0,,STUB
+KUST,"KUSTOM ENTERTAINMENT, INC.",0001493152-26-016236,calculee_somme_bilan,somme_lignes_bilan,1245477.0,,1245477.0,19328527.0,,KUST
+XXII,"22nd Century Group, Inc.",0001104659-26-034814,calculee_somme_bilan,somme_lignes_bilan,504000.0,,504000.0,27023000.0,,XXII
+MWA,"Mueller Water Products, Inc.",0001350593-25-000066,calculee_somme_bilan,somme_lignes_bilan,451600000.0,,451600000.0,1838900000.0,,MWA
+TNL,Travel & Leisure Co.,0001361658-26-000009,calculee_somme_bilan,somme_lignes_bilan,5598000000.0,2124000000.0,5598000000.0,6760000000.0,,TNL
+CHGG,"CHEGG, INC",0001364954-26-000021,calculee_somme_bilan,somme_lignes_bilan,53765000.0,,53765000.0,278014000.0,,CHGG
+SNOA,"Sonoma Pharmaceuticals, Inc.",0001683168-25-004546,calculee_somme_bilan,somme_lignes_bilan,220000.0,,220000.0,13693000.0,,SNOA
+OC,Owens Corning,0001370946-26-000067,calculee_somme_bilan,somme_lignes_bilan,5172000000.0,,5172000000.0,12980000000.0,,OC
+III,Information Services Group Inc.,0001104659-26-024573,calculee_somme_bilan,somme_lignes_bilan,59175000.0,,59175000.0,211001000.0,,III
+CBOE,"Cboe Global Markets, Inc.",0001628280-26-010013,calculee_somme_bilan,somme_lignes_bilan,1442900000.0,,1442900000.0,9305300000.0,,CBOE
+CNET,ZW Data Action Technologies Inc.,0001171843-26-002058,ligne_de_dette_sans_valeur_exercice,zero_presume:ligne_de_dette_sans_valeur_exercice,,,0.0,9678000.0,,CNET
+CRVW,CareView Communications Inc,0001437749-26-010356,ligne_de_dette_sans_valeur_exercice,zero_presume:ligne_de_dette_sans_valeur_exercice,,,0.0,4640595.0,,CRVW
+RPID,"RAPID MICRO BIOSYSTEMS, INC.",0001380106-26-000034,calculee_somme_bilan,somme_lignes_bilan,18902000.0,,18902000.0,74852000.0,,RPID
+IBKR,"Interactive Brokers Group, Inc.",0001381197-26-000062,calculee_somme_bilan,somme_lignes_bilan,19000000.0,,19000000.0,203240000000.0,,IBKR
+TIPT,TIPTREE INC.,0001393726-26-000009,calculee_somme_bilan,somme_lignes_bilan,72086000.0,,72086000.0,6840065000.0,,TIPT
+IHETW,"iHeartMedia, Inc.",0001628280-26-013221,calculee_somme_bilan,somme_lignes_bilan,5053091000.0,,5053091000.0,5126003000.0,,IHETW
+CDW,CDW Corp,0001402057-26-000011,calculee_somme_bilan,somme_lignes_bilan,5629800000.0,,5629800000.0,16028200000.0,,CDW
+ORN,Orion Group Holdings Inc,0001402829-26-000011,calculee_somme_bilan,somme_lignes_bilan,7874000.0,,7874000.0,414652000.0,,ORN
+NGNE,Neurogene Inc.,0001404644-26-000019,aucune_ligne_de_dette_au_bilan,zero_presume:aucune_ligne_de_dette_au_bilan,,,0.0,288604000.0,,NGNE
+KKRS,KKR & Co. Inc.,0001404912-26-000007,ligne_de_dette_sans_valeur_exercice,zero_presume:ligne_de_dette_sans_valeur_exercice,,,0.0,410144072000.0,,KKRS
+GPK,GRAPHIC PACKAGING HOLDING CO,0001408075-26-000009,calculee_somme_bilan,somme_lignes_bilan,5571000000.0,,5571000000.0,11775000000.0,,GPK
+PM,Philip Morris International Inc.,0001628280-26-005939,calculee_somme_bilan,somme_lignes_bilan,48835000000.0,,48835000000.0,69185000000.0,,PM
+NXPI,NXP Semiconductors N.V.,0001413447-26-000008,calculee_somme_bilan,somme_lignes_bilan,12222000000.0,,12222000000.0,26560000000.0,,NXPI
+MOJO,EQUATOR Beverage Co,0001477932-26-001536,aucune_ligne_de_dette_au_bilan,zero_presume:aucune_ligne_de_dette_au_bilan,,,0.0,1191046.0,,MOJO
+KDP,Keurig Dr Pepper Inc.,0001418135-26-000016,calculee_somme_bilan,somme_lignes_bilan,16141000000.0,,16141000000.0,55459000000.0,,KDP
+DTST,Data Storage Corp,0001731122-26-000564,aucune_ligne_de_dette_au_bilan,zero_presume:aucune_ligne_de_dette_au_bilan,,,0.0,43022474.0,,DTST
+CUEN,Cuentas Inc.,0001213900-26-046789,calculee_somme_bilan,somme_lignes_bilan,1817000.0,,1817000.0,962000.0,,CUEN
+SOBR,"SOBR Safe, Inc.",0001477932-26-002117,calculee_somme_bilan,somme_lignes_bilan,131473.0,,131473.0,6621222.0,,SOBR
+TKLS,"Trutankless, Inc.",0001477932-26-003397,calculee_somme_bilan,somme_lignes_bilan,8722253.0,,8722253.0,3112234.0,,TKLS
+CLW,Clearwater Paper Corp,0001441236-26-000007,calculee_somme_bilan,somme_lignes_bilan,346100000.0,,346100000.0,1588300000.0,,CLW
+BRVO,Bravo Multinational Inc.,0001091818-26-000044,aucune_ligne_de_dette_au_bilan,zero_presume:aucune_ligne_de_dette_au_bilan,,,0.0,111.0,,BRVO
+CSTL,CASTLE BIOSCIENCES INC,0001628280-26-012272,calculee_somme_bilan,somme_lignes_bilan,10057000.0,,10057000.0,578556000.0,,CSTL
+VUZI,Vuzix Corp,0001104659-26-027163,aucune_ligne_de_dette_au_bilan,zero_presume:aucune_ligne_de_dette_au_bilan,,,0.0,40071807.0,,VUZI
+IRT,"INDEPENDENCE REALTY TRUST, INC.",0001437749-26-004376,ligne_de_dette_sans_valeur_exercice,zero_presume:ligne_de_dette_sans_valeur_exercice,,,0.0,6021750000.0,,IRT
+ACN,Accenture plc,0001467373-25-000217,calculee_somme_bilan,somme_lignes_bilan,5148653000.0,,5148653000.0,65394897000.0,,ACN
+RKDA,"Arcadia Biosciences, Inc.",0001193125-26-126238,aucune_ligne_de_dette_au_bilan,zero_presume:aucune_ligne_de_dette_au_bilan,,,0.0,6546000.0,,RKDA
+SRXH,SRX Global Inc.,0001493152-25-026452,calculee_somme_bilan,somme_lignes_bilan,4452000.0,,4452000.0,8402000.0,,SRXH
+GNRC,GENERAC HOLDINGS INC.,0001437749-26-004568,calculee_somme_bilan,somme_lignes_bilan,1333066000.0,,1333066000.0,5573679000.0,,GNRC
+BGSF,"BGSF, INC.",0001474903-26-000030,calculee_somme_bilan,somme_lignes_bilan,0.0,,0.0,57837000.0,,BGSF
+ANVS,"Annovis Bio, Inc.",0001104659-26-027751,aucune_ligne_de_dette_au_bilan,zero_presume:aucune_ligne_de_dette_au_bilan,,,0.0,21081625.0,,ANVS
+OBMT,"Opportunity Bancorp, Inc.",0001437749-26-007330,calculee_somme_bilan,somme_lignes_bilan,127522000.0,,127522000.0,2106367000.0,,OBMT
+KALA,"KALA BIO, Inc.",0001104659-26-043782,ligne_de_dette_sans_valeur_exercice,zero_presume:ligne_de_dette_sans_valeur_exercice,,,0.0,9490000.0,,KALA
+COCO,"Vita Coco Company, Inc.",0001482981-26-000022,calculee_somme_bilan,somme_lignes_bilan,3000.0,,3000.0,461158000.0,,COCO
+STME,Stimcell Energetics Inc.,0001139020-25-000287,aucune_ligne_de_dette_au_bilan,a_verifier_a_la_main,,,,21222.0,,STME
+CARG,"CarGurus, Inc.",0001193125-26-059435,aucune_ligne_de_dette_au_bilan,zero_presume:aucune_ligne_de_dette_au_bilan,,,0.0,661897000.0,,CARG
+GSTX,Graphene & Solar Technologies Ltd,0001903596-26-000052,calculee_somme_bilan,somme_lignes_bilan,798530.0,,798530.0,313046.0,,GSTX
+HII,"HUNTINGTON INGALLS INDUSTRIES, INC.",0001501585-26-000006,calculee_somme_bilan,somme_lignes_bilan,2700000000.0,,2700000000.0,12749000000.0,,HII
+CTMX,"CytomX Therapeutics, Inc.",0001193125-26-107146,aucune_ligne_de_dette_au_bilan,zero_presume:aucune_ligne_de_dette_au_bilan,,,0.0,151566000.0,,CTMX
+QTRX,Quanterix Corp,0001503274-26-000013,aucune_ligne_de_dette_au_bilan,zero_presume:aucune_ligne_de_dette_au_bilan,,,0.0,418766000.0,,QTRX
+KPTIQ,Karyopharm Therapeutics Inc.,0001193125-26-049397,calculee_somme_bilan,somme_lignes_bilan,226895000.0,,226895000.0,108416000.0,,KPTIQ
+AMCX,AMC Global Media Inc.,0001514991-26-000011,calculee_somme_bilan,somme_lignes_bilan,1752293000.0,,1752293000.0,3936881000.0,,AMCX
+MCHB,Mechanics Bancorp,0001518715-26-000026,calculee_somme_bilan,somme_lignes_bilan,192014000.0,,192014000.0,22351475000.0,,MCHB
+SMXT,"SolarMax Technology, Inc.",0001640334-26-000651,calculee_somme_bilan,somme_lignes_bilan,25489882.0,,25489882.0,91287054.0,,SMXT
+PVL,Permianville Royalty Trust,0001104659-26-033412,bilan_non_disponible,absente,,,,,,PVL
+MQ,"Marqeta, Inc.",0001522540-26-000017,aucune_ligne_de_dette_au_bilan,zero_presume:aucune_ligne_de_dette_au_bilan,,,0.0,1525033000.0,,MQ
+MRMD,MARIMED INC.,0001522767-26-000030,calculee_somme_bilan,somme_lignes_bilan,72745000.0,,72745000.0,202565000.0,,MRMD
+XYL,Xylem Inc.,0001524472-26-000012,calculee_somme_bilan,somme_lignes_bilan,1942000000.0,,1942000000.0,17634000000.0,,XYL
+ARRT,"Artisan Consumer Goods, Inc.",0001477932-25-007310,aucune_ligne_de_dette_au_bilan,zero_presume:aucune_ligne_de_dette_au_bilan,,,0.0,9870.0,,ARRT
+CPRI,Capri Holdings Ltd,0001530721-25-000052,calculee_somme_bilan,somme_lignes_bilan,1500000000.0,,1500000000.0,5213000000.0,,CPRI
+PHIO,Phio Pharmaceuticals Corp.,0001437749-26-007078,aucune_ligne_de_dette_au_bilan,zero_presume:aucune_ligne_de_dette_au_bilan,,,0.0,21487000.0,,PHIO
+OPRT,Oportun Financial Corp,0001538716-26-000015,calculee_somme_bilan,somme_lignes_bilan,343047000.0,,343047000.0,3257856000.0,,OPRT
+TMQ,Trilogy Metals Inc.,0001104659-26-015668,aucune_ligne_de_dette_au_bilan,zero_presume:aucune_ligne_de_dette_au_bilan,,,0.0,157304000.0,,TMQ
+EDVA,"Endovia Health Sciences, Inc.",0001731122-26-000577,calculee_somme_bilan,somme_lignes_bilan,6617999.0,,6617999.0,965694.0,,EDVA
+SKYI,"Sky Century Investment, Inc.",0001555017-25-000006,calculee_somme_bilan,somme_lignes_bilan,341105.0,,341105.0,111742.0,,SKYI
+FNWB,First Northwest Bancorp,0001437749-26-008021,calculee_somme_bilan,somme_lignes_bilan,308143000.0,,308143000.0,2107895000.0,,FNWB
+THRY,"Thryv Holdings, Inc.",0001556739-26-000013,calculee_somme_bilan,somme_lignes_bilan,25120000.0,,25120000.0,688587000.0,,THRY
+TELA,"TELA Bio, Inc.",0001104659-26-034507,calculee_somme_bilan,somme_lignes_bilan,55653000.0,,55653000.0,81418000.0,,TELA
+DUOL,"Duolingo, Inc.",0001628280-26-012494,aucune_ligne_de_dette_au_bilan,zero_presume:aucune_ligne_de_dette_au_bilan,,,0.0,1992182000.0,,DUOL
+CWGL,"Crimson Wine Group, Ltd",0001628280-26-018796,calculee_somme_bilan,somme_lignes_bilan,15412000.0,,15412000.0,215477000.0,,CWGL
+AMH-PH,American Homes 4 Rent,0001562401-26-000010,calculee_somme_bilan,somme_lignes_bilan,5095735000.0,,5095735000.0,13242120000.0,,AMH
+COMP,"Compass, Inc.",0001563190-26-000057,ligne_de_dette_sans_valeur_exercice,zero_presume:ligne_de_dette_sans_valeur_exercice,,,0.0,1539500000.0,,COMP
+AZIO,"AZIO AI HOLDINGS, INC.",0001437749-26-012170,calculee_somme_bilan,somme_lignes_bilan,505759.0,,505759.0,4667816.0,,AZIO
+HRGN,"Harvard Apparatus Regenerative Technology, Inc.",0001437749-26-009079,calculee_somme_bilan,somme_lignes_bilan,183000.0,,183000.0,2677000.0,,HRGN
+PRKS,United Parks & Resorts Inc.,0001193125-26-088288,calculee_somme_bilan,somme_lignes_bilan,2233131000.0,,2233131000.0,2616274000.0,,PRKS
+ALOY,REALLOYS INC.,0001437749-26-005114,calculee_somme_bilan,somme_lignes_bilan,516030.0,,516030.0,8686067.0,,ALOY
+AHRT-PA,"AH Realty Trust, Inc.",0001569187-26-000019,calculee_somme_bilan,somme_lignes_bilan,1526158000.0,,1526158000.0,2596510000.0,,AHRT-PA
+ICE,"Intercontinental Exchange, Inc.",0001571949-26-000004,calculee_somme_bilan,somme_lignes_bilan,19644000000.0,,19644000000.0,136887000000.0,,ICE
+VNCE,VINCE HOLDING CORP.,0000950170-25-062847,calculee_somme_bilan,somme_lignes_bilan,19156000.0,,19156000.0,222735000.0,,VNCE
+PRCT,PROCEPT BioRobotics Corp,0001588978-26-000009,calculee_somme_bilan,somme_lignes_bilan,51615000.0,,51615000.0,508081000.0,,PRCT
+CVEO,Civeo Corp,0001590584-26-000021,calculee_somme_bilan,somme_lignes_bilan,182842000.0,,182842000.0,477411000.0,,CVEO
+CZR,"Caesars Entertainment, Inc.",0001590895-26-000011,calculee_somme_bilan,somme_lignes_bilan,11784000000.0,,11784000000.0,31639000000.0,,CZR
+CRC,California Resources Corp,0001609253-26-000051,calculee_somme_bilan,somme_lignes_bilan,1283000000.0,,1283000000.0,7403000000.0,,CRC
+ODRS,"Outdoor Specialty Products, Inc.",0001096906-25-002037,calculee_somme_bilan,somme_lignes_bilan,194292.0,,194292.0,19364.0,,ODRS
+XHR,"Xenia Hotels & Resorts, Inc.",0001628280-26-011060,calculee_somme_bilan,somme_lignes_bilan,1422881000.0,,1422881000.0,2808675000.0,,XHR
+PK,Park Hotels & Resorts Inc.,0001617406-26-000006,calculee_somme_bilan,somme_lignes_bilan,3838000000.0,,3838000000.0,7700000000.0,,PK
+COGT,"Cogent Biosciences, Inc.",0001193125-26-053334,calculee_somme_bilan,somme_lignes_bilan,222895000.0,,222895000.0,937607000.0,,COGT
+PJT,PJT Partners Inc.,0001193125-26-076969,aucune_ligne_de_dette_au_bilan,zero_presume:aucune_ligne_de_dette_au_bilan,,,0.0,1843250000.0,,PJT
+PROF,Profound Medical Corp.,0001104659-26-024153,calculee_somme_bilan,somme_lignes_bilan,4499000.0,,4499000.0,77475000.0,,PROF
+PMTS,CPI Card Group Inc.,0001104659-26-023812,calculee_somme_bilan,somme_lignes_bilan,286668000.0,,286668000.0,403191000.0,,PMTS
+COUR,"Coursera, Inc.",0001651562-26-000015,aucune_ligne_de_dette_au_bilan,zero_presume:aucune_ligne_de_dette_au_bilan,,,0.0,1000000000.0,,COUR
+GOOGM,Alphabet Inc.,0001652044-26-000018,calculee_somme_bilan,somme_lignes_bilan,46547000000.0,,46547000000.0,595281000000.0,,GOOGM
+IRLA,IRulya Therapeutics Inc.,0001193125-26-151364,calculee_somme_bilan,somme_lignes_bilan,18026000.0,,18026000.0,93523000.0,,IRLA
+KROS,"Keros Therapeutics, Inc.",0001664710-26-000018,aucune_ligne_de_dette_au_bilan,zero_presume:aucune_ligne_de_dette_au_bilan,,,0.0,338021000.0,,KROS
+DBGI,"Digital Brands Group, Inc.",0001493152-26-016851,calculee_somme_bilan,somme_lignes_bilan,6124749.0,,6124749.0,44489380.0,,DBGI
+AA,Alcoa Corp,0001193125-26-077167,calculee_somme_bilan,somme_lignes_bilan,2439000000.0,,2439000000.0,16129000000.0,,AA
+FVCB,"FVCBankcorp, Inc.",0001675644-26-000017,calculee_somme_bilan,somme_lignes_bilan,18750000.0,,18750000.0,2292256000.0,,FVCB
+CAHO,Caro Holdings Inc.,0001640334-25-001202,calculee_somme_bilan,somme_lignes_bilan,1394400.0,,1394400.0,468034.0,,CAHO
+LW,"Lamb Weston Holdings, Inc.",0001679273-25-000049,calculee_somme_bilan,somme_lignes_bilan,4131400000.0,,4131400000.0,7392600000.0,,LW
+COIN,"Coinbase Global, Inc.",0001679788-26-000015,calculee_somme_bilan,somme_lignes_bilan,7658724000.0,,7658724000.0,29671832000.0,,COIN
+ROYL,"Royale Energy, Inc.",0001185185-26-002897,calculee_somme_bilan,somme_lignes_bilan,4121112.0,,4121112.0,17002053.0,,ROYL
+SEI,"Solaris Energy Infrastructure, Inc.",0001628280-26-012501,calculee_somme_bilan,somme_lignes_bilan,1064460000.0,,1064460000.0,2143106000.0,,SEI
+GRAL,"GRAIL, Inc.",0001628280-26-017319,aucune_ligne_de_dette_au_bilan,zero_presume:aucune_ligne_de_dette_au_bilan,,,0.0,2922015000.0,,GRAL
+SMPL,Simply Good Foods Co,0001702744-25-000046,calculee_somme_bilan,somme_lignes_bilan,249066000.0,,249066000.0,2396045000.0,,SMPL
+WRAP,"WRAP TECHNOLOGIES, INC.",0001140361-26-011401,aucune_ligne_de_dette_au_bilan,zero_presume:aucune_ligne_de_dette_au_bilan,,,0.0,15418000.0,,WRAP
+ADT,ADT Inc.,0001703056-26-000022,calculee_somme_bilan,somme_lignes_bilan,7689634000.0,,7689634000.0,15818511000.0,,ADT
+ANGI,Angi Inc.,0001705110-26-000011,calculee_somme_bilan,somme_lignes_bilan,497667000.0,,497667000.0,1680368000.0,,ANGI
+VIR,"Vir Biotechnology, Inc.",0001628280-26-010749,aucune_ligne_de_dette_au_bilan,zero_presume:aucune_ligne_de_dette_au_bilan,,,0.0,1002823000.0,,VIR
+ECVT,Ecovyst Inc.,0001708035-26-000053,calculee_somme_bilan,somme_lignes_bilan,392581000.0,,392581000.0,1260978000.0,,ECVT
+BUR,Burford Capital Ltd,0001714174-26-000007,calculee_somme_bilan,somme_lignes_bilan,2127829000.0,,2127829000.0,6641172000.0,,BUR
+BTBD,"BT Brands, Inc.",0001477932-26-001755,calculee_somme_bilan,somme_lignes_bilan,2091123.0,,2091123.0,10745052.0,,BTBD
+HSCT,HOOPS SCOUTING USA,0001477932-26-000170,calculee_somme_bilan,somme_lignes_bilan,16000.0,,16000.0,76889.0,,HSCT
+WH,"WYNDHAM HOTELS & RESORTS, INC.",0001722684-26-000007,calculee_somme_bilan,somme_lignes_bilan,2560000000.0,,2560000000.0,4182000000.0,,WH
+SEER,"Seer, Inc.",0001193125-26-085481,aucune_ligne_de_dette_au_bilan,zero_presume:aucune_ligne_de_dette_au_bilan,,,0.0,296083000.0,,SEER
+SRRK,Scholar Rock Holding Corp,0001104659-26-022551,calculee_somme_bilan,somme_lignes_bilan,99709000.0,,99709000.0,404272000.0,,SRRK
+ALAB,"Astera Labs, Inc.",0001736297-26-000010,aucune_ligne_de_dette_au_bilan,zero_presume:aucune_ligne_de_dette_au_bilan,,,0.0,1531823000.0,,ALAB
+ELVG,"Elvictor Group, Inc.",0001213900-26-040480,calculee_somme_bilan,somme_lignes_bilan,707331.0,,707331.0,2034540.0,,ELVG
+GDYN,"GRID DYNAMICS HOLDINGS, INC.",0001743725-26-000007,aucune_ligne_de_dette_au_bilan,zero_presume:aucune_ligne_de_dette_au_bilan,,,0.0,612890000.0,,GDYN
+BFC,Bank First Corp,0001104659-26-021567,calculee_somme_bilan,somme_lignes_bilan,121966000.0,,121966000.0,4506095000.0,,BFC
+RBKB,"Rhinebeck Bancorp, Inc.",0001751783-26-000005,calculee_somme_bilan,somme_lignes_bilan,30308000.0,,30308000.0,1301766000.0,,RBKB
+CPLX,Certiplex Corp,0001079973-26-000647,calculee_somme_bilan,somme_lignes_bilan,49700.0,,49700.0,128735.0,,CPLX
+NCRA,"NOCERA, INC.",0001683168-26-003002,aucune_ligne_de_dette_au_bilan,a_verifier_a_la_main,,,,10111219.0,,NCRA
+TW,Tradeweb Markets Inc.,0001758730-26-000015,aucune_ligne_de_dette_au_bilan,zero_presume:aucune_ligne_de_dette_au_bilan,,,0.0,8189557000.0,,TW
+PSTL,"Postal Realty Trust, Inc.",0001628280-26-011212,calculee_somme_bilan,somme_lignes_bilan,361141000.0,,361141000.0,759057000.0,,PSTL
+ERAS,"Erasca, Inc.",0001193125-26-104150,aucune_ligne_de_dette_au_bilan,zero_presume:aucune_ligne_de_dette_au_bilan,,,0.0,396154000.0,,ERAS
+XRXDW,Xerox Holdings Corp,0001770450-26-000009,calculee_somme_bilan,somme_lignes_bilan,4247000000.0,,4247000000.0,9823000000.0,,XRXDW
+SPRU,SPRUCE POWER HOLDING CORP,0001628280-26-022506,calculee_somme_bilan,somme_lignes_bilan,676768000.0,,676768000.0,837273000.0,,SPRU
+MNTS,Momentus Inc.,0001628280-26-022291,calculee_somme_bilan,somme_lignes_bilan,3479000.0,,3479000.0,40319000.0,,MNTS
+ONCO,"Onconetix, Inc.",0001213900-26-027725,ligne_de_dette_sans_valeur_exercice,zero_presume:ligne_de_dette_sans_valeur_exercice,,,0.0,24926638.0,,ONCO
+MDIA,Mediaco Holding Inc.,0001784254-26-000009,calculee_somme_bilan,somme_lignes_bilan,73284000.0,,73284000.0,291058000.0,,MDIA
+VOYG,"Voyager Technologies, Inc./TX",0001628280-26-016543,calculee_somme_bilan,somme_lignes_bilan,447634000.0,,447634000.0,1050454000.0,,VOYG
+IPST,"IP STRATEGY HOLDINGS, INC.",0001788230-26-000046,calculee_somme_bilan,somme_lignes_bilan,2574840.0,,2574840.0,108758070.0,,IPST
+IMRX,Immuneering Corp,0001790340-26-000042,aucune_ligne_de_dette_au_bilan,zero_presume:aucune_ligne_de_dette_au_bilan,,,0.0,231985010.0,,IMRX
+DASH,"DoorDash, Inc.",0001792789-26-000013,calculee_somme_bilan,somme_lignes_bilan,2724000000.0,,2724000000.0,19659000000.0,,DASH
+SLQT,"SelectQuote, Inc.",0001794783-25-000081,calculee_somme_bilan,somme_lignes_bilan,385112000.0,,385112000.0,1249356000.0,,SLQT
+SPHR,Sphere Entertainment Co.,0001628280-26-007760,calculee_somme_bilan,somme_lignes_bilan,830448000.0,,830448000.0,4209908000.0,,SPHR
+BCAL,California BanCorp \ CA,0001795815-26-000005,calculee_somme_bilan,somme_lignes_bilan,33832000.0,,33832000.0,4033386000.0,,BCAL
+LUCD,Lucid Diagnostics Inc.,0001437749-26-009805,calculee_somme_bilan,somme_lignes_bilan,24000000.0,,24000000.0,40445000.0,,LUCD
+RYM,"RYTHM, Inc.",0001213900-26-023069,calculee_somme_bilan,somme_lignes_bilan,8621000.0,,8621000.0,106677000.0,,RYM
+HRMY,"Harmony Biosciences Holdings, Inc.",0001104659-26-018859,calculee_somme_bilan,somme_lignes_bilan,163663000.0,,163663000.0,1271631000.0,,HRMY
+BURUW,"Nuburu, Inc.",0001193125-26-134922,ligne_de_dette_sans_valeur_exercice,zero_presume:ligne_de_dette_sans_valeur_exercice,,,0.0,49819239.0,,BURUW
+QSI,Quantum-Si Inc,0001816431-26-000011,aucune_ligne_de_dette_au_bilan,zero_presume:aucune_ligne_de_dette_au_bilan,,,0.0,245607000.0,,QSI
+HGASW,Global Gas Corp,0001213900-26-044164,ligne_de_dette_sans_valeur_exercice,zero_presume:ligne_de_dette_sans_valeur_exercice,,,0.0,55388.0,,HGASW
+RDW,Redwire Corp,0001819810-26-000029,calculee_somme_bilan,somme_lignes_bilan,85198000.0,,85198000.0,1449137000.0,,RDW
+RKLB,Rocket Lab Corp,0001819994-26-000013,calculee_somme_bilan,somme_lignes_bilan,154111000.0,,154111000.0,2324478000.0,,RKLB
+HLMN,Hillman Solutions Corp.,0001822492-26-000019,calculee_somme_bilan,somme_lignes_bilan,683167000.0,,683167000.0,2356194000.0,,HLMN
+VELO,"Velo3D, Inc.",0001193125-26-134997,calculee_somme_bilan,somme_lignes_bilan,31015000.0,,31015000.0,105348000.0,,VELO
+DFH,"Dream Finders Homes, Inc.",0001628280-26-010837,calculee_somme_bilan,somme_lignes_bilan,1606193000.0,,1606193000.0,3727484000.0,,DFH
+PARAW,"Parabolic Technologies, Inc.",0001193125-26-134714,ligne_de_dette_sans_valeur_exercice,zero_presume:ligne_de_dette_sans_valeur_exercice,,,0.0,31631514.0,,PARAW
+WETH,Wetouch Technology Inc.,0001213900-26-043017,aucune_ligne_de_dette_au_bilan,zero_presume:aucune_ligne_de_dette_au_bilan,,,0.0,140637048.0,,WETH
+TLSIW,"TriSalus Life Sciences, Inc.",0001628280-26-015163,calculee_somme_bilan,somme_lignes_bilan,33046000.0,,33046000.0,35331000.0,,TLSIW
+CPTKW,Crown PropTech Acquisitions,0001213900-26-037618,aucune_ligne_de_dette_au_bilan,zero_presume:aucune_ligne_de_dette_au_bilan,,,0.0,5789667.0,,CPTKW
+HIPO,Hippo Holdings Inc.,0001828105-26-000008,calculee_somme_bilan,somme_lignes_bilan,47900000.0,,47900000.0,1905500000.0,,HIPO
+BMBL,Bumble Inc.,0001830043-26-000027,calculee_somme_bilan,somme_lignes_bilan,588465000.0,,588465000.0,1425078000.0,,BMBL
+CTKB,"Cytek Biosciences, Inc.",0001628280-26-012352,calculee_somme_bilan,somme_lignes_bilan,525000.0,,525000.0,461542000.0,,CTKB
+IVVD,"Invivyd, Inc.",0001193125-26-092547,aucune_ligne_de_dette_au_bilan,zero_presume:aucune_ligne_de_dette_au_bilan,,,0.0,276883000.0,,IVVD
+SABS,"SAB Biotherapeutics, Inc.",0001833214-26-000003,calculee_somme_bilan,somme_lignes_bilan,0.0,,0.0,172809969.0,,SABS
+MBBC,"Marathon Bancorp, Inc. /MD/",0001104659-25-093884,calculee_somme_bilan,somme_lignes_bilan,15000000.0,,15000000.0,238834800.0,,MBBC
+NVVE,Nuvve Holding Corp.,0001836875-26-000026,calculee_somme_bilan,somme_lignes_bilan,616179.0,,616179.0,17393081.0,,NVVE
+MEHA,Functional Brands Inc.,0001213900-26-035675,calculee_somme_bilan,somme_lignes_bilan,716910.0,,716910.0,9108302.0,,MEHA
+RVRC,Revium Rx.,0001213900-26-037573,calculee_somme_bilan,somme_lignes_bilan,1000.0,,1000.0,8296000.0,,RVRC
+LUCK,Lucky Strike Entertainment Corp,0001840572-25-000012,calculee_somme_bilan,somme_lignes_bilan,1310870000.0,,1310870000.0,3159739000.0,,LUCK
+APA,APA Corp,0001841666-26-000015,calculee_somme_bilan,somme_lignes_bilan,4493000000.0,,4493000000.0,17761000000.0,,APA
+YHC,LQR House Inc.,0001213900-26-044131,ligne_de_dette_sans_valeur_exercice,zero_presume:ligne_de_dette_sans_valeur_exercice,,,0.0,31232458.0,,YHC
+IXQUF,IX Acquisition Corp.,0001104659-26-041492,calculee_somme_bilan,somme_lignes_bilan,3955175.0,,3955175.0,9160696.0,,IXQUF
+SEAT,Vivid Seats Inc.,0001193125-26-103023,calculee_somme_bilan,somme_lignes_bilan,403813000.0,,403813000.0,636866000.0,,SEAT
+FLY,Firefly Aerospace Inc.,0001193125-26-116309,calculee_somme_bilan,somme_lignes_bilan,288540000.0,,288540000.0,1824934000.0,,FLY
+LTH,"Life Time Group Holdings, Inc.",0001869198-26-000010,calculee_somme_bilan,somme_lignes_bilan,1507787000.0,,1507787000.0,8007951000.0,,LTH
+RAKR,Rainmaker Worldwide Inc.,0001493152-26-050246,bilan_non_disponible,absente,,,,,,RAKR
+EMBC,Embecta Corp.,0001872789-25-000036,calculee_somme_bilan,somme_lignes_bilan,1398200000.0,,1398200000.0,1090900000.0,,EMBC
+ONL,Orion Properties Inc.,0001873923-26-000038,calculee_somme_bilan,somme_lignes_bilan,463957000.0,,463957000.0,1170502000.0,,ONL
+CYN,Cyngn Inc.,0001213900-26-034900,aucune_ligne_de_dette_au_bilan,zero_presume:aucune_ligne_de_dette_au_bilan,,,0.0,50053215.0,,CYN
+AGXI,"ACE GREEN HOLDINGS, INC.",0001213900-26-025927,ligne_de_dette_sans_valeur_exercice,zero_presume:ligne_de_dette_sans_valeur_exercice,,,0.0,1354237.0,,AGXI
+BRCC,BRC Inc.,0001891101-26-000022,calculee_somme_bilan,somme_lignes_bilan,34713000.0,,34713000.0,209243000.0,,BRCC
+APUS,"Apimeds Pharmaceuticals US, Inc.",0001213900-26-051139,calculee_somme_bilan,somme_lignes_bilan,7591363.0,,7591363.0,164183736.0,,APUS
+NE-WT,Noble Corp plc,0001895262-26-000076,calculee_somme_bilan,somme_lignes_bilan,1975791000.0,,1975791000.0,7529767000.0,,NE-WT
+GXAI,GAXOS.AI INC.,0001213900-26-029223,aucune_ligne_de_dette_au_bilan,zero_presume:aucune_ligne_de_dette_au_bilan,,,0.0,13421545.0,,GXAI
+MBLY,Mobileye Global Inc.,0001104659-26-014300,aucune_ligne_de_dette_au_bilan,zero_presume:aucune_ligne_de_dette_au_bilan,,,0.0,12492000000.0,,MBLY
+AIEV,"Thunder Power Holdings, Inc.",0001213900-26-041108,aucune_ligne_de_dette_au_bilan,zero_presume:aucune_ligne_de_dette_au_bilan,,,0.0,13172567.0,,AIEV
+FISN,"DEEP FISSION, INC.",0001104659-26-043870,aucune_ligne_de_dette_au_bilan,zero_presume:aucune_ligne_de_dette_au_bilan,,,0.0,24691085.0,,FISN
+PTHS,Pelthos Therapeutics Inc.,0001919246-26-000013,calculee_somme_bilan,somme_lignes_bilan,31441000.0,,31441000.0,130397000.0,,PTHS
+MDNC,Medinotec Inc.,0001663577-25-000171,calculee_somme_bilan,somme_lignes_bilan,940277.0,,940277.0,6808973.0,,MDNC
+MLYS,"Mineralys Therapeutics, Inc.",0001933414-26-000056,aucune_ligne_de_dette_au_bilan,zero_presume:aucune_ligne_de_dette_au_bilan,,,0.0,661806000.0,,MLYS
+FBYDW,"Falcon's Beyond Global, Inc.",0001193125-26-131874,calculee_somme_bilan,somme_lignes_bilan,15620000.0,,15620000.0,66702000.0,,FBYDW
+MGNC,Mag Magna Corp,0001949864-25-000021,calculee_somme_bilan,somme_lignes_bilan,221927.0,,221927.0,144297.0,,MGNC
+MSGE,Madison Square Garden Entertainment Corp.,0001952073-25-000037,calculee_somme_bilan,somme_lignes_bilan,599249000.0,,599249000.0,1669842000.0,,MSGE
+ENHA,Enhanced Group Inc.,0001213900-26-013706,ligne_de_dette_sans_valeur_exercice,zero_presume:ligne_de_dette_sans_valeur_exercice,,,0.0,204154720.0,,ENHA
+CLB,Core Laboratories Inc. /DE/,0001193125-26-118177,calculee_somme_bilan,somme_lignes_bilan,110255000.0,,110255000.0,584010000.0,,CLB
+MSBB,"Mercer Bancorp, Inc.",0001104659-25-123303,calculee_somme_bilan,somme_lignes_bilan,6000000.0,,6000000.0,176171657.0,,MSBB
+LGSP,"LEGEND SPICES, INC.",0001683168-26-006219,aucune_ligne_de_dette_au_bilan,zero_presume:aucune_ligne_de_dette_au_bilan,,,0.0,0.0,,LGSP
+CTRI,"Centuri Holdings, Inc.",0001981599-26-000020,calculee_somme_bilan,somme_lignes_bilan,737615000.0,,737615000.0,2407706000.0,,CTRI
+GAFC,Guru App Factory Corp,0001683168-25-008439,aucune_ligne_de_dette_au_bilan,zero_presume:aucune_ligne_de_dette_au_bilan,,,0.0,0.0,,GAFC
+QNME,"Quanome Technologies, Inc.",0001213900-25-098720,calculee_somme_bilan,somme_lignes_bilan,1360510.0,,1360510.0,14405461.0,,QNME
+MDCXW,Medicus Pharma Ltd.,0001062993-26-001606,calculee_somme_bilan,somme_lignes_bilan,5271408.0,,5271408.0,10061377.0,,MDCXW
+FUN,Six Flags Entertainment Corporation/NEW,0001999001-26-000048,calculee_somme_bilan,somme_lignes_bilan,5181110000.0,,5181110000.0,7799202000.0,LongTermDebtNoncurrent,FUN
+PACS,"PACS Group, Inc.",0002001184-26-000005,calculee_somme_bilan,somme_lignes_bilan,349266000.0,,349266000.0,5584034000.0,,PACS
+SEG,Seaport Entertainment Group Inc.,0001104659-26-023561,calculee_somme_bilan,somme_lignes_bilan,38348000.0,,38348000.0,650122000.0,,SEG
+FRNM,"Freenome, Inc.",0001140361-26-009262,aucune_ligne_de_dette_au_bilan,zero_presume:aucune_ligne_de_dette_au_bilan,,,0.0,92779988.0,,FRNM
+CAI,"Caris Life Sciences, Inc.",0002019410-26-000016,calculee_somme_bilan,somme_lignes_bilan,378992000.0,,378992000.0,1125663000.0,,CAI
+HIT,"Health In Tech, Inc.",0001213900-26-034211,aucune_ligne_de_dette_au_bilan,zero_presume:aucune_ligne_de_dette_au_bilan,,,0.0,23089961.0,,HIT
+SNDK,Sandisk Corp,0002023554-25-000034,calculee_somme_bilan,somme_lignes_bilan,1849000000.0,,1849000000.0,12985000000.0,,SNDK
+NUAIW,"New ERA Energy & Digital, Inc.",0001213900-26-026501,ligne_de_dette_sans_valeur_exercice,zero_presume:ligne_de_dette_sans_valeur_exercice,,,0.0,14136873.0,,NUAIW
+MRLN,"Merlin, Inc.",0001213900-26-027011,aucune_ligne_de_dette_au_bilan,zero_presume:aucune_ligne_de_dette_au_bilan,,,0.0,263149350.0,,MRLN
+VWAVW,"VisionWave Holdings, Inc.",0001731122-25-001750,calculee_somme_bilan,somme_lignes_bilan,4861390.0,,4861390.0,2693013.0,,VWAVW
+SKYD-WT,Skydance Corp,0002041610-26-000011,calculee_somme_bilan,somme_lignes_bilan,13658000000.0,,13658000000.0,43342000000.0,,SKYD-WT
+MLCIL,Mount Logan Capital Inc.,0002051820-26-000039,ligne_de_dette_sans_valeur_exercice,zero_presume:ligne_de_dette_sans_valeur_exercice,,,0.0,1600718000.0,,MLCIL
+LION,Lionsgate Studios Corp.,0002052959-25-000010,calculee_somme_bilan,somme_lignes_bilan,1673000000.0,,1673000000.0,5115200000.0,,LION
+BRCB,"Black Rock Coffee Bar, Inc.",0001628280-26-014380,calculee_somme_bilan,somme_lignes_bilan,26752000.0,,26752000.0,336436000.0,,BRCB
+PARK,"Park Dental Partners, Inc.",0001104659-26-034593,bilan_non_disponible,absente,,,,,,PARK
+BLLN,"BillionToOne, Inc.",0002070849-26-000017,calculee_somme_bilan,somme_lignes_bilan,57226000.0,,57226000.0,632654000.0,,BLLN
+FRMI,Fermi Inc.,0002071778-26-000010,calculee_somme_bilan,somme_lignes_bilan,109799000.0,,109799000.0,1413314000.0,,FRMI
+LLYVK,"Liberty Live Holdings, Inc.",0001104659-26-020657,calculee_somme_bilan,somme_lignes_bilan,1666546000.0,,1666546000.0,1888893000.0,,LLYVK
+HCACR,Hall Chadwick Acquisition Corp,0001829126-26-003527,aucune_ligne_de_dette_au_bilan,zero_presume:aucune_ligne_de_dette_au_bilan,,,0.0,208559328.0,,HCACR
+YSS,York Space Systems Inc.,0001628280-26-019923,bilan_non_disponible,absente,,,,,,YSS
+FGIIU,FG Imperii Acquisition Corp.,0001104659-26-037916,calculee_somme_bilan,somme_lignes_bilan,150000.0,,150000.0,163944.0,,FGIIU

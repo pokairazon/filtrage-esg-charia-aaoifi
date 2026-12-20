@@ -1,0 +1,23 @@
+
+Devise du total des actifs (19 dépôts examinés) :
+   CP       CANADIAN PACIFIC KANSAS CITY LTD/CN    CAD (85945000000.0000)
+   WWR      WESTWATER RESOURCES, INC.              USD (194533000.0000)
+   MNST     Monster Beverage Corp                  USD (9988945000.0000)
+   CCOI     COGENT COMMUNICATIONS HOLDINGS, INC.   USD (3099784000.0000)
+   CNET     ZW Data Action Technologies Inc.       USD (9678000.0000)
+   CRVW     CareView Communications Inc            USD (4640595.0000)
+   KKRS     KKR & Co. Inc.                         USD (410144072000.0000)
+   IRT      INDEPENDENCE REALTY TRUST, INC.        USD (6021750000.0000)
+   KALA     KALA BIO, Inc.                         USD (9490000.0000)
+   COMP     Compass, Inc.                          USD (1539500000.0000)
+   ONCO     Onconetix, Inc.                        USD (24926638.0000)
+   BURUW    Nuburu, Inc.                           USD (49819239.0000)
+   HGASW    Global Gas Corp                        USD (55388.0000)
+   PARAW    Parabolic Technologies, Inc.           USD (31631514.0000)
+   YHC      LQR House Inc.                         USD (31232458.0000)
+   AGXI     ACE GREEN HOLDINGS, INC.               USD (1354237.0000)
+   ENHA     Enhanced Group Inc.                    USD (204154720.0000)
+   NUAIW    New ERA Energy & Digital, Inc.         USD (14136873.0000)
+   MLCIL    Mount Logan Capital Inc.               USD (1600718000.0000)
+
+Déclarent HORS USD (leurs postes sont vides à cause du filtre USD, pas à zéro) : CP

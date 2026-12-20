@@ -1,0 +1,13 @@
+{
+  "encoders": [
+    "tfidf_svd"
+  ],
+  "fast": false,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ]
+}

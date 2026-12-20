@@ -1,0 +1,6 @@
+﻿Type d'entreprise (hors échantillon),Effectif,LR TF-IDF,LR e5,SVM e5,SVM MiniLM
+Exclue (activité principale),112,100 %,100 %,100 %,100 %
+Mixte significative (exclue),8,50 %,"62,5 %",75 %,"87,5 %"
+Mixte marginale (non exclue),8,0 %,0 %,0 %,0 %
+Jeux vidéo (non exclue),12,0 %,0 %,0 %,0 %
+Neutre,150,"3,3 %","1,3 %","1,3 %","2,0 %"

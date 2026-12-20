@@ -1,0 +1,9 @@
+agrégation chunks,normalisation,AUC globale (max des catégories),AUC mixtes signif. vs marginales
+max sur chunks,brut,0.9857486631016042,0.9175
+max sur chunks,zscore,0.9905347593582887,0.9125
+max sur chunks,minmax,0.9890106951871658,0.9075
+max sur chunks,rang,0.9909224598930481,0.9225
+moyenne sur chunks,brut,0.979812834224599,0.9075000000000001
+moyenne sur chunks,zscore,0.9876203208556149,0.8925
+moyenne sur chunks,minmax,0.9864171122994652,0.89
+moyenne sur chunks,rang,0.9885828877005348,0.8925000000000001

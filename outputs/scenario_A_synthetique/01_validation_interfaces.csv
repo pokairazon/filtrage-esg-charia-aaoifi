@@ -1,0 +1,25 @@
+controle,statut,detail
+Textes : format reconnu,OK,entreprise (companies.csv)
+Textes : CIK présents,OK,0 CIK vides
+Textes : CIK uniques,OK,
+Textes : aucun Item 1 vide,OK,0 entreprises sans texte (écartées du filtre sémantique)
+Textes : longueur médiane (mots),OK,475 mots
+Embeddings chunks : même nombre de lignes que chunks.csv,OK,801 vecteurs / 801 passages
+Embeddings chunks : dimension,OK,dim=768 (attendu 768 pour intfloat/multilingual-e5-base)
+Embeddings chunks : normés (norme 1),OK,"normes dans [1.0000, 1.0000]"
+Embeddings chunks : aucune valeur manquante,OK,
+"Embeddings chunks : clé (cik, chunk_id) unique",OK,
+Embeddings entreprises : une ligne par CIK de ids.csv,OK,390 vecteurs / 390 CIK
+ids.csv : CIK présents,OK,0 CIK vides
+ids.csv : CIK uniques,OK,
+Requêtes E5 : dimension = chunks,OK,"{'alcool': (6, 768), 'armement': (6, 768), 'finance_a_interet': (6, 768), 'jeux_de_hasard': (6, 768), 'tabac': (6, 768)}"
+Couverture CIK : verite,OK,"0 CIK de référence absents, 0 CIK inconnus"
+Couverture CIK : ratios du groupe,OK,"0 CIK de référence absents, 0 CIK inconnus"
+Couverture CIK : chunks E5,OK,"0 CIK de référence absents, 0 CIK inconnus"
+Couverture CIK : embeddings E5 (ids.csv),OK,"0 CIK de référence absents, 0 CIK inconnus"
+Couverture CIK : clusters B,OK,"0 CIK de référence absents, 0 CIK inconnus"
+labels.csv : CIK inclus dans le corpus,OK,80 annotations
+"Ordre des lignes : companies.csv vs ids.csv (C, trié)",ALERTE,ordres différents : tout alignement doit se faire PAR CIK
+Ordre des lignes : companies.csv vs clusters.csv (B),OK,même ordre
+Ordre des lignes : clusters.csv (B) vs ids.csv (C),ALERTE,ordres différents : tout alignement doit se faire PAR CIK
+embeddings.npy = moyenne normée des chunk_embeddings (alignement),OK,écart max 0.0e+00

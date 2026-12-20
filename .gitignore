@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.idea/
+.DS_Store
+# Vecteurs E5 réels : ~90 Mo, recalculables avec `python run_pipeline.py reel --encoder`
+data/reel/embeddings_e5/chunk_embeddings.npy

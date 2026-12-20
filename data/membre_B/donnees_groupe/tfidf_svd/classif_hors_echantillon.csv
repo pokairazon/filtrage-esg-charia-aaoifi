@@ -1,0 +1,5 @@
+model,precision,recall,f1,VP,FP,FN,VN,hyperparams
+dummy,0.406,0.467,0.434,56,82,64,88,{}
+logreg_tfidf,0.959,0.967,0.963,116,5,4,165,{'clf__C': 10}
+logreg_emb,0.872,0.967,0.917,116,17,4,153,{'C': 0.01}
+svm_emb,0.943,0.967,0.955,116,7,4,163,"{'C': 1, 'gamma': 'scale'}"

@@ -1,0 +1,5 @@
+﻿Encodeur,c_v clusters (c-TF-IDF),c_v BERTopic (chunks),Topics BERTopic
+TF-IDF + SVD,"0,941","0,924",44
+e5,"0,948","0,778",13
+MiniLM,"0,956","0,866",52
+Topics aléatoires,"≈ 0,43","≈ 0,43",—

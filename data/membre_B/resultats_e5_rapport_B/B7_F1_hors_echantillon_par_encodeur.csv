@@ -1,0 +1,4 @@
+﻿Encodeur,F1 LR embeddings,F1 SVM embeddings
+TF-IDF + SVD,"0,917","0,955"
+e5,"0,979","0,983"
+MiniLM,"0,975","0,983"

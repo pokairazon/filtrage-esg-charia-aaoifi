@@ -1,0 +1,263 @@
+
+DOMH (Dominari Holdings Inc.) actifs=112,907,000
+   ? DividendsPayableCurrentAndNoncurrent                                 10,335,000
+   ? TaxesPayableCurrentAndNoncurrent                                      7,318,000
+
+LZB (LA-Z-BOY INC) actifs=1,922,162,000
+   ? LeaseLiabilityCurrent                                                80,592,000
+   ? LeaseLiabilityNoncurrent                                            410,265,000
+
+FIZZ (NATIONAL BEVERAGE CORP) actifs=672,860,000
+   (aucune ligne suspecte : probablement vraiment sans dette)
+
+ROG (ROGERS CORP) actifs=1,429,900,000
+   (aucune ligne suspecte : probablement vraiment sans dette)
+
+WMK (WEIS MARKETS INC) actifs=2,027,359,000
+   ? PostretirementBenefitObligations                                     33,391,000
+
+WSM (WILLIAMS SONOMA INC) actifs=5,301,607,000
+   (aucune ligne suspecte : probablement vraiment sans dette)
+
+BCHT (Birchtech Corp.) actifs=9,237,718
+   (aucune ligne suspecte : probablement vraiment sans dette)
+
+KRFG (King Resources Global, Inc.) actifs=3,924
+   (aucune ligne suspecte : probablement vraiment sans dette)
+
+POWI (POWER INTEGRATIONS INC) actifs=772,207,000
+   ? TaxesPayableCurrent                                                     962,000
+
+INCY (INCYTE CORP) actifs=6,957,973,000
+   ? DebtSecuritiesAvailableForSaleExcludingAccruedInterestCurrent       482,787,000
+   ? FinanceLeaseLiabilityCurrent                                          4,516,000
+   ? FinanceLeaseLiabilityNoncurrent                                      30,199,000
+   ? DebtSecuritiesAvailableForSaleAmortizedCostExcludingAccruedInterestAfterAllowanceForCreditLossCurrent      480,793,000
+   ? DebtSecuritiesAvailableForSaleAllowanceForCreditLoss                          0
+
+VCEL (Vericel Corp) actifs=487,969,000
+   ? ShortTermInvestments                                                 37,407,000
+   ? AvailableForSaleSecuritiesDebtSecuritiesNoncurrent                   61,395,000
+
+ENVB (Enveric Biosciences, Inc.) actifs=5,095,941
+   (aucune ligne suspecte : probablement vraiment sans dette)
+
+MCRI (MONARCH CASINO & RESORT INC) actifs=712,849,000
+   ? ConstructionPayableCurrent                                           50,209,000
+
+SAM (BOSTON BEER CO INC) actifs=1,193,595,000
+   (aucune ligne suspecte : probablement vraiment sans dette)
+
+GEOS (GEOSPACE TECHNOLOGIES CORP) actifs=153,037,000
+   ? ShortTermInvestments                                                          0
+
+KVHI (KVH INDUSTRIES INC \DE\) actifs=151,500,000
+   (aucune ligne suspecte : probablement vraiment sans dette)
+
+STRA (Strategic Education, Inc.) actifs=2,038,540,000
+   ? TaxesPayableCurrent                                                           0
+
+ISRG (INTUITIVE SURGICAL INC) actifs=20,458,700,000
+   ? LiabilitiesOtherThanLongtermDebtNoncurrent                          510,800,000
+
+INO (INOVIO PHARMACEUTICALS, INC.) actifs=74,310,035
+   ? ShortTermInvestments                                                 14,239,145
+
+QLYS (QUALYS, INC.) actifs=1,095,081,000
+   ? DebtSecuritiesAvailableForSaleExcludingAccruedInterestCurrent       195,681,000
+   ? DebtSecuritiesAvailableForSaleAmortizedCostExcludingAccruedInterestAfterAllowanceForCreditLossNoncurrent      250,868,000
+
+IPGP (IPG PHOTONICS CORP) actifs=2,424,280,000
+   ? ShortTermInvestments                                                435,538,000
+   ? LongTermInvestments                                                  76,533,000
+
+TROW (PRICE T ROWE GROUP INC) actifs=14,341,800,000
+   (aucune ligne suspecte : probablement vraiment sans dette)
+
+BBW (BUILD-A-BEAR WORKSHOP INC) actifs=289,956,000
+   (aucune ligne suspecte : probablement vraiment sans dette)
+
+GALT (GALECTIN THERAPEUTICS INC) actifs=19,532,000
+   ? ConvertibleNotePayableAndAccruedInterestNetOfDebtDiscountRelatedPartyCurrent                0
+   ? DividendsPayableCurrent                                                  63,000
+   ? ConvertibleNotePayableAndAccruedInterestNetOfDebtDiscountRelatedPartyNonCurrent       32,702,000
+   ? BorrowingAndAccruedInterestUnderLineOfCreditNetOfDebtDiscountRelatedPartyNoncurrent      101,033,000
+
+DMLP (DORCHESTER MINERALS, L.P.) actifs=309,554,000
+   (aucune ligne suspecte : probablement vraiment sans dette)
+
+MXCT (MAXCYTE, INC.) actifs=202,507,000
+   ? ShortTermInvestments                                                 82,979,000
+   ? LongTermInvestments                                                  52,570,000
+
+DLB (Dolby Laboratories, Inc.) actifs=3,227,760,000
+   ? ShortTermInvestments                                                    703,000
+   ? LongTermInvestments                                                  80,205,000
+
+PEN (Penumbra Inc) actifs=1,826,519,000
+   ? AvailableForSaleSecuritiesDebtSecuritiesCurrent                     357,919,000
+   ? FinanceLeaseLiabilityCurrent                                          2,393,000
+   ? FinanceLeaseLiabilityNoncurrent                                      20,714,000
+
+NGNE (Neurogene Inc.) actifs=288,604,000
+   ? ShortTermInvestments                                                165,168,000
+   ? FinanceLeaseLiabilityCurrent                                             14,000
+   ? FinanceLeaseLiabilityNoncurrent                                           5,000
+
+MOJO (EQUATOR Beverage Co) actifs=1,191,046
+   (aucune ligne suspecte : probablement vraiment sans dette)
+
+DTST (Data Storage Corp) actifs=43,022,474
+   ? PayableToPurchaserOfDiscontinuedOperation                                15,889
+
+BRVO (Bravo Multinational Inc.) actifs=111
+   (aucune ligne suspecte : probablement vraiment sans dette)
+
+VUZI (Vuzix Corp) actifs=40,071,807
+   ? TaxesPayableCurrent                                                      49,513
+
+RKDA (Arcadia Biosciences, Inc.) actifs=6,546,000
+   ? ShortTermInvestments                                                  4,304,000
+
+ANVS (Annovis Bio, Inc.) actifs=21,081,625
+   (aucune ligne suspecte : probablement vraiment sans dette)
+
+STME (Stimcell Energetics Inc.) actifs=21,222
+   ? NotesAndAdvancesDueToRelatedParties                                     469,874
+
+CARG (CarGurus, Inc.) actifs=661,897,000
+   (aucune ligne suspecte : probablement vraiment sans dette)
+
+CTMX (CytomX Therapeutics, Inc.) actifs=151,566,000
+   ? AvailableForSaleSecuritiesDebtSecuritiesCurrent                     124,385,000
+
+QTRX (Quanterix Corp) actifs=418,766,000
+   ? AvailableForSaleSecuritiesDebtSecuritiesCurrent                      88,393,000
+
+MQ (Marqeta, Inc.) actifs=1,525,033,000
+   ? AvailableForSaleSecuritiesDebtSecuritiesCurrent                      62,483,000
+   ? CustomerLiabilityFundsPayableAndOtherAmountsDueToCustomersCurrent      306,891,000
+
+ARRT (Artisan Consumer Goods, Inc.) actifs=9,870
+   (aucune ligne suspecte : probablement vraiment sans dette)
+
+PHIO (Phio Pharmaceuticals Corp.) actifs=21,487,000
+   (aucune ligne suspecte : probablement vraiment sans dette)
+
+TMQ (Trilogy Metals Inc.) actifs=157,304,000
+   (aucune ligne suspecte : probablement vraiment sans dette)
+
+DUOL (Duolingo, Inc.) actifs=1,992,182,000
+   ? DebtSecuritiesHeldToMaturityAmortizedCostAfterAllowanceForCreditLossCurrent      104,078,000
+   ? LongTermInvestments                                                 135,098,000
+
+PJT (PJT Partners Inc.) actifs=1,843,250,000
+   ? TaxesPayableCurrentAndNoncurrent                                      5,227,000
+
+COUR (Coursera, Inc.) actifs=1,000,000,000
+   (aucune ligne suspecte : probablement vraiment sans dette)
+
+KROS (Keros Therapeutics, Inc.) actifs=338,021,000
+   (aucune ligne suspecte : probablement vraiment sans dette)
+
+GRAL (GRAIL, Inc.) actifs=2,922,015,000
+   ? DebtSecuritiesAvailableForSaleExcludingAccruedInterestCurrent       654,703,000
+
+WRAP (WRAP TECHNOLOGIES, INC.) actifs=15,418,000
+   (aucune ligne suspecte : probablement vraiment sans dette)
+
+VIR (Vir Biotechnology, Inc.) actifs=1,002,823,000
+   ? LongTermInvestments                                                 314,575,000
+
+SEER (Seer, Inc.) actifs=296,083,000
+   ? AvailableForSaleSecuritiesDebtSecuritiesCurrent                     138,612,000
+   ? AvailableForSaleSecuritiesDebtSecuritiesNoncurrent                   54,686,000
+
+ALAB (Astera Labs, Inc.) actifs=1,531,823,000
+   ? AvailableForSaleSecuritiesDebtSecuritiesCurrent                   1,021,205,000
+
+GDYN (GRID DYNAMICS HOLDINGS, INC.) actifs=612,890,000
+   (aucune ligne suspecte : probablement vraiment sans dette)
+
+NCRA (NOCERA, INC.) actifs=10,111,219
+   ? DividendsPayableCurrent                                                 177,326
+   ? FinancialLiabilityAtFvtpl                                             7,205,666
+
+TW (Tradeweb Markets Inc.) actifs=8,189,557,000
+   ? PayablesToBrokerDealersAndClearingOrganizations                       3,363,000
+
+ERAS (Erasca, Inc.) actifs=396,154,000
+   (aucune ligne suspecte : probablement vraiment sans dette)
+
+IMRX (Immuneering Corp) actifs=231,985,010
+   ? DebtSecuritiesAvailableForSaleExcludingAccruedInterestCurrent        44,186,244
+   ? DebtSecuritiesAvailableForSaleExcludingAccruedInterestNoncurrent       44,183,186
+
+QSI (Quantum-Si Inc) actifs=245,607,000
+   ? AvailableForSaleSecuritiesDebtSecuritiesCurrent                     141,271,000
+   ? AvailableForSaleSecuritiesDebtSecuritiesNoncurrent                   52,855,000
+
+WETH (Wetouch Technology Inc.) actifs=140,637,048
+   (aucune ligne suspecte : probablement vraiment sans dette)
+
+CPTKW (Crown PropTech Acquisitions) actifs=5,789,667
+   (aucune ligne suspecte : probablement vraiment sans dette)
+
+HIPO (Hippo Holdings Inc.) actifs=1,905,500,000
+   ? DebtSecuritiesAvailableForSaleExcludingAccruedInterestNoncurrent      293,400,000
+   ? DebtSecuritiesAvailableForSaleExcludingAccruedInterestCurrent       152,500,000
+   ? AvailableForSaleSecuritiesDebtSecurities                            445,900,000
+   ? ReinsurancePayable                                                  304,400,000
+   ? SurplusNotes                                                         47,900,000
+   ? DebtSecuritiesAvailableForSaleAmortizedCostExcludingAccruedInterestAfterAllowanceForCreditLossNoncurrent      291,700,000
+   ? DebtSecuritiesAvailableForSaleAmortizedCostExcludingAccruedInterestAfterAllowanceForCreditLossCurrent      152,500,000
+
+IVVD (Invivyd, Inc.) actifs=276,883,000
+   (aucune ligne suspecte : probablement vraiment sans dette)
+
+CYN (Cyngn Inc.) actifs=50,053,215
+   ? ShortTermInvestments                                                 33,736,091
+
+GXAI (GAXOS.AI INC.) actifs=13,421,545
+   ? OtherShortTermInvestments                                            11,345,187
+
+MBLY (Mobileye Global Inc.) actifs=12,492,000,000
+   (aucune ligne suspecte : probablement vraiment sans dette)
+
+AIEV (Thunder Power Holdings, Inc.) actifs=13,172,567
+   ? ShortTermInvestments                                                        933
+   ? UnderwriterFeePayableCurrent                                          2,921,250
+
+FISN (DEEP FISSION, INC.) actifs=24,691,085
+   (aucune ligne suspecte : probablement vraiment sans dette)
+
+MLYS (Mineralys Therapeutics, Inc.) actifs=661,806,000
+   ? DebtSecuritiesCurrent                                               483,714,000
+
+LGSP (LEGEND SPICES, INC.) actifs=0
+   ? TaxesPayableCurrent                                                           0
+
+GAFC (Guru App Factory Corp) actifs=0
+   (aucune ligne suspecte : probablement vraiment sans dette)
+
+FRNM (Freenome, Inc.) actifs=92,779,988
+   (aucune ligne suspecte : probablement vraiment sans dette)
+
+HIT (Health In Tech, Inc.) actifs=23,089,961
+   (aucune ligne suspecte : probablement vraiment sans dette)
+
+MRLN (Merlin, Inc.) actifs=263,149,350
+   ? ShortTermPrepaidInsurance                                               203,802
+   ? CashUnderwritingFeePayable                                            1,000,000
+   ? DeferredUnderwritingFeePayableNoncurrent                              8,750,000
+
+HCACR (Hall Chadwick Acquisition Corp) actifs=208,559,328
+   (aucune ligne suspecte : probablement vraiment sans dette)
+
+==========================================================================================
+ENTREPRISES ABSENTES DES FSDS (5) :
+   MARPS    MARINE PETROLEUM TRUST                        0001193125-25-222224
+   PVL      Permianville Royalty Trust                    0001104659-26-033412
+   RAKR     Rainmaker Worldwide Inc.                      0001493152-26-050246
+   PARK     Park Dental Partners, Inc.                    0001104659-26-034593
+   YSS      York Space Systems Inc.                       0001628280-26-019923
