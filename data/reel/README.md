@@ -1,6 +1,6 @@
 # Données réelles (scénario B)
 
-## Reçu du membre A le 20/12/2026
+## Reçu de Mohamed Choukri le 20/12/2026
 | Dossier | Contenu | Statut |
 |---|---|---|
 | `A3_financier/` | `financial_clean.parquet/.csv` (355 entreprises retenues), `financial_data.parquet/.csv` (396, avant nettoyage), `exclusions.csv` (41 hors périmètre et leur motif), `couverture.txt`, `dictionnaire_variables.csv`, `dette_audit.csv`, `diag_*.txt`, `verif_devises.txt`, `conflits.csv` (vide), `valeurs_brutes.csv` | **réel**, utilisé par `run_pipeline.py reel-financier` |

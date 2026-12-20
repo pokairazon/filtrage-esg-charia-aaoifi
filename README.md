@@ -1,16 +1,18 @@
 # Filtrage sémantique et conformité charia (AAOIFI n°21) : projet intégré
 
-> Chaque section du notebook indique son auteur (membre A, B, C ou intégration). Le tableau « Qui a fait quoi »
+> Chaque section du notebook indique son auteur (Mohamed Choukri, Abdellah Karrouchi, Ranya Chebani ou intégration). Le tableau « Qui a fait quoi »
 > est en tête du notebook et dans `docs/METHODOLOGIE.md`, section 0.
+>
+> **Équipe** : A = Mohamed Choukri (données et finance), B = Abdellah Karrouchi (embeddings et non supervisé), C = Ranya Chebani (filtrage et validation). Les lettres A, B, C qui restent dans le texte et les noms de dossiers (`membre_B/`, `partie_B/`) désignent ces trois personnes ; les étapes A1 à A4 sont celles de Mohamed Choukri.
 
 Projet de Machine Learning « Filtrage des entreprises selon leurs activités et leur conformité financière
 à la charia ». Ce dossier **intègre** les travaux des trois membres dans une seule pipeline :
 
-- **Membre A** (données et finance) : Item 1 des 10-K, données FSDS, ratios AAOIFI -> `companies`, `ratios`.
-- **Membre B** (embeddings et non supervisé) : 3 encodeurs comparés (E5 retenu), UMAP, HDBSCAN, baseline PCA + K-means,
+- **Mohamed Choukri** (données et finance) : Item 1 des 10-K, données FSDS, ratios AAOIFI -> `companies`, `ratios`.
+- **Abdellah Karrouchi** (embeddings et non supervisé) : 3 encodeurs comparés (E5 retenu), UMAP, HDBSCAN, baseline PCA + K-means,
   BERTopic, cohérence, embeddings gaussiens, corpus synthétique interne, classifieur léger (CV imbriquée) et interprétabilité.
   Son code est intégré **sans modification** dans `src/partie_B/`, ses sorties dans `data/membre_B/`.
-- **Membre C** (filtrage, validation, intégration) : requêtes, similarités, seuils, annotation, kappas, fusion.
+- **Ranya Chebani** (filtrage, validation, intégration) : requêtes, similarités, seuils, annotation, kappas, fusion.
 
 > **Ce qui est réel et ce qui est simulé.** Les résultats sur **données réelles** (10-K 2025, SEC) sont : la validation
 > des textes A2 et des finances A3, et les ratios AAOIFI sur la base actifs pour 355 entreprises, vérifiés contre le
@@ -48,7 +50,7 @@ esg_charia_integre/
 │   ├── evaluation.py            # métriques, AUC, bootstrap, Cohen, Fleiss, analyse d'erreurs
 │   ├── plots.py                 # figures
 │   └── pipeline.py              # chaîne complète du scénario B
-├── src/partie_B/                # code du membre B, copié tel quel (embed, cluster, classify, synth, plots)
+├── src/partie_B/                # code d'Abdellah Karrouchi, copié tel quel (embed, cluster, classify, synth, plots)
 ├── notebooks/projet_principal.ipynb   (+ _construire_notebook.py qui le régénère)
 ├── data/synthetique/            # corpus du groupe, embeddings E5 (C), annotations, finances simulées
 ├── data/membre_B/               # toutes les sorties de B (TF-IDF, gaussiens, corpus interne) + tableaux E5 de son rapport

@@ -16,7 +16,7 @@ DATA_SYNTH = DATA / "synthetique"
 DATA_REEL = DATA / "reel"
 OUTPUTS = RACINE / "outputs"
 
-# Données réelles livrées par le membre A (voir data/reel/README.md)
+# Données réelles livrées par Mohamed Choukri (voir data/reel/README.md)
 REEL_TEXTES = DATA_REEL / "A2_textes" / "companies.parquet"          # A2 : 29 396 passages E5, 396 entreprises
 REEL_FINANCES = DATA_REEL / "A3_financier" / "financial_clean.parquet" # A3 : 355 entreprises
 REEL_EXCLUSIONS = DATA_REEL / "A3_financier" / "exclusions.csv"
@@ -30,7 +30,7 @@ SEED = 42
 #   nom interne (requêtes, labels.csv)  ->  nom du secteur dans la vérité synthétique
 # --------------------------------------------------------------------------------------------
 CATEGORIES = ["alcool", "armement", "finance_a_interet", "jeux_de_hasard", "tabac"]
-# Groupe « sensible » attribué par le membre A d'après le code SIC (plan d'échantillonnage A1).
+# Groupe « sensible » attribué par Mohamed Choukri d'après le code SIC (plan d'échantillonnage A1).
 # Ce N'EST PAS une annotation : un code SIC décrit l'activité principale déclarée, pas une activité
 # secondaire. Il sert seulement de contrôle de cohérence (proxy) et à décrire les clusters.
 SENS_GROUP_VERS_CATEGORIE = {
@@ -58,7 +58,7 @@ CAT_VERS_SECTEUR = {
 #   denominateur : colonne utilisée au dénominateur de R1 et R2
 #   seuils       : r1 (dette portant intérêt), r2 (trésorerie + placements portant intérêt),
 #                  r3 (revenus non permis / chiffre d'affaires) ; None = critère non appliqué
-#   inegalite    : "<" (strict, convention du membre A) ou "<=" (« ne dépasse pas »)
+#   inegalite    : "<" (strict, convention de Mohamed Choukri) ou "<=" (« ne dépasse pas »)
 # Sources : voir docs/METHODOLOGIE.md, section 5 (table comparative et références).
 # --------------------------------------------------------------------------------------------
 VARIANTES_AAOIFI = {

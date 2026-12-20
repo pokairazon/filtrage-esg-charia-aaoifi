@@ -1,6 +1,6 @@
-# Volet financier - données réelles A3
+# Volet financier - données RÉELLES A3 (Mohamed Choukri)
 
-Exécution : 2026-12-20 22:52
+Exécution : 2026-12-20 23:08
 Fichier : financial_clean.parquet (355 entreprises)
 Variantes calculables : ['AAOIFI_actifs', 'MSCI_FTSE_actifs']
 Variante de référence du tableau détaillé : AAOIFI_actifs

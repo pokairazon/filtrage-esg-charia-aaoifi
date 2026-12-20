@@ -8,7 +8,7 @@ Formules (variante principale AAOIFI_SS21, D = capitalisation boursière) :
     R3 = (revenus d'intérêts + revenus d'activités interdites) / CA  < 5 %
     D  = nombre d'actions x cours de clôture
 
-Règles de gestion des données manquantes (identiques au code a4_2_ratios.py du membre A) :
+Règles de gestion des données manquantes (identiques au code a4_2_ratios.py de Mohamed Choukri) :
   * un ratio n'est calculé que si le numérateur est présent et le dénominateur > 0 ;
   * un critère non calculable vaut <NA>, JAMAIS « conforme » ;
   * statut = "non_conforme" si AU MOINS un critère échoue (même si d'autres sont <NA>),

@@ -121,7 +121,7 @@ def main():
             clusters=a.clusters, sortie=a.sortie or config.OUTPUTS / "scenario_B_reel" / "complet",
             cours=a.cours, exclusions=a.exclusions or (config.REEL_EXCLUSIONS if not a.financiers else None),
             meta_A1=config.REEL_META_A1 if config.REEL_META_A1.exists() else None,
-            provenance="SCÉNARIO B - données réelles (SEC EDGAR, membre A)")
+            provenance="SCÉNARIO B - données réelles (SEC EDGAR, Mohamed Choukri)")
         print(out["validation"].tableau().to_string())
         print(out["situations"].to_string())
         if out["controle_sic"] is not None:

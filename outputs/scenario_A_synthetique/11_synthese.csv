@@ -14,7 +14,7 @@ Verdicts modifiés capitalisation -> actifs,30.8%,SIMULÉ
 Fusion stricte : précision / rappel / F1,0.957/0.797/0.870,SIMULÉ
 Fusion + relecture des désaccords C/B : précision / rappel / F1,0.963/0.746/0.841,SIMULÉ
 Kappa Q / F,0.107,SIMULÉ
-[RÉEL] Finances A3 : entreprises analysées,355,"réel (FSDS, membre A)"
+[RÉEL] Finances A3 : entreprises analysées,355,"réel (FSDS, Mohamed Choukri)"
 [RÉEL] Base actifs : conformes / non conformes / indéterminées,42/174/139,"réel, partiel (R3 souvent non calculable)"
 [RÉEL] Variante principale (capitalisation),non calculable : cours A4.1 attendus,à venir
 [RÉEL] Textes A2 : entreprises / passages,396 / 29396,"réel, validé"

@@ -8,11 +8,13 @@ enregistrés dans `outputs/scenario_A_synthetique/`. Aucun chiffre ne concerne e
 
 ## 0. Qui a fait quoi, et comment les travaux s'assemblent
 
+> **Équipe** : A = Mohamed Choukri (données et finance), B = Abdellah Karrouchi (embeddings et non supervisé), C = Ranya Chebani (filtrage et validation). Les lettres A, B, C qui restent dans le texte et les noms de dossiers (`membre_B/`, `partie_B/`) désignent ces trois personnes ; les étapes A1 à A4 sont celles de Mohamed Choukri.
+
 | Membre | Ce qu'il a fait | Livrables utilisés ici | Où dans le projet intégré |
 |---|---|---|---|
-| **A : données et finance** | collecte SEC EDGAR (10-K 2025), Item 1, nettoyage et découpage (A1, A2), FSDS (A3), ratios AAOIFI avec règles de données manquantes (A4) | `companies`, `ratios` (à livrer en CSV), `a4_2_ratios.py`, fichier A1 provisoire | `aaoifi.py` reprend ses règles ; section 7 et 10 du notebook ; `contributions/membre_A_reference/` |
-| **B : embeddings et non supervisé** | 3 encodeurs gelés comparés (TF-IDF+SVD, E5, MiniLM ; E5 retenu), UMAP + HDBSCAN, baseline PCA + K-means, grille d'hyperparamètres, c-TF-IDF et clusters nommés, BERTopic, cohérence c_v / NPMI contre topics aléatoires, validation sur embeddings gaussiens, corpus synthétique interne (`synth.py`), classifieur léger (dummy, LR TF-IDF, LR et SVM sur embeddings, CV imbriquée), interprétabilité (coefficients TF-IDF, chunks explicatifs), rapport (sections 1.4, 2, 4.3) | tout `esg_partie_B/` | code **non modifié** dans `src/partie_B/`, sorties dans `data/membre_B/`, tableaux E5 de son rapport dans `data/membre_B/resultats_e5_rapport_B/` ; section 3, 6.2 à 6.4 et second avis en 8 du notebook |
-| **C : filtrage et validation** | requêtes, encodage E5 des chunks et requêtes, similarité cosinus, z-score, échantillon d'annotation, annotation (A, B, C), kappas | zip « projet amrani » | `semantic.py` reprend ses calculs ; sections 4, 5, 6.1 |
+| **Mohamed Choukri (A) : données et finance** | collecte SEC EDGAR (10-K 2025), Item 1, nettoyage et découpage (A1, A2), FSDS (A3), ratios AAOIFI avec règles de données manquantes (A4) | `companies`, `ratios` (à livrer en CSV), `a4_2_ratios.py`, fichier A1 provisoire | `aaoifi.py` reprend ses règles ; section 7 et 10 du notebook ; `contributions/membre_A_reference/` |
+| **Abdellah Karrouchi (B) : embeddings et non supervisé** | 3 encodeurs gelés comparés (TF-IDF+SVD, E5, MiniLM ; E5 retenu), UMAP + HDBSCAN, baseline PCA + K-means, grille d'hyperparamètres, c-TF-IDF et clusters nommés, BERTopic, cohérence c_v / NPMI contre topics aléatoires, validation sur embeddings gaussiens, corpus synthétique interne (`synth.py`), classifieur léger (dummy, LR TF-IDF, LR et SVM sur embeddings, CV imbriquée), interprétabilité (coefficients TF-IDF, chunks explicatifs), rapport (sections 1.4, 2, 4.3) | tout `esg_partie_B/` | code **non modifié** dans `src/partie_B/`, sorties dans `data/membre_B/`, tableaux E5 de son rapport dans `data/membre_B/resultats_e5_rapport_B/` ; section 3, 6.2 à 6.4 et second avis en 8 du notebook |
+| **Ranya Chebani (C) : filtrage et validation** | requêtes, encodage E5 des chunks et requêtes, similarité cosinus, z-score, échantillon d'annotation, annotation (A, B, C), kappas | zip « projet amrani » | `semantic.py` reprend ses calculs ; sections 4, 5, 6.1 |
 | **Intégration** | contrôles d'interface, finances simulées, module AAOIFI (variantes, indicateur), fusion, évaluation, scénario B | — | `src/esg_charia/`, sections 1, 2, 7 à 11 |
 
 Le **contrat d'interface** : la clé commune est le **CIK** (entier). Un passage est identifié par
@@ -70,7 +72,7 @@ Le fichier réel provisoire de A (`A1_item1_entreprises_PROVISOIRE.csv`, 400 ent
 
 ---
 
-## 2. Embeddings et approche non supervisée (membre B)
+## 2. Embeddings et approche non supervisée (Abdellah Karrouchi)
 
 Réutilisés sans relance (fichiers TF-IDF présents ; résultats E5 et MiniLM recopiés du rapport de B, exécutions du 17 et 19 déc. sur son PC).
 
@@ -149,19 +151,19 @@ l'embedding moyen, comme B l'avait écrit).
 - R1 = dette portant intérêt / capitalisation boursière < 30 %
 - R2 = (trésorerie + placements portant intérêt) / capitalisation boursière < 30 %
 - R3 = (revenus d'intérêts + revenus d'activités interdites) / chiffre d'affaires < 5 %
-- capitalisation = actions × cours de clôture au 31/12/2025 (convention du membre A)
+- capitalisation = actions × cours de clôture au 31/12/2025 (convention de Mohamed Choukri)
 
 ### 5.2 Versions et interprétations de la norme (toutes calculées, une seule principale)
 
 | Variante (code) | Dénominateur | R1 / R2 / R3 | Rôle |
 |---|---|---|---|
 | `AAOIFI_SS21` | capitalisation | 30 % / 30 % / 5 % | **principale** (texte de la norme) |
-| `AAOIFI_actifs` | total des actifs | 30 % / 30 % / 5 % | sensibilité : décision d'équipe du membre A (base comptable 100 % SEC) |
+| `AAOIFI_actifs` | total des actifs | 30 % / 30 % / 5 % | sensibilité : décision d'équipe de Mohamed Choukri (base comptable 100 % SEC) |
 | `MSCI_FTSE_actifs` | total des actifs | 33,33 % / 33,33 % / 5 % | sensibilité : interprétation d'indices |
 | `DJIM_SP_cap` | capitalisation | 33 % / non appliqué / 5 % | sensibilité : méthodologies DJIM et S&P depuis 2023 (qui lissent la capitalisation sur 24 ou 36 mois) |
 
 Points documentés :
-- **Inégalité** : le code suit la convention stricte du membre A (`<`). Certains textes disent « ne doit pas
+- **Inégalité** : le code suit la convention stricte de Mohamed Choukri (`<`). Certains textes disent « ne doit pas
   dépasser » (`≤`). Le paramètre `inegalite` permet de basculer ; l'effet ne concerne que les valeurs exactement au seuil.
 - **Moyenne de la capitalisation** : la norme ne fixe pas de période dans les sources consultées ; les indices
   lissent sur 24 ou 36 mois. Ici, une seule date (limite : sensibilité au cours du jour).
@@ -232,7 +234,7 @@ quelques ratios et par comparaison avec un indice charia publié.
 - Erreurs de la fusion : 15 « À VÉRIFIER » (données incomplètes), 13 faux signalements sémantiques,
   4 conformes à tort à cause de R3 en borne basse, 1 activité exclue non détectée.
 
-## 9. Données réelles du membre A reçues (A1 à A3, 20/12/2026)
+## 9. Données réelles de Mohamed Choukri reçues (A1 à A3, 20/12/2026)
 
 **Reçu** : `financial_clean` (355 entreprises), `financial_data` (396), exclusions (41), diagnostics de dette,
 couverture, et un échantillon de contrôle des textes A2 (200 passages). **Pas reçu** : les textes complets
@@ -295,7 +297,7 @@ le jugement.
 (209 entreprises) ; la règle des 13 dettes « ligne sans valeur » ; la relecture des 32 écarts > 25 % et des
 6 dettes supérieures aux actifs (EAF, GALT, CYDY, TKLS, KPTIQ, EMBC).
 
-## 9 bis. Fichiers du membre B encore sur son PC
+## 9 bis. Fichiers d'Abdellah Karrouchi encore sur son PC
 
 Le dossier partagé `esg_partie_B/outputs/` ne contient que l'encodeur TF-IDF+SVD. À verser dans
 `data/membre_B/donnees_groupe/` (même arborescence que `run_real.py`) :

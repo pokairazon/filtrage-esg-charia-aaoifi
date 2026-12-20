@@ -48,7 +48,7 @@ def charger_labels(chemin, rapport: RapportValidation) -> pd.DataFrame:
 def creer_echantillon_annotation(z_max: pd.Series, companies: pd.DataFrame, dossier, n=(32, 24, 24), n_communs=15,
                                  seed=config.SEED, passages: pd.Series | None = None, max_car=3000) -> pd.Index:
     """Échantillon stratifié par score (25 % hauts / 35 % moyens / 40 % bas), comme dans le notebook du
-    membre C, avec un sous-ensemble commun aux 3 annotateurs. N'écrase JAMAIS des fichiers existants."""
+    Ranya Chebani, avec un sous-ensemble commun aux 3 annotateurs. N'écrase JAMAIS des fichiers existants."""
     dossier = Path(dossier)
     if all((dossier / f"a_annoter_{w}.csv").exists() for w in "ABC"):
         return pd.Index(pd.read_csv(dossier / "echantillon_scores.csv")["cik"])

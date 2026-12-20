@@ -1,9 +1,9 @@
 """
-Partie B (membre B) sur les DONNÉES RÉELLES : embeddings entreprise, UMAP + HDBSCAN, baseline
+Partie B (Abdellah Karrouchi) sur les DONNÉES RÉELLES : embeddings entreprise, UMAP + HDBSCAN, baseline
 PCA + K-means, mots-clés c-TF-IDF, BERTopic (optionnel) et classifieurs de B (si annotations réelles).
 
 Réutilise le code de B tel quel (src/partie_B/embed.py, cluster.py, classify.py) et les passages
-du membre A : AUCUN re-découpage, l'alignement se fait par la clé (cik, chunk_id).
+de Mohamed Choukri : AUCUN re-découpage, l'alignement se fait par la clé (cik, chunk_id).
 
 Pré-requis (sur le PC) : les embeddings E5 des passages de A, produits une seule fois par
     python run_pipeline.py reel --encoder
@@ -33,7 +33,7 @@ import matplotlib.pyplot as plt  # noqa: E402
 import numpy as np  # noqa: E402
 import pandas as pd  # noqa: E402
 
-import cluster as CU  # noqa: E402  (code du membre B, inchangé)
+import cluster as CU  # noqa: E402  (code d'Abdellah Karrouchi, inchangé)
 import embed as EB  # noqa: E402
 from esg_charia import config  # noqa: E402
 from esg_charia.io_validation import (RapportValidation, charger_chunk_embeddings, charger_metadonnees_A1,  # noqa: E402

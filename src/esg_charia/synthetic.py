@@ -2,8 +2,8 @@
 Scénario A : données synthétiques.
 
 Le corpus du groupe (390 entreprises fictives « Societe_XXXX », 13 secteurs, textes Item 1, vérité
-connue) est RÉUTILISÉ tel quel : ses textes ont déjà été encodés par E5 (membre C) et classés par
-le membre B. Il lui manque seulement des variables financières BRUTES : ratios.csv ne donne que des
+connue) est RÉUTILISÉ tel quel : ses textes ont déjà été encodés par E5 (Ranya Chebani) et classés par
+Abdellah Karrouchi. Il lui manque seulement des variables financières BRUTES : ratios.csv ne donne que des
 ratios déjà rapportés aux actifs, ce qui ne permet ni de tester les formules ni le dénominateur
 « capitalisation boursière » de la norme.
 
@@ -33,7 +33,7 @@ CAP_SUR_ACTIFS = {"banking": 0.12, "reit": 0.8}
 
 
 def generer_financiers(ratios_groupe: pd.DataFrame, verite: pd.DataFrame, seed: int = config.SEED) -> pd.DataFrame:
-    """États financiers complets (la « vérité financière »), au schéma de ratios.parquet du membre A."""
+    """États financiers complets (la « vérité financière »), au schéma de ratios.parquet de Mohamed Choukri."""
     rng = np.random.default_rng(seed)
     df = ratios_groupe.merge(verite[["cik", "secteur_vrai"]], on="cik", how="left", validate="1:1")
     n = len(df)
@@ -63,7 +63,7 @@ def generer_financiers(ratios_groupe: pd.DataFrame, verite: pd.DataFrame, seed: 
 
 def observer(fin_complet: pd.DataFrame, seed: int = config.SEED, impure_disponible: bool = False,
              taux=None) -> pd.DataFrame:
-    """Version « observée » : on retire des valeurs comme dans les vraies données du membre A.
+    """Version « observée » : on retire des valeurs comme dans les vraies données de Mohamed Choukri.
 
     - impure_income_est vide (comme dans ratios.parquet : il n'est pas publié) sauf si impure_disponible ;
     - cours absent (ticker non ordinaire)  -> price et market_cap vides ;

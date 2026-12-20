@@ -162,7 +162,7 @@ def cv_seuils(z: pd.DataFrame, labels: pd.DataFrame, par_categorie=True,
 
 
 # --------------------------------------------------------------------------------------------
-# Classifieur léger (méthodologie du membre B) : comparaison au filtre par seuils
+# Classifieur léger (méthodologie d'Abdellah Karrouchi) : comparaison au filtre par seuils
 # --------------------------------------------------------------------------------------------
 def _logreg():
     return GridSearchCV(make_pipeline(StandardScaler(), LogisticRegression(class_weight="balanced", max_iter=5000)),

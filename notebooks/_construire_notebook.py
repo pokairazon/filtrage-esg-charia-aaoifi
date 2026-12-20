@@ -12,15 +12,17 @@ code = lambda s: cells.append(nbf.v4.new_code_cell(s.strip()))
 md(r"""
 # Filtrage des entreprises selon leurs activités et leur conformité financière à la charia (AAOIFI n°21)
 
-**Projet intégré** : données et ratios (membre A), embeddings et non supervisé (membre B), filtrage, validation et intégration (membre C).
+**Projet intégré** : données et ratios (Mohamed Choukri), embeddings et non supervisé (Abdellah Karrouchi), filtrage, validation et intégration (Ranya Chebani).
 
 ### Qui a fait quoi
 
+> **Équipe** : A = Mohamed Choukri (données et finance), B = Abdellah Karrouchi (embeddings et non supervisé), C = Ranya Chebani (filtrage et validation). Les lettres A, B, C qui restent dans le texte et les noms de dossiers (`membre_B/`, `partie_B/`) désignent ces trois personnes ; les étapes A1 à A4 sont celles de Mohamed Choukri.
+
 | Partie | Auteur | Sections du notebook | Code |
 |---|---|---|---|
-| Collecte SEC EDGAR, Item 1, nettoyage, découpage, données FSDS, ratios AAOIFI (règles NA, R3 borne basse, base actifs) | **Membre A** | 7 (règles reprises), 10.1 | `contributions/membre_A_reference/`, archive `projet_lamrani_v9.zip` |
-| Embeddings (3 encodeurs, E5 retenu), UMAP, HDBSCAN, baseline PCA + K-means, c-TF-IDF, BERTopic, cohérence, embeddings gaussiens, corpus synthétique interne, classifieur léger (dummy, LR TF-IDF, LR et SVM sur embeddings, CV imbriquée), interprétabilité | **Membre B** | 3, 6.2 à 6.4, second avis en 8 | `src/partie_B/` (non modifié), `data/membre_B/` |
-| Requêtes d'exclusion, embeddings E5 des chunks et des requêtes, similarité cosinus, z-score, seuils, échantillon et annotation, kappas | **Membre C** | 4, 5, 6.1 | `contributions/membre_C_original/` |
+| Collecte SEC EDGAR, Item 1, nettoyage, découpage, données FSDS, ratios AAOIFI (règles NA, R3 borne basse, base actifs) | **Mohamed Choukri** | 7 (règles reprises), 10.1 | `contributions/membre_A_reference/`, archive `projet_lamrani_v9.zip` |
+| Embeddings (3 encodeurs, E5 retenu), UMAP, HDBSCAN, baseline PCA + K-means, c-TF-IDF, BERTopic, cohérence, embeddings gaussiens, corpus synthétique interne, classifieur léger (dummy, LR TF-IDF, LR et SVM sur embeddings, CV imbriquée), interprétabilité | **Abdellah Karrouchi** | 3, 6.2 à 6.4, second avis en 8 | `src/partie_B/` (non modifié), `data/membre_B/` |
+| Requêtes d'exclusion, embeddings E5 des chunks et des requêtes, similarité cosinus, z-score, seuils, échantillon et annotation, kappas | **Ranya Chebani** | 4, 5, 6.1 | `contributions/membre_C_original/` |
 | Intégration : validation des interfaces, finances simulées, module AAOIFI (variantes, indicateur), fusion, évaluation, scénario B | **Intégration** | 1, 2, 7, 8, 9, 10, 11 | `src/esg_charia/` |
 
 Ce notebook suit la démarche du rapport (`Rapport_Filtrage_ESG_Charia.docx`) : données → non supervisé → faible supervision (requêtes et similarité) → validation (annotation, accord, métriques, classifieur) → filtre quantitatif AAOIFI → fusion → analyse d'erreurs → passage aux données réelles. Le calcul est fait par le paquet `src/esg_charia/` ; le notebook enchaîne les étapes, affiche les résultats et explique les choix.
@@ -31,16 +33,16 @@ Ce notebook suit la démarche du rapport (`Rapport_Filtrage_ESG_Charia.docx`) : 
 |---|---|---|
 | Textes « Item 1 » (390 entreprises `Societe_XXXX`) | corpus du groupe | **synthétique** |
 | Vérité (`verite_terrain.csv` : secteur, type, exclue_vraie) | corpus du groupe | **synthétique**, connue par construction |
-| Embeddings E5 des chunks et des requêtes | calculés par le membre C avec `multilingual-e5-base` | **vrai modèle**, appliqué au corpus synthétique |
-| Clusters, topics, cohérence, expérience gaussienne (fichiers) | membre B (`esg_partie_B`, encodeur TF-IDF+SVD) | **vrais calculs** sur corpus synthétique |
+| Embeddings E5 des chunks et des requêtes | calculés par Ranya Chebani avec `multilingual-e5-base` | **vrai modèle**, appliqué au corpus synthétique |
+| Clusters, topics, cohérence, expérience gaussienne (fichiers) | Abdellah Karrouchi (`esg_partie_B`, encodeur TF-IDF+SVD) | **vrais calculs** sur corpus synthétique |
 | Résultats E5 / MiniLM de B (comparaison d'encodeurs, clusters E5 nommés, classifieurs E5) | rapport de B, exécutions sur son PC | **vrais calculs**, recopiés de son rapport (fichiers sources à verser) |
 | Classifieurs de B ré-entraînés sur les 80 annotations humaines | code de B (`src/partie_B/classify.py`) exécuté ici | **vrais calculs** sur corpus synthétique |
 | Annotations A, B, C (80 entreprises, 15 communes) | annotation manuelle par les trois membres | **vraies annotations humaines** du corpus synthétique |
 | Ratios sur actifs (`ratios_groupe.csv`) | corpus du groupe | **synthétique** |
 | Variables financières brutes (dette, CA, capitalisation…) | générées ici (`synthetic.py`), cohérentes avec les ratios du groupe | **SIMULÉES** |
-| Données SEC réelles (10-K 2025, FSDS, cours) | membre A, livraison définitive à venir | **aucun résultat réel calculé dans ce notebook** |
+| Données SEC réelles (10-K 2025, FSDS, cours) | Mohamed Choukri, livraison définitive à venir | **aucun résultat réel calculé dans ce notebook** |
 
-> Règle suivie partout : aucun résultat n'est présenté comme « réel » s'il vient du corpus synthétique. La section 10 prépare le scénario B (données réelles) et vérifie le format d'un fichier réel provisoire du membre A, sans produire de métriques inventées.
+> Règle suivie partout : aucun résultat n'est présenté comme « réel » s'il vient du corpus synthétique. La section 10 prépare le scénario B (données réelles) et vérifie le format d'un fichier réel provisoire de Mohamed Choukri, sans produire de métriques inventées.
 """)
 
 code(r"""
@@ -68,7 +70,7 @@ print("Racine du projet :", RACINE.name)
 md(r"""
 ## 1. Vérification des interfaces entre les trois membres — *Intégration*
 
-Avant tout calcul, on vérifie que les fichiers des trois membres « se branchent » : mêmes identifiants (CIK), mêmes entreprises, embeddings alignés, dimensions compatibles. C'est l'étape la plus importante de l'intégration : une première version du notebook du membre C obtenait une AUC de 0,46 (le hasard) uniquement parce que deux fichiers n'étaient pas dans le même ordre.
+Avant tout calcul, on vérifie que les fichiers des trois membres « se branchent » : mêmes identifiants (CIK), mêmes entreprises, embeddings alignés, dimensions compatibles. C'est l'étape la plus importante de l'intégration : une première version du notebook de Ranya Chebani obtenait une AUC de 0,46 (le hasard) uniquement parce que deux fichiers n'étaient pas dans le même ordre.
 
 **Règle d'or : on aligne toujours PAR CIK, jamais par position.**
 """)
@@ -78,17 +80,17 @@ companies, _ = iov.charger_textes(D / "companies.csv", R)
 verite = iov.lire_table(D / "verite_terrain.csv"); verite["cik"] = iov.normaliser_cik(verite["cik"])
 ratios_g = iov.lire_table(D / "ratios_groupe.csv"); ratios_g["cik"] = iov.normaliser_cik(ratios_g["cik"])
 
-# Embeddings E5 (membre C) : chunks + entreprises
+# Embeddings E5 (Ranya Chebani) : chunks + entreprises
 E_chunks, chunks = iov.charger_chunk_embeddings(D / "embeddings_e5", R)
 Emean = iov.charger_embeddings_entreprises(D / "embeddings_e5", R)
 Q_emb = dict(np.load(D / "embeddings_e5" / "query_embeddings.npz"))
 R.ajouter("Requêtes E5 : dimension = chunks", all(q.shape[1] == E_chunks.shape[1] for q in Q_emb.values()),
           f"{ {k: q.shape for k, q in Q_emb.items()} }")
 
-# Livrables du membre B (encodeur TF-IDF+SVD : seul disponible dans le dossier partagé)
+# Livrables d'Abdellah Karrouchi (encodeur TF-IDF+SVD : seul disponible dans le dossier partagé)
 clusters_B = iov.lire_table(RACINE / "data" / "membre_B" / "donnees_groupe" / "tfidf_svd" / "clusters.csv"); clusters_B["cik"] = iov.normaliser_cik(clusters_B["cik"])
 
-# Annotations humaines (membre C et co-annotateurs)
+# Annotations humaines (Ranya Chebani et co-annotateurs)
 labels = iov.lire_table(D / "annotations" / "labels.csv"); labels["cik"] = iov.normaliser_cik(labels["cik"])
 labels = labels.set_index("cik")
 
@@ -110,7 +112,7 @@ tab_valid = R.tableau(); tab_valid.to_csv(OUT / "01_validation_interfaces.csv", 
 tab_valid
 """)
 md(r"""
-**Lecture.** Toutes les entreprises sont présentes dans tous les fichiers, sans doublon. Les contrôles « Ordre des lignes » sont des **alertes attendues** : `companies.csv` et `clusters.csv` (membre B) suivent l'ordre d'origine du corpus, alors que `ids.csv` (membre C) est trié par CIK. C'est sans danger parce que tout le code fusionne par CIK, mais cela montre pourquoi une concaténation « par position » donnerait des résultats faux.
+**Lecture.** Toutes les entreprises sont présentes dans tous les fichiers, sans doublon. Les contrôles « Ordre des lignes » sont des **alertes attendues** : `companies.csv` et `clusters.csv` (Abdellah Karrouchi) suivent l'ordre d'origine du corpus, alors que `ids.csv` (Ranya Chebani) est trié par CIK. C'est sans danger parce que tout le code fusionne par CIK, mais cela montre pourquoi une concaténation « par position » donnerait des résultats faux.
 """)
 
 # =============================================================================================
@@ -137,7 +139,7 @@ md(r"""
 - revenus non permis = `rev_non_conformes` × CA, répartis entre intérêts (100 % pour les banques) et revenus d'activités interdites ;
 - capitalisation = actifs × facteur log-normal (médiane 1,5 ; 0,12 pour les banques, 0,8 pour l'immobilier coté).
 
-Puis `synthetic.observer` retire des valeurs **comme dans les vraies données du membre A** : `impure_income_est` toujours vide (non publié dans les états financiers), 5 % de cours absents, 3 % de dettes, 4 % de revenus d'intérêts, 2 % de CA manquants.
+Puis `synthetic.observer` retire des valeurs **comme dans les vraies données de Mohamed Choukri** : `impure_income_est` toujours vide (non publié dans les états financiers), 5 % de cours absents, 3 % de dettes, 4 % de revenus d'intérêts, 2 % de CA manquants.
 
 **Contrôle de non-régression** : avec le dénominateur « actifs », notre code doit retrouver exactement le verdict `F_vrai` du groupe.
 """)
@@ -154,13 +156,13 @@ print("Valeurs manquantes observées :", fin_obs[config.COLONNES_FINANCIERES].is
 
 # =============================================================================================
 md(r"""
-## 3. Embeddings et approche non supervisée — *Membre B*
+## 3. Embeddings et approche non supervisée — *Abdellah Karrouchi*
 
-> **Auteur : membre B.** Toute cette section présente le travail du membre B (`esg_partie_B` : `src/embed.py`, `cluster.py`, `classify.py`, `synth.py`, `plots.py`, `run_real.py`, `run_synthetic.py`, rapport `Partie_B_sections_rapport.docx`). Son code est intégré **sans modification** dans `src/partie_B/` et ses sorties dans `data/membre_B/`. Rien n'est relancé ici (consigne : ne pas relancer les calculs coûteux) : on relit ses fichiers.
+> **Auteur : Abdellah Karrouchi.** Toute cette section présente le travail d'Abdellah Karrouchi (`esg_partie_B` : `src/embed.py`, `cluster.py`, `classify.py`, `synth.py`, `plots.py`, `run_real.py`, `run_synthetic.py`, rapport `Partie_B_sections_rapport.docx`). Son code est intégré **sans modification** dans `src/partie_B/` et ses sorties dans `data/membre_B/`. Rien n'est relancé ici (consigne : ne pas relancer les calculs coûteux) : on relit ses fichiers.
 >
 > Deux sources, à ne pas confondre :
 > - **fichiers présents** dans le dossier partagé : encodeur TF-IDF+SVD (corpus du groupe et corpus synthétique interne), expérience gaussienne ;
-> - **résultats E5 et MiniLM** : calculés sur le PC du membre B (17 et 19 déc.), connus par les tableaux B1 à B8 de son rapport, recopiés dans `data/membre_B/resultats_e5_rapport_B/`. Les fichiers sources (embeddings, clusters E5…) restent à verser (liste en section 10.7).
+> - **résultats E5 et MiniLM** : calculés sur le PC d'Abdellah Karrouchi (17 et 19 déc.), connus par les tableaux B1 à B8 de son rapport, recopiés dans `data/membre_B/resultats_e5_rapport_B/`. Les fichiers sources (embeddings, clusters E5…) restent à verser (liste en section 10.7).
 """)
 code(r"""
 DB = RACINE / "data" / "membre_B"
@@ -177,7 +179,7 @@ code(r"""
 display(lire_B("B1_encodeurs.csv"))
 """)
 md(r"""
-**Point d'interface relevé à l'intégration.** Le contrat de B prévoit que le filtre sémantique utilise **ses** `chunk_embeddings.npy` + `chunks.csv` (E5, chunks d'environ 200 mots, chevauchement 40). Le membre C a ré-encodé le corpus avec son propre découpage (450 tokens, chevauchement 50 : 801 chunks). Les scores de ce notebook utilisent donc les vecteurs de C, faute d'avoir ceux de B dans le dossier partagé ; dès que les fichiers E5 de B sont versés, `pipeline.executer` les prend directement (même format), et l'ablation « taille des chunks » devient possible.
+**Point d'interface relevé à l'intégration.** Le contrat de B prévoit que le filtre sémantique utilise **ses** `chunk_embeddings.npy` + `chunks.csv` (E5, chunks d'environ 200 mots, chevauchement 40). Ranya Chebani a ré-encodé le corpus avec son propre découpage (450 tokens, chevauchement 50 : 801 chunks). Les scores de ce notebook utilisent donc les vecteurs de C, faute d'avoir ceux de B dans le dossier partagé ; dès que les fichiers E5 de B sont versés, `pipeline.executer` les prend directement (même format), et l'ablation « taille des chunks » devient possible.
 """)
 md(r"""
 ### 3.2 Comparaison des encodeurs (B) : clustering sur le corpus du groupe
@@ -261,7 +263,7 @@ print("Entreprises mixtes : cluster de leur activité PRINCIPALE ->", mixtes_ok.
 """)
 
 md(r"""
-## 4. Filtre sémantique : requêtes, similarité cosinus, normalisation, agrégation — *Membre C*
+## 4. Filtre sémantique : requêtes, similarité cosinus, normalisation, agrégation — *Ranya Chebani*
 
 ### 4.1 Les requêtes d'exclusion
 Pour chaque catégorie, 6 requêtes anglaises (les 10-K sont en anglais) décrivent l'activité par des **phrases** (produit, distribution, service…), pas par des mots-clés. Les versions françaises existent dans le fichier (annexe B du rapport) mais leurs embeddings n'ont pas été calculés : le test FR/EN reste à faire sur le PC.
@@ -280,12 +282,12 @@ $$ s(i,k) = \max_{j} \; \frac{1}{r}\sum_{l=1}^{r} \cos(c_j, q_l) $$
 
 Les vecteurs sont normés, donc $\cos(c_j, q_l) = c_j \cdot q_l$. La **moyenne sur les requêtes** rend le score moins dépendant d'une formulation ; le **maximum sur les chunks** répond à la question « existe-t-il un passage qui décrit cette activité ? », la bonne question pour une activité accessoire.
 
-On recalcule les scores à partir des embeddings et on vérifie qu'on retrouve ceux du membre C.
+On recalcule les scores à partir des embeddings et on vérifie qu'on retrouve ceux de Ranya Chebani.
 """)
 code(r"""
 S = semantic.scores_cosinus(E_chunks, chunks.cik.to_numpy(), Q_emb, agregation="max")
 S_C = pd.read_csv(D / "embeddings_e5" / "scores_similarite.csv", index_col="cik")
-print("Écart max avec scores_similarite.csv du membre C :", float((S[S_C.columns] - S_C).abs().max().max()))
+print("Écart max avec scores_similarite.csv de Ranya Chebani :", float((S[S_C.columns] - S_C).abs().max().max()))
 display(S.describe().loc[["mean", "std", "min", "max"]].round(4))
 """)
 md(r"""
@@ -318,7 +320,7 @@ display(auc_cat.round(3))
 
 # =============================================================================================
 md(r"""
-## 5. Annotation manuelle et accord entre annotateurs — *Membre C (annotation : A, B, C)*
+## 5. Annotation manuelle et accord entre annotateurs — *Ranya Chebani (annotation : A, B, C)*
 
 ### 5.1 Protocole réellement suivi
 - Échantillon de **80 entreprises stratifié par score** (32 au score élevé, 24 moyen, 24 bas), tiré avec la graine 42 dans `import_corrige.ipynb` ;
@@ -401,14 +403,14 @@ md(r"""
 Avec 80 exemples, un unique découpage apprentissage / test serait trop instable : on utilise une **validation croisée stratifiée 5 plis × 10 répétitions** (mêmes plis, graine 42, pour toutes les méthodes). Les seuils sont **appris à l'intérieur de chaque pli d'apprentissage** puis appliqués au pli de test.
 
 Deux familles de méthodes, chacune créditée à son auteur :
-- **membre C (faible supervision)** : seuils par catégorie, seuil global sur $z_{max}$, et une régression logistique sur les 5 z-scores ;
-- **membre B (classifieur léger)** : le « zoo » de `src/partie_B/classify.py`, utilisé **tel quel** : `dummy` (plancher), `logreg_tfidf` (baseline NLP, TF-IDF appris dans chaque pli), `logreg_emb` (régression logistique L2 sur l'embedding E5 moyen), `svm_emb` (SVM RBF) ; validation croisée **imbriquée** (boucle interne 3 plis pour choisir C) : aucune fuite.
+- **Ranya Chebani (faible supervision)** : seuils par catégorie, seuil global sur $z_{max}$, et une régression logistique sur les 5 z-scores ;
+- **Abdellah Karrouchi (classifieur léger)** : le « zoo » de `src/partie_B/classify.py`, utilisé **tel quel** : `dummy` (plancher), `logreg_tfidf` (baseline NLP, TF-IDF appris dans chaque pli), `logreg_emb` (régression logistique L2 sur l'embedding E5 moyen), `svm_emb` (SVM RBF) ; validation croisée **imbriquée** (boucle interne 3 plis pour choisir C) : aucune fuite.
 
-**Ce qui change par rapport aux résultats de B (section 4.3 de son rapport)** : B avait entraîné ses modèles sur un échantillon **simulé** de 100 entreprises (labels = vérité, cas difficiles sur-représentés). Ici, son code est entraîné sur les **80 annotations humaines réelles** : c'est l'intégration B × C que le notebook du membre C n'avait pas faite (il avait réécrit une régression logistique et une SVM sans baseline TF-IDF ni dummy).
+**Ce qui change par rapport aux résultats de B (section 4.3 de son rapport)** : B avait entraîné ses modèles sur un échantillon **simulé** de 100 entreprises (labels = vérité, cas difficiles sur-représentés). Ici, son code est entraîné sur les **80 annotations humaines réelles** : c'est l'intégration B × C que le notebook de Ranya Chebani n'avait pas faite (il avait réécrit une régression logistique et une SVM sans baseline TF-IDF ni dummy).
 """)
 code(r"""
 sys.path.insert(0, str(RACINE / "src" / "partie_B"))
-import classify as CL_B                                   # code du membre B, non modifié
+import classify as CL_B                                   # code d'Abdellah Karrouchi, non modifié
 textes = companies.set_index("cik").item1_text
 def entree_B(ix):
     return {"emb": Emean.loc[ix].to_numpy(), "text": textes.loc[ix].tolist()}
@@ -427,7 +429,7 @@ res_cv.to_csv(OUT / "06_cv_80_annotations.csv", index=False)
 res_cv
 """)
 md(r"""
-**Choix de la règle retenue (décidé sur la CV, avant tout test hors échantillon).** Seuils par catégorie, seuil global et classifieurs de B sur l'embedding obtiennent des F1 équivalents en validation croisée (les écarts sont bien inférieurs aux écarts-types). À performance égale, on retient la règle la plus **simple** et la plus **explicable** : le **seuil global sur $z_{max}$** (1 paramètre au lieu de 5 ; avec 80 annotations, certaines catégories n'ont que 7 exemples positifs, trop peu pour régler un seuil propre). Il reste explicable : on sait quelle catégorie et quel passage ont déclenché l'exclusion. Le classifieur `logreg_emb` du membre B est conservé comme **second avis** dans la décision finale (section 8) : c'est le modèle que B avait sauvegardé (`classifier_logreg_emb.joblib`) pour cet usage. Tous les modèles de B battent nettement le `dummy`. La régression logistique sur les 5 z-scores est nettement moins bonne : un modèle linéaire additionne les catégories, alors que la décision est un « OU » (une seule catégorie élevée suffit).
+**Choix de la règle retenue (décidé sur la CV, avant tout test hors échantillon).** Seuils par catégorie, seuil global et classifieurs de B sur l'embedding obtiennent des F1 équivalents en validation croisée (les écarts sont bien inférieurs aux écarts-types). À performance égale, on retient la règle la plus **simple** et la plus **explicable** : le **seuil global sur $z_{max}$** (1 paramètre au lieu de 5 ; avec 80 annotations, certaines catégories n'ont que 7 exemples positifs, trop peu pour régler un seuil propre). Il reste explicable : on sait quelle catégorie et quel passage ont déclenché l'exclusion. Le classifieur `logreg_emb` d'Abdellah Karrouchi est conservé comme **second avis** dans la décision finale (section 8) : c'est le modèle que B avait sauvegardé (`classifier_logreg_emb.joblib`) pour cet usage. Tous les modèles de B battent nettement le `dummy`. La régression logistique sur les 5 z-scores est nettement moins bonne : un modèle linéaire additionne les catégories, alors que la décision est un « OU » (une seule catégorie élevée suffit).
 """)
 md(r"""
 ### 6.3 Test hors échantillon sur les 310 entreprises non annotées (possible seulement en synthétique)
@@ -470,12 +472,12 @@ plt.tight_layout(); fig.savefig(FIG / "06_matrices_confusion.png"); plt.show()
 md(r"""
 **Lecture (corpus synthétique).** Le seuil global retenu (C) confirme hors échantillon ce que la CV annonçait : F1 0,908 et **rappel 0,967** (4 entreprises exclues manquées sur 123), pour une précision de 0,856. Les seuils par catégorie, réglés sur trop peu d'exemples, sont trop hauts pour l'alcool et le tabac (rappel 0,878).
 
-Les **classifieurs du membre B**, entraînés sur les mêmes 80 annotations humaines, font mieux hors échantillon : SVM sur E5 F1 0,975, régression logistique TF-IDF 0,955, régression logistique sur E5 0,953 (rappel 0,984). Tous dépassent largement le dummy (0,522). Cela confirme, avec de **vraies** annotations, les résultats du rapport de B (F1 0,96 à 0,98, obtenus avec un échantillon simulé). On ne change pas de règle après coup, car ce serait choisir sur le jeu de test. Mais c'est un argument fort pour (1) garder le classifieur de B comme second avis dans la décision finale (section 8) et (2) refaire le choix en validation croisée sur les annotations réelles, où les modèles de B pourraient l'emporter. La régression logistique sur les z-scores (C) confirme sa faiblesse structurelle : la règle est un « OU » entre catégories, qu'un modèle linéaire capte mal.
+Les **classifieurs d'Abdellah Karrouchi**, entraînés sur les mêmes 80 annotations humaines, font mieux hors échantillon : SVM sur E5 F1 0,975, régression logistique TF-IDF 0,955, régression logistique sur E5 0,953 (rappel 0,984). Tous dépassent largement le dummy (0,522). Cela confirme, avec de **vraies** annotations, les résultats du rapport de B (F1 0,96 à 0,98, obtenus avec un échantillon simulé). On ne change pas de règle après coup, car ce serait choisir sur le jeu de test. Mais c'est un argument fort pour (1) garder le classifieur de B comme second avis dans la décision finale (section 8) et (2) refaire le choix en validation croisée sur les annotations réelles, où les modèles de B pourraient l'emporter. La régression logistique sur les z-scores (C) confirme sa faiblesse structurelle : la règle est un « OU » entre catégories, qu'un modèle linéaire capte mal.
 """)
 
 # =============================================================================================
 md(r"""
-### 6.4 Interprétabilité et analyse d'erreurs du classifieur — *Membre B*
+### 6.4 Interprétabilité et analyse d'erreurs du classifieur — *Abdellah Karrouchi*
 Fonctions de `src/partie_B/classify.py` : `tfidf_top_words` (coefficients de la LR TF-IDF), `error_rates_by_type` (taux de signalement par type d'entreprise) et `explain_by_nearest_chunks` (pour la LR sur embedding, modèle linéaire : score d'un chunk = $w \cdot e_{chunk}$, on lit les passages qui « tirent » vers l'exclusion).
 """)
 code(r"""
@@ -504,7 +506,7 @@ md(r"""
 """)
 
 md(r"""
-## 7. Filtre quantitatif : ratios financiers AAOIFI n°21 — *règles du membre A, module d'intégration*
+## 7. Filtre quantitatif : ratios financiers AAOIFI n°21 — *règles de Mohamed Choukri, module d'intégration*
 
 ### 7.1 Les formules
 
@@ -514,9 +516,9 @@ $$R_1 = \frac{\text{dette portant intérêt}}{D_i} \qquad R_2 = \frac{\text{tré
 
 Variante principale (AAOIFI SS n°21) : $D_i = \text{capitalisation boursière} = \text{nombre d'actions} \times \text{cours}$, et l'entreprise est conforme si $R_1 < 30\,\%$, $R_2 < 30\,\%$ et $R_3 < 5\,\%$.
 
-### 7.2 Les variables nécessaires (schéma `ratios.parquet` du membre A)
+### 7.2 Les variables nécessaires (schéma `ratios.parquet` de Mohamed Choukri)
 
-| Variable | Définition | Source (membre A) | Sert à |
+| Variable | Définition | Source (Mohamed Choukri) | Sert à |
 |---|---|---|---|
 | `debt` | dette portant intérêt (court + long terme, y compris part courante) | FSDS, tags `LongTermDebt…`, `ShortTermBorrowings…` ; somme des lignes du bilan en repli | R1 |
 | `cash_inv` | trésorerie + placements court terme + dépôts portant intérêt | FSDS, `CashAndCashEquivalents…`, `ShortTermInvestments…` | R2 |
@@ -533,7 +535,7 @@ La norme AAOIFI n°21 rapporte la dette et les placements portant intérêt à l
 | Variante | Dénominateur R1, R2 | Seuils R1 / R2 / R3 | Statut dans le projet |
 |---|---|---|---|
 | **AAOIFI SS n°21** | capitalisation | 30 % / 30 % / 5 % | **principale** |
-| AAOIFI, base actifs | total des actifs | 30 % / 30 % / 5 % | sensibilité (décision d'équipe du membre A, base 100 % SEC) |
+| AAOIFI, base actifs | total des actifs | 30 % / 30 % / 5 % | sensibilité (décision d'équipe de Mohamed Choukri, base 100 % SEC) |
 | type MSCI / FTSE | total des actifs | 33,33 % / 33,33 % / 5 % | sensibilité (interprétation d'indice) |
 | type DJIM / S&P (depuis 2023) | capitalisation (moyenne 24 ou 36 mois chez eux) | 33 % / — / 5 % | sensibilité (interprétation d'indice) |
 
@@ -615,7 +617,7 @@ Qd = Q_glob.copy(); Qd["marge_Q"] = marge_glob
 Dfus = fusion.fusionner(Qd, F)
 Dfus.insert(0, "name", noms.reindex(Dfus.index))
 Dfus["cluster_B (descriptif)"] = cl.reindex(Dfus.index).map(topics.groupe_dominant)
-# Second avis : classifieur logreg_emb du membre B (entraîné sur les 80 annotations, section 6.3)
+# Second avis : classifieur logreg_emb d'Abdellah Karrouchi (entraîné sur les 80 annotations, section 6.3)
 Dfus["proba_exclu_B"] = p_emb.reindex(Dfus.index).round(3)
 Dfus["desaccord_C_B"] = Dfus.Q_exclu.ne((Dfus.proba_exclu_B >= .5).astype(int))
 print("Désaccords entre le filtre sémantique (C) et le classifieur de B :", int(Dfus.desaccord_C_B.sum()), "entreprises")
@@ -654,7 +656,7 @@ display(pd.crosstab(q_ok, f_ok, rownames=["Q : pas d'activité exclue"], colname
 md(r"""
 **Lecture.** Le filtre financier seul laisse passer beaucoup d'entreprises dont l'**activité** est interdite (alcool, tabac, armement, jeu : les ratios ne les voient pas) ; le filtre sémantique seul laisse passer des entreprises **trop endettées**. La règle stricte combine les deux : sa précision est la plus élevée (≈ 0,96 contre ≈ 0,6 pour chaque filtre seul), ce qui est la priorité d'un filtre d'exclusion ; son rappel (≈ 0,80) est diminué par les entreprises « À VÉRIFIER » (données financières incomplètes, comptées ici comme non conformes par prudence) et par les faux signalements « jeux vidéo ». Le kappa Q/F faible (≈ 0,11) signifie que les deux filtres mesurent des choses différentes : c'est ce qui rend la fusion utile (un kappa élevé signifierait qu'un des deux est redondant). Sur données réelles, on s'attend à un kappa un peu plus élevé (les banques échouent aux deux filtres).
 
-**Second avis du membre B.** Le classifieur `logreg_emb` de B et le filtre sémantique de C divergent sur 37 entreprises (9,5 %). Ces 37 entreprises contiennent **15 des 33 erreurs** de la fusion stricte : la relecture humaine des désaccords cible donc efficacement les cas douteux. Dans le tableau, la ligne « relecture » compte ces 37 entreprises comme non conformes tant qu'elles ne sont pas relues : la précision monte un peu (0,963) et le rappel baisse (0,746). C'est le comportement attendu d'une mise en attente, pas une perte définitive.
+**Second avis d'Abdellah Karrouchi.** Le classifieur `logreg_emb` de B et le filtre sémantique de C divergent sur 37 entreprises (9,5 %). Ces 37 entreprises contiennent **15 des 33 erreurs** de la fusion stricte : la relecture humaine des désaccords cible donc efficacement les cas douteux. Dans le tableau, la ligne « relecture » compte ces 37 entreprises comme non conformes tant qu'elles ne sont pas relues : la précision monte un peu (0,963) et le rappel baisse (0,746). C'est le comportement attendu d'une mise en attente, pas une perte définitive.
 """)
 
 # =============================================================================================
@@ -717,9 +719,9 @@ display(pd.crosstab(cause[ef.isin(["FP", "FN"])], ef[ef.isin(["FP", "FN"])]))
 
 # =============================================================================================
 md(r"""
-## 10. Scénario B : données réelles — *données du membre A, pipeline d'intégration*
+## 10. Scénario B : données réelles — *données de Mohamed Choukri, pipeline d'intégration*
 
-### 10.1 Contrôle d'interface sur le fichier réel provisoire du membre A
+### 10.1 Contrôle d'interface sur le fichier réel provisoire de Mohamed Choukri
 `data/reel/A1_item1_entreprises_PROVISOIRE.csv` est la sortie A1 (Item 1 extrait des 10-K 2025, avant nettoyage A2). On vérifie seulement qu'il est **lisible** par le module (colonnes, CIK, textes) : ce n'est pas la livraison définitive.
 """)
 code(r"""
@@ -735,9 +737,9 @@ else:
     print("Fichier réel provisoire absent : rien à contrôler.")
 """)
 md(r"""
-### 10.2 Données financières RÉELLES du membre A (A3, reçues le 20/12/2026)
+### 10.2 Données financières RÉELLES de Mohamed Choukri (A3, reçues le 20/12/2026)
 
-> **Résultats réels.** Cette sous-section travaille sur `data/reel/A3_financier/financial_clean.parquet` : 355 entreprises dont le 10-K 2025 a été retrouvé dans les Financial Statement Data Sets de la SEC et que le membre A a gardées après ses contrôles (41 autres sont listées dans `exclusions.csv`). Les chiffres affichés sont **calculés sur ces vraies données**, sans rien inventer. Ils restent **partiels** : les cours (étape A4.1) n'ont pas encore été livrés. Les textes (A2) sont arrivés ensuite : section 10.3.
+> **Résultats réels.** Cette sous-section travaille sur `data/reel/A3_financier/financial_clean.parquet` : 355 entreprises dont le 10-K 2025 a été retrouvé dans les Financial Statement Data Sets de la SEC et que Mohamed Choukri a gardées après ses contrôles (41 autres sont listées dans `exclusions.csv`). Les chiffres affichés sont **calculés sur ces vraies données**, sans rien inventer. Ils restent **partiels** : les cours (étape A4.1) n'ont pas encore été livrés. Les textes (A2) sont arrivés ensuite : section 10.3.
 
 **Adaptation du chargeur au schéma réel de A3** (`io_validation.preparer_financiers_A3`) : CIK sur 10 caractères avec zéros (`0000002098`) convertis en entier ; `dette_portant_interet` -> `debt`, `tresorerie_et_placements` -> `cash_inv`, `revenus_interets` -> `interest_income`, `chiffre_affaires` -> `revenue`, `actions` -> `shares`, `total_actifs` -> `total_assets` ; règle de dette selon `statut_dette` (`config.POLITIQUE_DETTE_A3`) ; `dette_finale` de A gardée pour la sensibilité ; `market_cap` vide tant qu'il n'y a pas de cours.
 """)
@@ -745,7 +747,7 @@ code(r"""
 from esg_charia import pipeline
 DR = config.DATA_REEL / "A3_financier"
 outF = pipeline.executer_financier_reel(DR / "financial_clean.parquet", config.OUTPUTS / "scenario_B_reel" / "financier",
-                                        exclusions=DR / "exclusions.csv", provenance="données RÉELLES A3 (membre A)")
+                                        exclusions=DR / "exclusions.csv", provenance="données RÉELLES A3 (Mohamed Choukri)")
 display(outF["validation"].tableau())
 print("Couverture selon A (couverture.txt) :")
 print(open(DR / "couverture.txt", encoding="utf-8").read().split("Source du nombre")[0])
@@ -768,19 +770,19 @@ display(outF["sensibilites"])
 plots.distribution_ratios(outF["res"], config.VARIANTES_AAOIFI["AAOIFI_actifs"]["seuils"],
                           "Ratios AAOIFI sur le total des actifs - 355 entreprises RÉELLES (10-K 2025)",
                           FIG.parent.parent / "scenario_B_reel" / "financier" / "ratios_actifs_REEL.png",
-                          note="Données réelles SEC (FSDS, membre A). Base actifs : la capitalisation attend les cours (A4.1)."); plt.show()
+                          note="Données réelles SEC (FSDS, Mohamed Choukri). Base actifs : la capitalisation attend les cours (A4.1)."); plt.show()
 """)
 md(r"""
 **Lecture (données réelles, base actifs, en attendant les cours).**
 - **R1 et R2 sont presque toujours calculables** (342 et 355 entreprises sur 355). Sur actifs, 100 entreprises dépassent 30 % de dette et 72 dépassent 30 % de trésorerie et placements : ces échecs sont **certains**, quel que soit R3.
 - **R3 est le maillon faible** : il n'est calculable que pour 112 entreprises, car 209 n'ont pas de tag de revenus d'intérêts et 48 pas de chiffre d'affaires. D'où 139 entreprises « indéterminées » et seulement 42 « conformes » : c'est la règle « un manquant n'est jamais conforme » qui joue, pas une mauvaise santé financière.
-- La sensibilité « intérêts absents = 0 » ferait passer 102 indéterminées à conformes : elle montre l'enjeu, mais c'est une **hypothèse** (un tag absent ne prouve pas l'absence d'intérêts). Il faut une réponse du membre A (voir la liste en fin de section 10.4).
+- La sensibilité « intérêts absents = 0 » ferait passer 102 indéterminées à conformes : elle montre l'enjeu, mais c'est une **hypothèse** (un tag absent ne prouve pas l'absence d'intérêts). Il faut une réponse de Mohamed Choukri (voir la liste en fin de section 10.4).
 - La dette de A (`dette_finale`) au lieu de la règle prudente ne change que 2 verdicts.
 - Les verdicts sur capitalisation (variante principale de la norme) restent à calculer : `python run_pipeline.py reel-financier --cours <fichier A4.1>`.
 """)
 md(r"""
-#### Vérification croisée avec le code du membre A (`a4_2_ratios.py`, version reçue le 20/12)
-Le membre A a livré son script A4.2. On le fait tourner **tel quel** (dans un dossier temporaire) sur le même `financial_clean`, sans cours, et on compare ses ratios aux nôtres. Deux codes écrits séparément qui donnent les mêmes nombres, c'est la meilleure preuve que les formules sont bien appliquées.
+#### Vérification croisée avec le code de Mohamed Choukri (`a4_2_ratios.py`, version reçue le 20/12)
+Mohamed Choukri a livré son script A4.2. On le fait tourner **tel quel** (dans un dossier temporaire) sur le même `financial_clean`, sans cours, et on compare ses ratios aux nôtres. Deux codes écrits séparément qui donnent les mêmes nombres, c'est la meilleure preuve que les formules sont bien appliquées.
 """)
 code(r"""
 import subprocess, tempfile, shutil
@@ -810,7 +812,7 @@ print("Les", len(diff), "ratios R1 calculés seulement par A :", sorted(fin_r.lo
 md(r"""
 **Lecture.** Les ratios sont **identiques** (écart 0) partout où les deux codes les calculent, et le verdict sur capitalisation est le même (25 non conformes certaines par R3, 330 indéterminées faute de cours). La seule différence concerne les **13 dettes « ligne sans valeur »** : le script de A lit d'abord `dette_finale`, qui vaut 0 pour ces entreprises, alors que son propre en-tête dit qu'aucune donnée manquante n'est remplacée par 0, sauf pour un bilan sans ligne de dette. Nous gardons la règle écrite (indéterminée) et la version de A en sensibilité. C'est une question à trancher avec A.
 
-### 10.3 Textes RÉELS du membre A (A2, `companies.parquet`, reçu le 20/12/2026)
+### 10.3 Textes RÉELS de Mohamed Choukri (A2, `companies.parquet`, reçu le 20/12/2026)
 """)
 code(r"""
 RT = iov.RapportValidation()
@@ -876,7 +878,7 @@ md(r"""
 - `annotation/a_annoter_A|B|C.csv` : 80 entreprises tirées par niveau de score, dont 15 communes aux trois annotateurs. Chaque ligne donne le début de l'Item 1 et les 3 passages les plus proches d'une requête, **sans indiquer la catégorie** pour ne pas orienter l'annotateur ;
 - `resultats_finaux.csv` : décision par entreprise, situation (S1 à S7), motif financier, et groupe SIC affiché à titre indicatif.
 
-**À demander encore au membre A** :
+**À demander encore à Mohamed Choukri** :
 1. Les **cours** de l'étape A4.1 (`cours_par_entreprise.csv`, ou `ticker_cours, cours_cloture, statut_cours`). Son script A4.2 les attend aussi. Sans eux, pas de variante principale (capitalisation).
 2. Les **revenus d'intérêts** des 209 entreprises sans tag : distinguer « tag absent » de « intérêts nuls », ou essayer d'autres tags (`InvestmentIncomeInterestAndDividend`, `InterestAndOtherIncome`…). C'est ce qui bloque R3.
 3. La règle pour les **13 dettes « ligne sans valeur »** : son code met 0, son en-tête dit « indéterminée ».
@@ -925,7 +927,7 @@ python scripts/partie_B_reel.py --labels data/reel/labels.csv
 
 # =============================================================================================
 md(r"""
-### 10.7 Fichiers du membre B encore sur son PC (à verser dans le dossier partagé)
+### 10.7 Fichiers d'Abdellah Karrouchi encore sur son PC (à verser dans le dossier partagé)
 Le dossier partagé `esg_partie_B/outputs/` ne contient que l'encodeur **TF-IDF+SVD**. Les sorties suivantes, produites par `run_real.py --encoders tfidf_svd e5 minilm` sur le PC de B, manquent ; à copier dans `data/membre_B/donnees_groupe/` (même arborescence) :
 
 | Fichier (dans `outputs/donnees_groupe/`) | Sert à |
@@ -965,7 +967,7 @@ synth = pd.DataFrame([
     ligne("Fusion + relecture des désaccords C/B : précision / rappel / F1",
           "/".join(f"{eval_fus.iloc[3][m]:.3f}" for m in ["precision", "rappel", "F1"]), "SIMULÉ"),
     ligne("Kappa Q / F", round(ev.cohen_kappa_score(q_ok, f_ok), 3), "SIMULÉ"),
-    ligne("[RÉEL] Finances A3 : entreprises analysées", len(outF["fin"]), "réel (FSDS, membre A)"),
+    ligne("[RÉEL] Finances A3 : entreprises analysées", len(outF["fin"]), "réel (FSDS, Mohamed Choukri)"),
     ligne("[RÉEL] Base actifs : conformes / non conformes / indéterminées",
           "/".join(str(int((outF["res"].statut_financier == x).sum())) for x in ["conforme", "non_conforme", "indetermine"]), "réel, partiel (R3 souvent non calculable)"),
     ligne("[RÉEL] Variante principale (capitalisation)", "non calculable : cours A4.1 attendus", "à venir"),
@@ -985,7 +987,7 @@ md(r"""
 4. **Filtre AAOIFI.** Les formules sont vérifiées sur des cas construits à la main et reproduisent exactement le verdict du groupe sur la base actifs. Le choix du dénominateur change le verdict pour une part importante des entreprises : il doit être justifié et la sensibilité publiée. Les données manquantes ne produisent jamais de « conforme ».
 5. **Fusion.** Les deux filtres sont faiblement liés (kappa ≈ 0,11) et se complètent : le financier ne voit pas l'activité, le sémantique ne voit pas l'endettement. La règle stricte maximise la précision, ce qui convient à un filtre d'exclusion ; les cas « À VÉRIFIER » sont renvoyés à une relecture humaine.
 
-6. **Apport du membre B.** E5 a été retenu par B sur une comparaison de trois encodeurs (ARI 0,972). UMAP + HDBSCAN retrouve les secteurs, mais la baseline PCA + K-means fait jeu égal sur ce corpus, et l'expérience gaussienne montre que HDBSCAN signale les conglomérats en bruit. Son classifieur, ré-entraîné ici sur les annotations humaines, est le meilleur hors échantillon (SVM F1 0,975), et ses erreurs sont complémentaires de celles du score par similarité. Il sert donc de second avis dans la décision finale.
+6. **Apport d'Abdellah Karrouchi.** E5 a été retenu par B sur une comparaison de trois encodeurs (ARI 0,972). UMAP + HDBSCAN retrouve les secteurs, mais la baseline PCA + K-means fait jeu égal sur ce corpus, et l'expérience gaussienne montre que HDBSCAN signale les conglomérats en bruit. Son classifieur, ré-entraîné ici sur les annotations humaines, est le meilleur hors échantillon (SVM F1 0,975), et ses erreurs sont complémentaires de celles du score par similarité. Il sert donc de second avis dans la décision finale.
 
 **Limites.** Corpus synthétique à gabarits (les performances réelles seront plus basses) ; finances brutes simulées ; cours à une date unique ; R3 sans revenus d'activités interdites ; Item 1 seul ; requêtes françaises non testées ; fichiers E5 et MiniLM de B encore sur son PC (section 10.7) : les scores utilisent les chunks de C, et l'analyse d'erreurs utilise les clusters TF-IDF de B.
 """)

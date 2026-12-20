@@ -7,17 +7,17 @@ affiché dans le notebook et sauvegardé avec les résultats.
 
 Formats acceptés
 ----------------
-Textes (membre A) :
+Textes (Mohamed Choukri) :
   - format « entreprise »   : cik, name, item1_text              (corpus du groupe)
   - format « chunks A2 »    : cik, section, chunk_id, text [, company_name, ticker, year]
                               (companies.parquet du guide de l'axe A, exporté en CSV ou parquet)
   - format « A1 »           : cik, company_name, item1_text, ... (data/item1_entreprises.csv)
-Finances (membre A) :
+Finances (Mohamed Choukri) :
   - format « ratios A4 »    : debt, cash_inv, interest_income, revenue, shares, price,
                               market_cap, total_assets, ... (ratios.parquet du guide)
   - format « A3 »           : dette_portant_interet, tresorerie_et_placements, ... (financial_data)
   - format « ratios groupe »: dette_actifs, liquidites_actifs, rev_non_conformes (ratios seuls)
-Embeddings (membre B) : embeddings.npy + ids.csv ; chunk_embeddings.npy + chunks.csv
+Embeddings (Abdellah Karrouchi) : embeddings.npy + ids.csv ; chunk_embeddings.npy + chunks.csv
 """
 from __future__ import annotations
 
@@ -66,7 +66,7 @@ def lire_table(chemin) -> pd.DataFrame:
 
 
 def normaliser_cik(s: pd.Series) -> pd.Series:
-    """CIK -> entier int64 (le membre A lit les CIK en texte, le membre C en entier).
+    """CIK -> entier int64 (Mohamed Choukri lit les CIK en texte, Ranya Chebani en entier).
 
     '0000071829', '71829', 71829.0 deviennent tous 71829. Une valeur non convertible lève une erreur :
     on ne devine jamais un identifiant."""
@@ -176,7 +176,7 @@ def charger_financiers(chemin, rapport: RapportValidation) -> tuple[pd.DataFrame
 
 
 # --------------------------------------------------------------------------------------------
-# Embeddings du membre B (ou du membre C)
+# Embeddings d'Abdellah Karrouchi (ou de Ranya Chebani)
 # --------------------------------------------------------------------------------------------
 def charger_chunk_embeddings(dossier, rapport: RapportValidation, dim_attendue=config.DIM_ENCODEUR,
                              fichier_emb="chunk_embeddings.npy", fichier_chunks="chunks.csv"):
@@ -223,7 +223,7 @@ def verifier_couverture(rapport: RapportValidation, reference: pd.Index, autres:
 
 def verifier_ordre(rapport: RapportValidation, nom_a, ids_a, nom_b, ids_b):
     """Signale (sans bloquer) deux fichiers dont les CIK sont identiques mais dans un ordre différent :
-    c'est le piège qui a donné une AUC de 0,46 dans la première version du notebook du membre C."""
+    c'est le piège qui a donné une AUC de 0,46 dans la première version du notebook de Ranya Chebani."""
     a, b = list(ids_a), list(ids_b)
     if set(a) == set(b):
         rapport.ajouter(f"Ordre des lignes : {nom_a} vs {nom_b}", a == b,
@@ -232,7 +232,7 @@ def verifier_ordre(rapport: RapportValidation, nom_a, ids_a, nom_b, ids_b):
 
 
 def preparer_financiers_A3(df: pd.DataFrame, rapport: RapportValidation, politique=None) -> pd.DataFrame:
-    """Adapte financial_data / financial_clean (A3 du membre A) au schéma standard.
+    """Adapte financial_data / financial_clean (A3 de Mohamed Choukri) au schéma standard.
 
     - debt : dette_portant_interet (somme des lignes du bilan) ; si le bilan n'en donne pas, on applique
       config.POLITIQUE_DETTE_A3 selon statut_dette (jamais de 0 silencieux : colonne `regle_dette_C`) ;

@@ -2,7 +2,7 @@
 Évaluation : métriques de classification, intervalles de confiance, accord entre annotateurs,
 analyse des erreurs.
 
-Rappel important : les CLUSTERS (membre B) ne sont PAS des labels d'exclusion. Les seules
+Rappel important : les CLUSTERS (Abdellah Karrouchi) ne sont PAS des labels d'exclusion. Les seules
 références admises ici sont (1) les annotations humaines (labels.csv) et (2) la vérité synthétique
 (scénario A uniquement, impossible sur données réelles).
 """

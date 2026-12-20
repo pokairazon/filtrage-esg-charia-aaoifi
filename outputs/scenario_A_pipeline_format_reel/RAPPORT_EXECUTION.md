@@ -1,6 +1,6 @@
 # Résultats de la pipeline - TEST du code du scénario B sur le corpus synthétique au format de A (résultats simulés)
 
-Exécution : 2026-12-20 22:51
+Exécution : 2026-12-20 23:08
 Textes : companies.csv
 Finances : ratios.csv (brut)
 Embeddings : embeddings_e5
