@@ -8,25 +8,31 @@
 | `A2_textes/companies.parquet` | textes A2 complets : 396 entreprises, 29 396 passages (`cik, ticker, coLe script A4.2 de A (`a4_2_ratios.py`) est dans `contributions/membre_A_reference/` (l'ancienne version v9 y reste
 sous `a4_2_ratios_v9.py`).
 
+## Reçu de Mohamed Choukri le 24/12/2026
+| Dossier | Contenu | Statut |
+|---|---|---|
+| `A4_ratios/ratios.parquet` | 355 entreprises (mêmes que `financial_clean`) au schéma du guide : `debt, cash_inv, interest_income, revenue, shares, price` (clôture au 31/12/2025, `price_ticker` = ligne cotée utilisée), `market_cap, total_assets`, ses tests `pass_r1/r2/r3/pass_all`, `debt_status`, `shares_source`, `missing_flags` | **réel**, source financière par défaut (`config.REEL_FINANCES`) |
+
+Contrôles (voir `outputs/scenario_B_reel/financier/validation_financiers.csv`) : 353/355 cours (FISN, ENHA sans cours) ;
+9 nombres d'actions hors FSDS ; 3 capitalisations ≠ actions × cours (KUST, XXII, ELVG) ; les 13 dettes « ligne sans
+valeur » mises à 0 par A repassent en indéterminées (`debt_selon_A` garde sa valeur).
+
 ## Encore attendu
 | Fichier | Pourquoi |
 |---|---|
-| cours de l'étape A4.1 : `cours_2025-12-31.csv` (`ticker_cours, cours_cloture, statut_cours`) | variante principale (capitalisation) |
 | `embeddings_e5/chunk_embeddings.npy` + `chunks.csv` | produits **sur le PC** par `python run_pipeline.py reel --encoder` (ou par B, sur les passages de A) |
 | `labels.csv` (`cik, label_exclu, categorie`) | après l'annotation des fichiers `outputs/scenario_B_reel/complet/annotation/a_annoter_*.csv` |
 
 ## Commandes (terminal PyCharm, à la racine du projet)
 ```
-python run_pipeline.py reel-financier                          # ratios réels sur actifs (déjà calculés)
-python run_pipeline.py reel-financier --cours data/reel/cours_2025-12-31.csv   # + capitalisation
+python run_pipeline.py reel-financier                          # ratios réels (capitalisation + sensibilités), déjà calculés
 python run_pipeline.py reel --encoder                          # 1 fois (30-60 min) : E5 + scores + fusion + échantillon à annoter
 python scripts/partie_B_reel.py                                # partie B : clusters, topics, figure UMAP
 python run_pipeline.py reel --labels data/reel/labels.csv      # après annotation : seuils appris + métriques
 ```
 
                # dès maintenant : ratios sur actifs
-python run_pipeline.py reel-financier --cours data/reel/cours_2025-12-31.csv   # + capitalisation
-python run_pipeline.py reel --textes data/reel/companies.parquet --financiers data/reel/A3_financier/financial_clean.parquet --embeddings data/reel/embeddings_e5
+python run_pipeline.py reel --financiers data/reel/A3_financier/financial_clean.parquet   # ancienne base (sans cours)
 ```
 
 ## Règles appliquées au schéma A3

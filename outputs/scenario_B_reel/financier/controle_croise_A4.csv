@@ -1,0 +1,7 @@
+calcul,test,identiques,ecarts
+dette de A (debt_selon_A),pass_r1,355,0
+dette de A (debt_selon_A),pass_r2,355,0
+dette de A (debt_selon_A),pass_r3,355,0
+règle retenue,pass_r1,343,12
+règle retenue,pass_r2,355,0
+règle retenue,pass_r3,355,0

@@ -285,8 +285,8 @@ def _has_tabulate():
 # ============================================================================================
 # Scénario B, volet financier seul (données réelles A3 reçues avant les textes et les cours)
 # ============================================================================================
-def executer_financier_reel(financiers, sortie, cours=None, exclusions=None, provenance="données réelles A3") -> dict:
-    """Valide financial_clean (A3) et calcule tout ce qui est calculable sans inventer :
+def executer_financier_reel(financiers, sortie, cours=None, exclusions=None, provenance="données réelles A3/A4") -> dict:
+    """Valide ratios.parquet (A4, par défaut) ou financial_clean (A3) et calcule tout ce qui est calculable sans inventer :
     - variantes AAOIFI sur actifs (calculables) et sur capitalisation (seulement si `cours` est fourni) ;
     - tableau détaillé par entreprise, décompte par critère, liste de ce qui manque ;
     - deux sensibilités clairement nommées : dette selon A (dette_finale) et R3 « intérêts absents = 0 »."""
@@ -357,6 +357,36 @@ def executer_financier_reel(financiers, sortie, cours=None, exclusions=None, pro
         L += ["", f"## Hors périmètre selon A : {len(excl)} entreprises",
               excl.iloc[:, -1].value_counts().to_string()]
     (sortie / "RAPPORT_FINANCIER.md").write_text("\n".join(L), encoding="utf-8")
+    comparaison = comparer_avec_A4(fin, sortie)
+    if comparaison is not None:
+        (sortie / "RAPPORT_FINANCIER.md").write_text(
+            (sortie / "RAPPORT_FINANCIER.md").read_text(encoding="utf-8")
+            + "\n\n## Contrôle croisé avec les tests pass_* de ratios.parquet (A4, Mohamed Choukri)\n"
+            + comparaison.to_string(index=False), encoding="utf-8")
     return {"validation": R, "fin": fin, "resume": resume, "par_critere": par_critere, "detail": detail,
             "sensibilites": sens_tab, "manques": manques, "exclusions": excl, "reference": ref, "res": res,
-            "variantes": variantes}
+            "variantes": variantes, "comparaison_A4": comparaison}
+
+
+def comparer_avec_A4(fin: pd.DataFrame, sortie) -> pd.DataFrame | None:
+    """Recalcule les tests de A4 avec NOTRE code et les compare aux colonnes pass_* de ratios.parquet.
+    Deux calculs : (1) avec la dette de A (debt_selon_A) -> doit donner 0 écart si les formules sont les mêmes ;
+    (2) avec la règle retenue (13 « lignes sans valeur » indéterminées) -> les écarts viennent de cette règle seule."""
+    cols_A = {"pass_r1": "r1", "pass_r2": "r2", "pass_r3": "r3"}
+    if not set(cols_A) <= set(fin.columns) or "debt_selon_A" not in fin:
+        return None
+    rows, detail = [], []
+    for nom, f in [("dette de A (debt_selon_A)", fin.assign(debt=fin["debt_selon_A"])), ("règle retenue", fin)]:
+        r = aaoifi.calculer_ratios(f, "AAOIFI_SS21")
+        for colA, k in cols_A.items():
+            a = fin[colA].astype("boolean").reset_index(drop=True)
+            b = r[f"pass_{k}"].reset_index(drop=True)
+            diff = ~((a == b).fillna(False) | (a.isna() & b.isna()))
+            rows.append({"calcul": nom, "test": colA, "identiques": int((~diff).sum()), "ecarts": int(diff.sum())})
+            if nom == "règle retenue":
+                detail += [{"cik": fin["cik"].iat[i], "ticker": fin.get("ticker", pd.Series(index=fin.index)).iat[i],
+                            "test": colA, "A4": a.iat[i], "pipeline": b.iat[i]} for i in np.where(diff)[0]]
+    tab = pd.DataFrame(rows)
+    tab.to_csv(Path(sortie) / "controle_croise_A4.csv", index=False)
+    pd.DataFrame(detail).to_csv(Path(sortie) / "controle_croise_A4_ecarts.csv", index=False)
+    return tab

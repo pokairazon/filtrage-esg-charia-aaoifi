@@ -18,7 +18,10 @@ OUTPUTS = RACINE / "outputs"
 
 # Données réelles livrées par Mohamed Choukri (voir data/reel/README.md)
 REEL_TEXTES = DATA_REEL / "A2_textes" / "companies.parquet"          # A2 : 29 396 passages E5, 396 entreprises
-REEL_FINANCES = DATA_REEL / "A3_financier" / "financial_clean.parquet" # A3 : 355 entreprises
+REEL_FINANCES_A3 = DATA_REEL / "A3_financier" / "financial_clean.parquet" # A3 : 355 entreprises (sans cours)
+REEL_RATIOS_A4 = DATA_REEL / "A4_ratios" / "ratios.parquet"            # A4 : mêmes 355 + cours au 31/12/2025 (24/12/2026)
+# Source financière par défaut : ratios.parquet de A4 (il contient les variables de A3 ET la capitalisation).
+REEL_FINANCES = REEL_RATIOS_A4 if REEL_RATIOS_A4.exists() else REEL_FINANCES_A3
 REEL_EXCLUSIONS = DATA_REEL / "A3_financier" / "exclusions.csv"
 REEL_META_A1 = DATA_REEL / "A1_item1_entreprises_PROVISOIRE.csv"       # A1 : SIC + groupe sensible (plan d'échantillonnage)
 REEL_EMBEDDINGS = DATA_REEL / "embeddings_e5"                          # produit sur le PC (encodage E5 des passages de A)
@@ -100,8 +103,14 @@ COLONNES_FINANCIERES = ["debt", "cash_inv", "interest_income", "impure_income_es
 # - ligne de dette présente mais SANS valeur pour l'exercice : la décision du 19/12 la laissait indéterminée,
 #   mais financial_clean (colonne dette_finale) la met à 0. On garde la règle prudente (indéterminée) et on
 #   publie la version de A en sensibilité : un manquant ne doit jamais rendre une entreprise conforme.
+# Le même choix s'applique à ratios.parquet (A4, colonne debt_status) : A y met debt = 0 pour les 13 « lignes sans
+# valeur » ; on les repasse en indéterminées et on garde la valeur de A dans debt_selon_A (sensibilité).
 POLITIQUE_DETTE_A3 = {"aucune_ligne_de_dette_au_bilan": "zero",
                       "ligne_de_dette_sans_valeur_exercice": "indeterminee"}
+
+# Sources du nombre d'actions qui ne viennent PAS des FSDS de la SEC (ratios.parquet, colonne shares_source) :
+# gardées, mais signalées dans la validation et dans le tableau détaillé.
+SOURCES_ACTIONS_HORS_FSDS = ["saisie_manuelle_10K", "yahoo_get_shares_full", "moyenne_ponderee_exercice"]
 
 # Correspondance des noms français de A3 (financial_data) vers le schéma standard
 RENOMMAGE_A3 = {

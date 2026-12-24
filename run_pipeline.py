@@ -98,7 +98,7 @@ def main():
         print(out["evaluation"].round(3).to_string())
     elif a.scenario == "reel-financier":
         out = pipeline.executer_financier_reel(
-            a.financiers or config.DATA_REEL / "A3_financier" / "financial_clean.parquet",
+            a.financiers or config.REEL_FINANCES,
             a.sortie or config.OUTPUTS / "scenario_B_reel" / "financier",
             cours=a.cours, exclusions=a.exclusions or config.DATA_REEL / "A3_financier" / "exclusions.csv")
         print(out["validation"].tableau().to_string())

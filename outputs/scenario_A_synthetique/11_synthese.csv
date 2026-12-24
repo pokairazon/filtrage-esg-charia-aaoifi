@@ -14,9 +14,10 @@ Verdicts modifiés capitalisation -> actifs,30.8%,SIMULÉ
 Fusion stricte : précision / rappel / F1,0.957/0.797/0.870,SIMULÉ
 Fusion + relecture des désaccords C/B : précision / rappel / F1,0.963/0.746/0.841,SIMULÉ
 Kappa Q / F,0.107,SIMULÉ
-[RÉEL] Finances A3 : entreprises analysées,355,"réel (FSDS, Mohamed Choukri)"
-[RÉEL] Base actifs : conformes / non conformes / indéterminées,42/174/139,"réel, partiel (R3 souvent non calculable)"
-[RÉEL] Variante principale (capitalisation),non calculable : cours A4.1 attendus,à venir
+[RÉEL] Finances A3/A4 : entreprises analysées,355,"réel (FSDS + cours au 31/12/2025, Mohamed Choukri)"
+[RÉEL] Capitalisation (principale) : conformes / non conformes / indéterminées,49/177/129,réel (R3 souvent non calculable)
+[RÉEL] Base actifs (sensibilité) : conformes / non conformes / indéterminées,42/174/139,réel
+[RÉEL] Verdicts modifiés capitalisation -> actifs,111,réel
 [RÉEL] Textes A2 : entreprises / passages,396 / 29396,"réel, validé"
-[RÉEL] Ratios : nos calculs = code A4.2 de A,"écart 0 (sauf 13 dettes, règle à trancher)","réel, vérifié"
+[RÉEL] Tests R1-R3 : notre code = ratios.parquet de A,0 écart avec sa dette (12 écarts R1 = règle des 13 dettes),"réel, vérifié"
 [RÉEL] Filtre sémantique et fusion,calcul E5 à lancer sur le PC (section 10.4),à venir

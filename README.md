@@ -79,10 +79,13 @@ esg_charia_integre/
 ## Données réelles (scénario B)
 
 Tout ce que A a livré est dans `data/reel/` : textes A2 (`A2_textes/companies.parquet`, 396 entreprises,
-29 396 passages), finances A3 (`A3_financier/`, 355 entreprises), métadonnées A1. Détail : `data/reel/README.md`.
+29 396 passages), finances A3 (`A3_financier/`, 355 entreprises), ratios A4 avec les cours au 31/12/2025
+(`A4_ratios/ratios.parquet`, mêmes 355 entreprises), métadonnées A1. Détail : `data/reel/README.md`.
 
-1. **Déjà calculé ici** : `python run_pipeline.py reel-financier` donne les ratios AAOIFI réels sur le total des
-   actifs (`outputs/scenario_B_reel/financier/`), vérifiés contre le script A4.2 de A (écart 0).
+1. **Déjà calculé ici** : `python run_pipeline.py reel-financier` donne les ratios AAOIFI réels
+   (`outputs/scenario_B_reel/financier/`). Variante principale (capitalisation) : 49 conformes, 177 non conformes,
+   129 indéterminées ; base actifs en sensibilité : 42 / 174 / 139. Nos tests sont identiques à ceux de A (0 écart
+   avec sa dette ; 12 écarts R1 dus à la règle des 13 dettes « ligne sans valeur »).
 2. **À lancer une fois sur le PC** (calculs lourds, il faut `pip install sentence-transformers umap-learn gensim`) :
    ```
    python run_pipeline.py reel --encoder      # encode les passages de A avec E5 (30-60 min), scores, fusion, échantillon à annoter
@@ -97,5 +100,6 @@ Tout ce que A a livré est dans `data/reel/` : textes A2 (`A2_textes/companies.p
    ```
    Les seuils sont alors appris sur ces annotations et les métriques calculées. Relancer ensuite le notebook :
    la section 10.4 affiche automatiquement les résultats réels.
-4. **Quand A livre les cours** : ajouter `--cours data/reel/cours_2025-12-31.csv` aux commandes ; la décision passe
-   alors sur la variante principale (capitalisation).
+4. **Cours livrés (24/12/2026)** : `data/reel/A4_ratios/ratios.parquet` contient la capitalisation au 31/12/2025.
+   C'est la source financière par défaut : la décision se fait sur la variante principale (capitalisation),
+   sans option à ajouter. `--financiers data/reel/A3_financier/financial_clean.parquet` revient à l'ancienne base.

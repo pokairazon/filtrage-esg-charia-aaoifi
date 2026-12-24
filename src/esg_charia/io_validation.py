@@ -148,6 +148,8 @@ def charger_financiers(chemin, rapport: RapportValidation) -> tuple[pd.DataFrame
 
     if "statut_dette" in df.columns:                                  # schéma réel A3 (financial_data / financial_clean)
         df = preparer_financiers_A3(df, rapport)
+    elif "debt_status" in df.columns:                                 # schéma réel A4 (ratios.parquet)
+        df = preparer_ratios_A4(df, rapport)
 
     if {"dette_actifs", "liquidites_actifs", "rev_non_conformes"} <= set(df.columns):
         rapport.ajouter("Finances : format reconnu", True, "ratios seuls (sur actifs) : pas de variables brutes")
@@ -263,6 +265,55 @@ def preparer_financiers_A3(df: pd.DataFrame, rapport: RapportValidation, politiq
     if "statut_fsds" in d:
         rapport.ajouter("Finances A3 : dépôt trouvé dans les FSDS", d.statut_fsds.eq("ok").all(),
                         f"{int(d.statut_fsds.ne('ok').sum())} dépôts absents", bloquant=False)
+    return d
+
+
+def preparer_ratios_A4(df: pd.DataFrame, rapport: RapportValidation, politique=None) -> pd.DataFrame:
+    """Adapte ratios.parquet (A4 de Mohamed Choukri) : variables déjà au schéma standard, cours inclus.
+
+    On NE reprend PAS ses tests pass_* : les ratios sont recalculés par aaoifi.calculer_ratios, avec les mêmes
+    formules, puis comparés aux siens (pipeline.comparer_avec_A4). Seules adaptations :
+    - dette : config.POLITIQUE_DETTE_A3 appliquée à debt_status (A met 0 pour « ligne sans valeur » ; on garde
+      indéterminé), la valeur de A est conservée dans debt_selon_A ;
+    - impure_income_est : vide chez A (non publié) ; impure_income_total_est = intérêts seuls, non utilisé
+      (calculer_ratios fait déjà la somme intérêts + activités interdites) ;
+    - contrôles : capitalisation = actions x cours, sources d'actions hors FSDS, cours manquants."""
+    politique = politique or config.POLITIQUE_DETTE_A3
+    d = df.copy()
+    d["debt_selon_A"] = d["debt"]
+    d["statut_dette"] = d["debt_status"].astype(str)
+    d["regle_dette_C"] = "dette_mesuree"
+    for statut, regle in politique.items():
+        m = d["statut_dette"].eq(statut)
+        d.loc[m, "debt"] = 0.0 if regle == "zero" else np.nan
+        d.loc[m, "regle_dette_C"] = f"{regle}:{statut}"
+    n_ecart = int((d["debt_selon_A"].fillna(-1) != d["debt"].fillna(-1)).sum())
+    rapport.ajouter("Finances A4 : règle de dette", True,
+                    f"{d.regle_dette_C.value_counts().to_dict()} ; {n_ecart} dettes de A repassées en indéterminées",
+                    bloquant=False)
+    if {"shares", "price", "market_cap"} <= set(d.columns):
+        calc = d["shares"] * d["price"]
+        ecart = ((d["market_cap"] - calc).abs() / d["market_cap"]).gt(1e-6) & d["market_cap"].notna()
+        d["capitalisation_incoherente"] = ecart
+        rapport.ajouter("Finances A4 : capitalisation = actions x cours", not ecart.any(),
+                        f"{int(ecart.sum())} écarts : {d.loc[ecart, 'ticker'].tolist()} (capitalisation de A gardée, signalée)",
+                        bloquant=False)
+    if "shares_source" in d:
+        hors = d["shares_source"].astype(str).isin(config.SOURCES_ACTIONS_HORS_FSDS)
+        d["actions_hors_FSDS"] = hors
+        rapport.ajouter("Finances A4 : nombre d'actions issu des FSDS", not hors.any(),
+                        f"{int(hors.sum())} hors FSDS : {d.loc[hors, 'shares_source'].value_counts().to_dict()}",
+                        bloquant=False)
+    if "price" in d:
+        sans = d["price"].isna()
+        rapport.ajouter("Finances A4 : cours au 31/12/2025", not sans.any(),
+                        f"{int((~sans).sum())}/{len(d)} ; sans cours : {d.loc[sans, 'ticker'].tolist()}", bloquant=False)
+    if "price_ticker" in d:
+        autre = d["price_ticker"].notna() & d["price_ticker"].ne(d["ticker"])
+        rapport.ajouter("Finances A4 : cours pris sur une autre ligne de cotation", True,
+                        f"{int(autre.sum())} (actions privilégiées, warrants... -> action ordinaire) : "
+                        + ", ".join(f"{a}->{b}" for a, b in d.loc[autre, ["ticker", "price_ticker"]].itertuples(index=False)),
+                        bloquant=False)
     return d
 
 

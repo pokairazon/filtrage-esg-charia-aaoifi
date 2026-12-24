@@ -1,6 +1,6 @@
 variante,critere,passe,echoue,non_calculable
-AAOIFI_SS21,r1,0,0,355
-AAOIFI_SS21,r2,0,0,355
+AAOIFI_SS21,r1,227,114,14
+AAOIFI_SS21,r2,260,93,2
 AAOIFI_SS21,r3,87,25,243
 AAOIFI_actifs,r1,242,100,13
 AAOIFI_actifs,r2,283,72,0
@@ -8,5 +8,5 @@ AAOIFI_actifs,r3,87,25,243
 MSCI_FTSE_actifs,r1,251,91,13
 MSCI_FTSE_actifs,r2,292,63,0
 MSCI_FTSE_actifs,r3,87,25,243
-DJIM_SP_cap,r1,0,0,355
+DJIM_SP_cap,r1,236,105,14
 DJIM_SP_cap,r3,87,25,243

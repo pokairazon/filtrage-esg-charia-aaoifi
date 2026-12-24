@@ -40,7 +40,7 @@ Ce notebook suit la démarche du rapport (`Rapport_Filtrage_ESG_Charia.docx`) : 
 | Annotations A, B, C (80 entreprises, 15 communes) | annotation manuelle par les trois membres | **vraies annotations humaines** du corpus synthétique |
 | Ratios sur actifs (`ratios_groupe.csv`) | corpus du groupe | **synthétique** |
 | Variables financières brutes (dette, CA, capitalisation…) | générées ici (`synthetic.py`), cohérentes avec les ratios du groupe | **SIMULÉES** |
-| Données SEC réelles (10-K 2025, FSDS, cours) | Mohamed Choukri, livraison définitive à venir | **aucun résultat réel calculé dans ce notebook** |
+| Données SEC réelles (10-K 2025, FSDS, cours au 31/12/2025) | Mohamed Choukri (A2, A3, A4 livrés) | **réelles** : volet financier calculé (section 10.2), volet sémantique à lancer sur le PC (10.4) |
 
 > Règle suivie partout : aucun résultat n'est présenté comme « réel » s'il vient du corpus synthétique. La section 10 prépare le scénario B (données réelles) et vérifie le format d'un fichier réel provisoire de Mohamed Choukri, sans produire de métriques inventées.
 """)
@@ -737,26 +737,27 @@ else:
     print("Fichier réel provisoire absent : rien à contrôler.")
 """)
 md(r"""
-### 10.2 Données financières RÉELLES de Mohamed Choukri (A3, reçues le 20/12/2026)
+### 10.2 Données financières RÉELLES de Mohamed Choukri (A3 le 20/12, A4 avec les cours le 24/12/2026)
 
-> **Résultats réels.** Cette sous-section travaille sur `data/reel/A3_financier/financial_clean.parquet` : 355 entreprises dont le 10-K 2025 a été retrouvé dans les Financial Statement Data Sets de la SEC et que Mohamed Choukri a gardées après ses contrôles (41 autres sont listées dans `exclusions.csv`). Les chiffres affichés sont **calculés sur ces vraies données**, sans rien inventer. Ils restent **partiels** : les cours (étape A4.1) n'ont pas encore été livrés. Les textes (A2) sont arrivés ensuite : section 10.3.
+> **Résultats réels.** Cette sous-section travaille sur `data/reel/A4_ratios/ratios.parquet`, livré par Mohamed Choukri le 24/12/2026. Il reprend les 355 entreprises de `financial_clean` (A3 : 10-K 2025 retrouvé dans les Financial Statement Data Sets de la SEC ; 41 autres listées dans `exclusions.csv`) et y ajoute **le nombre d'actions, le cours de clôture au 31/12/2025 et la capitalisation** (étape A4.1). La **variante principale de la norme (capitalisation boursière) est donc calculable**. Les chiffres affichés sont calculés sur ces vraies données, sans rien inventer.
 
-**Adaptation du chargeur au schéma réel de A3** (`io_validation.preparer_financiers_A3`) : CIK sur 10 caractères avec zéros (`0000002098`) convertis en entier ; `dette_portant_interet` -> `debt`, `tresorerie_et_placements` -> `cash_inv`, `revenus_interets` -> `interest_income`, `chiffre_affaires` -> `revenue`, `actions` -> `shares`, `total_actifs` -> `total_assets` ; règle de dette selon `statut_dette` (`config.POLITIQUE_DETTE_A3`) ; `dette_finale` de A gardée pour la sensibilité ; `market_cap` vide tant qu'il n'y a pas de cours.
+**Adaptation du chargeur au schéma A4** (`io_validation.preparer_ratios_A4`). Les colonnes sont déjà au schéma standard (`debt, cash_inv, interest_income, revenue, shares, price, market_cap, total_assets`). On **ne reprend pas** les tests `pass_*` de A : on recalcule tout avec `aaoifi.calculer_ratios`, puis on compare (contrôle croisé plus bas). Une seule adaptation : la règle de dette `config.POLITIQUE_DETTE_A3` appliquée à `debt_status` (A met 0 pour les 13 « lignes sans valeur », on les garde indéterminées ; la valeur de A reste dans `debt_selon_A`).
 """)
 code(r"""
 from esg_charia import pipeline
 DR = config.DATA_REEL / "A3_financier"
-outF = pipeline.executer_financier_reel(DR / "financial_clean.parquet", config.OUTPUTS / "scenario_B_reel" / "financier",
-                                        exclusions=DR / "exclusions.csv", provenance="données RÉELLES A3 (Mohamed Choukri)")
+outF = pipeline.executer_financier_reel(config.REEL_FINANCES, config.OUTPUTS / "scenario_B_reel" / "financier",
+                                        exclusions=DR / "exclusions.csv", provenance="données RÉELLES A4 (Mohamed Choukri)")
+print("Fichier financier utilisé :", config.REEL_FINANCES.relative_to(RACINE))
 display(outF["validation"].tableau())
-print("Couverture selon A (couverture.txt) :")
-print(open(DR / "couverture.txt", encoding="utf-8").read().split("Source du nombre")[0])
 print("Hors périmètre financier selon A (exclusions.csv) :", outF["exclusions"].motif_exclusion.value_counts().to_dict())
 """)
 md(r"""
-**Ce que dit la validation.** Les 355 CIK sont présents, uniques et tous retrouvés dans les FSDS ; il n'y a aucune valeur négative. Deux points d'attention :
-- **pas de cours** : la variante principale (capitalisation boursière) n'est **pas calculable** pour l'instant ;
-- **dette « ligne sans valeur »** (13 entreprises) : `financial_clean` les met à 0 (`dette_finale`), alors que la décision du 19/12 les laissait indéterminées. On applique la règle prudente (indéterminée), parce qu'un 0 présumé pourrait rendre conforme une entreprise endettée ; la version de A est calculée en sensibilité ci-dessous. Les 63 entreprises **sans aucune ligne de dette au bilan** sont à 0, conformément à la décision d'équipe de A.
+**Ce que dit la validation.** Les 355 CIK sont présents, uniques, tous retrouvés dans les FSDS, sans valeur négative. Points d'attention, gardés et signalés (rien n'est corrigé en silence) :
+- **cours** : 353 entreprises sur 355 ont un cours au 31/12/2025 ; FISN et ENHA n'en ont pas, leur capitalisation reste vide. Pour 14 titres (actions privilégiées, warrants…), A a pris le cours de l'**action ordinaire** (`price_ticker`, ex. USB-PS -> USB) : c'est la bonne valeur pour la capitalisation de l'émetteur ;
+- **nombre d'actions** : 9 ne viennent pas des FSDS (5 relevés à la main dans le 10-K, 3 pris sur Yahoo Finance, 1 moyenne pondérée de l'exercice) ;
+- **capitalisation ≠ actions × cours** pour 3 micro-capitalisations (KUST, XXII, ELVG) : sans doute un regroupement d'actions (*reverse split*) entre la clôture et le 31/12/2025. On garde la valeur de A et on le signale ;
+- **dette « ligne sans valeur »** (13 entreprises) : règle prudente (indéterminée), version de A en sensibilité. Les 63 entreprises **sans aucune ligne de dette au bilan** sont à 0 (décision d'équipe).
 """)
 code(r"""
 display(outF["resume"])
@@ -765,52 +766,40 @@ fin_r = outF["fin"].set_index("cik")
 print("Pourquoi R3 est souvent non calculable : revenus d'intérêts absents =", int(fin_r.interest_income.isna().sum()),
       "| chiffre d'affaires absent =", int(fin_r.revenue.isna().sum()), "| les deux =",
       int((fin_r.interest_income.isna() & fin_r.revenue.isna()).sum()), "sur", len(fin_r))
+print("Changement de verdict capitalisation -> actifs :")
+display(pd.crosstab(outF["variantes"].AAOIFI_SS21, outF["variantes"].AAOIFI_actifs, rownames=["capitalisation (principale)"], colnames=["actifs"]))
 print("Sensibilités (hypothèses, pas des résultats principaux) :")
 display(outF["sensibilites"])
-plots.distribution_ratios(outF["res"], config.VARIANTES_AAOIFI["AAOIFI_actifs"]["seuils"],
-                          "Ratios AAOIFI sur le total des actifs - 355 entreprises RÉELLES (10-K 2025)",
+plots.distribution_ratios(outF["res"], config.VARIANTES_AAOIFI["AAOIFI_SS21"]["seuils"],
+                          "Ratios AAOIFI n°21 (capitalisation au 31/12/2025) - 355 entreprises RÉELLES (10-K 2025)",
+                          FIG.parent.parent / "scenario_B_reel" / "financier" / "ratios_capitalisation_REEL.png",
+                          note="Données réelles : FSDS de la SEC + cours de clôture au 31/12/2025 (Mohamed Choukri, A4)."); plt.show()
+res_actifs = aaoifi.calculer_ratios(outF["fin"], "AAOIFI_actifs")
+plots.distribution_ratios(res_actifs, config.VARIANTES_AAOIFI["AAOIFI_actifs"]["seuils"],
+                          "Ratios AAOIFI sur le total des actifs (sensibilité) - 355 entreprises RÉELLES",
                           FIG.parent.parent / "scenario_B_reel" / "financier" / "ratios_actifs_REEL.png",
-                          note="Données réelles SEC (FSDS, Mohamed Choukri). Base actifs : la capitalisation attend les cours (A4.1)."); plt.show()
+                          note="Données réelles SEC (FSDS, Mohamed Choukri). Base comptable, sans cours."); plt.show()
 """)
 md(r"""
-**Lecture (données réelles, base actifs, en attendant les cours).**
-- **R1 et R2 sont presque toujours calculables** (342 et 355 entreprises sur 355). Sur actifs, 100 entreprises dépassent 30 % de dette et 72 dépassent 30 % de trésorerie et placements : ces échecs sont **certains**, quel que soit R3.
-- **R3 est le maillon faible** : il n'est calculable que pour 112 entreprises, car 209 n'ont pas de tag de revenus d'intérêts et 48 pas de chiffre d'affaires. D'où 139 entreprises « indéterminées » et seulement 42 « conformes » : c'est la règle « un manquant n'est jamais conforme » qui joue, pas une mauvaise santé financière.
-- La sensibilité « intérêts absents = 0 » ferait passer 102 indéterminées à conformes : elle montre l'enjeu, mais c'est une **hypothèse** (un tag absent ne prouve pas l'absence d'intérêts). Il faut une réponse de Mohamed Choukri (voir la liste en fin de section 10.4).
-- La dette de A (`dette_finale`) au lieu de la règle prudente ne change que 2 verdicts.
-- Les verdicts sur capitalisation (variante principale de la norme) restent à calculer : `python run_pipeline.py reel-financier --cours <fichier A4.1>`.
+**Lecture (données réelles).**
+- **Variante principale (capitalisation)** : **49 conformes, 177 non conformes, 129 indéterminées** sur 355. Sur la base actifs (sensibilité) : 42 / 174 / 139.
+- **R1 et R2 sont presque toujours calculables.** Sur capitalisation, 114 entreprises dépassent 30 % de dette et 93 dépassent 30 % de trésorerie et placements : ces échecs sont **certains**, quel que soit R3.
+- **R3 reste le maillon faible** : calculable pour 112 entreprises seulement (209 sans tag de revenus d'intérêts, 48 sans chiffre d'affaires). D'où les 129 « indéterminées » : c'est la règle « un manquant n'est jamais conforme » qui joue. L'hypothèse « intérêts absents = 0 » ferait monter les conformes de 49 à 153 : elle montre l'enjeu, mais un tag absent ne prouve pas l'absence d'intérêts.
+- **Le dénominateur compte** : 111 entreprises sur 355 changent de verdict entre capitalisation et actifs. 19 conformes sur capitalisation échouent sur actifs (entreprises dont la bourse valorise beaucoup plus que le bilan), 12 font l'inverse. C'est pourquoi la base actifs est publiée en sensibilité, jamais confondue avec la norme.
+- La dette de A (0 pour les 13 « lignes sans valeur ») au lieu de la règle prudente ne change que 2 verdicts (51 conformes au lieu de 49).
 """)
 md(r"""
-#### Vérification croisée avec le code de Mohamed Choukri (`a4_2_ratios.py`, version reçue le 20/12)
-Mohamed Choukri a livré son script A4.2. On le fait tourner **tel quel** (dans un dossier temporaire) sur le même `financial_clean`, sans cours, et on compare ses ratios aux nôtres. Deux codes écrits séparément qui donnent les mêmes nombres, c'est la meilleure preuve que les formules sont bien appliquées.
+#### Contrôle croisé avec les tests de Mohamed Choukri (`pass_r1`, `pass_r2`, `pass_r3` de `ratios.parquet`)
+Mohamed Choukri a calculé ses propres tests dans A4.2. On les compare à ceux de notre code, recalculés sur les mêmes variables. Deux codes écrits séparément qui donnent les mêmes verdicts, c'est la meilleure preuve que les formules sont bien appliquées.
 """)
 code(r"""
-import subprocess, tempfile, shutil
-script_A = RACINE / "contributions" / "membre_A_reference" / "a4_2_ratios.py"
-with tempfile.TemporaryDirectory() as tmp:
-    (Path(tmp) / "data_a4").mkdir()
-    # Le script de A lit data_a4/cours_par_entreprise.csv (sortie de A4.1). Sans cours, on lui donne financial_clean.
-    pd.read_parquet(DR / "financial_clean.parquet").to_csv(Path(tmp) / "data_a4" / "cours_par_entreprise.csv", index=False)
-    subprocess.run([sys.executable, "-I", str(script_A)], cwd=tmp, check=True, capture_output=True)
-    rat_A = pd.read_parquet(Path(tmp) / "data_a4" / "ratios.parquet")
-rat_A["cik"] = iov.normaliser_cik(rat_A.cik)
-rat_A = rat_A.set_index("cik")
-rat_C = outF["res"].set_index("cik")          # notre calcul, base actifs
-lignes = []
-for nous, eux in [("r1", "r1_assets"), ("r2", "r2_assets"), ("r3", "r3_impure")]:
-    x, y = rat_C[nous], rat_A[eux].reindex(rat_C.index)
-    b = x.notna() & y.notna()
-    lignes.append({"ratio": f"{nous} (nous) vs {eux} (A)", "calculés des deux côtés": int(b.sum()),
-                   "écart max": float((x[b] - y[b]).abs().max()), "seulement chez A": int((x.isna() & y.notna()).sum()),
-                   "seulement chez nous": int((x.notna() & y.isna()).sum())})
-display(pd.DataFrame(lignes))
-print("pass_all de A (base capitalisation, sans cours) :", rat_A.pass_all.value_counts(dropna=False).to_dict())
-print("Notre variante AAOIFI_SS21 (capitalisation)   :", outF["variantes"]["AAOIFI_SS21"].value_counts().to_dict())
-diff = rat_A.index[rat_A.r1_assets.notna() & rat_C.r1.reindex(rat_A.index).isna()]
-print("Les", len(diff), "ratios R1 calculés seulement par A :", sorted(fin_r.loc[diff, "statut_dette"].unique()))
+display(outF["comparaison_A4"])
+ecarts = pd.read_csv(config.OUTPUTS / "scenario_B_reel" / "financier" / "controle_croise_A4_ecarts.csv")
+print(len(ecarts), "écarts avec la règle retenue, tous sur", ecarts.test.unique().tolist(), ":",
+      sorted(fin_r.loc[ecarts.cik, "statut_dette"].unique()))
 """)
 md(r"""
-**Lecture.** Les ratios sont **identiques** (écart 0) partout où les deux codes les calculent, et le verdict sur capitalisation est le même (25 non conformes certaines par R3, 330 indéterminées faute de cours). La seule différence concerne les **13 dettes « ligne sans valeur »** : le script de A lit d'abord `dette_finale`, qui vaut 0 pour ces entreprises, alors que son propre en-tête dit qu'aucune donnée manquante n'est remplacée par 0, sauf pour un bilan sans ligne de dette. Nous gardons la règle écrite (indéterminée) et la version de A en sensibilité. C'est une question à trancher avec A.
+**Lecture.** Avec la dette de A, les trois tests sont **identiques pour les 355 entreprises** (0 écart) : les formules, les seuils et l'inégalité stricte sont les mêmes. Avec la règle retenue, les seuls écarts (12, sur R1) sont des entreprises à « ligne de dette sans valeur » : A y met 0 et conclut « R1 passe », nous laissons R1 non calculable (la 13ᵉ, ENHA, n'a pas de cours, donc R1 n'est calculable d'aucun côté).
 
 ### 10.3 Textes RÉELS de Mohamed Choukri (A2, `companies.parquet`, reçu le 20/12/2026)
 """)
@@ -818,7 +807,7 @@ code(r"""
 RT = iov.RapportValidation()
 comp_r, ch_r = iov.charger_textes(config.REEL_TEXTES, RT)
 meta_r = iov.charger_metadonnees_A1(config.REEL_META_A1, RT)
-iov.verifier_couverture(RT, pd.Index(comp_r.cik), {"financial_clean (A3)": fin_r.index, "A1 (400 entreprises)": meta_r.index})
+iov.verifier_couverture(RT, pd.Index(comp_r.cik), {"finances A3/A4": fin_r.index, "A1 (400 entreprises)": meta_r.index})
 display(RT.tableau())
 brut_r = pd.read_parquet(config.REEL_TEXTES, columns=["cik", "n_tokens", "n_tokens_chevauchement"])
 par_ent = brut_r.groupby("cik").size()
@@ -843,7 +832,7 @@ Encoder les 29 396 passages avec E5 prend de 30 à 60 minutes sur le processeur 
 code(r"""
 EMB_R = config.REEL_EMBEDDINGS
 if (EMB_R / "chunk_embeddings.npy").exists():
-    outR = pipeline.executer(textes=config.REEL_TEXTES, financiers=DR / "financial_clean.parquet", dossier_embeddings=EMB_R,
+    outR = pipeline.executer(textes=config.REEL_TEXTES, financiers=config.REEL_FINANCES, dossier_embeddings=EMB_R,
                              requetes_npz=D / "embeddings_e5" / "query_embeddings.npz",
                              labels=(config.DATA_REEL / "labels.csv") if (config.DATA_REEL / "labels.csv").exists() else None,
                              seuils_provisoires=OUT / "seuils_semantiques.json", exclusions=DR / "exclusions.csv",
@@ -879,10 +868,11 @@ md(r"""
 - `resultats_finaux.csv` : décision par entreprise, situation (S1 à S7), motif financier, et groupe SIC affiché à titre indicatif.
 
 **À demander encore à Mohamed Choukri** :
-1. Les **cours** de l'étape A4.1 (`cours_par_entreprise.csv`, ou `ticker_cours, cours_cloture, statut_cours`). Son script A4.2 les attend aussi. Sans eux, pas de variante principale (capitalisation).
-2. Les **revenus d'intérêts** des 209 entreprises sans tag : distinguer « tag absent » de « intérêts nuls », ou essayer d'autres tags (`InvestmentIncomeInterestAndDividend`, `InterestAndOtherIncome`…). C'est ce qui bloque R3.
-3. La règle pour les **13 dettes « ligne sans valeur »** : son code met 0, son en-tête dit « indéterminée ».
-4. Les **32 écarts > 25 %** entre tags et somme du bilan, et les 6 entreprises dont la dette dépasse les actifs (EAF, GALT, CYDY, TKLS, KPTIQ, EMBC) : relus ou non ?
+1. Les **revenus d'intérêts** des 209 entreprises sans tag : distinguer « tag absent » de « intérêts nuls », ou essayer d'autres tags (`InvestmentIncomeInterestAndDividend`, `InterestAndOtherIncome`…). C'est ce qui bloque R3 (129 indéterminées).
+2. La règle pour les **13 dettes « ligne sans valeur »** : son code met 0, son en-tête dit « indéterminée ».
+3. Les **3 capitalisations incohérentes** (KUST, XXII, ELVG : capitalisation ≠ actions × cours, regroupement d'actions ?) et les **2 cours manquants** (FISN, ENHA).
+4. Les **9 nombres d'actions hors FSDS** (5 saisis dans le 10-K, 3 Yahoo, 1 moyenne pondérée) : à citer dans la Data Card.
+5. Les **32 écarts > 25 %** entre tags et somme du bilan, et les entreprises dont la dette dépasse les actifs : relus ou non ?
 """)
 
 md(r"""
@@ -967,12 +957,14 @@ synth = pd.DataFrame([
     ligne("Fusion + relecture des désaccords C/B : précision / rappel / F1",
           "/".join(f"{eval_fus.iloc[3][m]:.3f}" for m in ["precision", "rappel", "F1"]), "SIMULÉ"),
     ligne("Kappa Q / F", round(ev.cohen_kappa_score(q_ok, f_ok), 3), "SIMULÉ"),
-    ligne("[RÉEL] Finances A3 : entreprises analysées", len(outF["fin"]), "réel (FSDS, Mohamed Choukri)"),
-    ligne("[RÉEL] Base actifs : conformes / non conformes / indéterminées",
-          "/".join(str(int((outF["res"].statut_financier == x).sum())) for x in ["conforme", "non_conforme", "indetermine"]), "réel, partiel (R3 souvent non calculable)"),
-    ligne("[RÉEL] Variante principale (capitalisation)", "non calculable : cours A4.1 attendus", "à venir"),
+    ligne("[RÉEL] Finances A3/A4 : entreprises analysées", len(outF["fin"]), "réel (FSDS + cours au 31/12/2025, Mohamed Choukri)"),
+    ligne("[RÉEL] Capitalisation (principale) : conformes / non conformes / indéterminées",
+          "/".join(str(int((outF["res"].statut_financier == x).sum())) for x in ["conforme", "non_conforme", "indetermine"]), "réel (R3 souvent non calculable)"),
+    ligne("[RÉEL] Base actifs (sensibilité) : conformes / non conformes / indéterminées",
+          "/".join(str(int((res_actifs.statut_financier == x).sum())) for x in ["conforme", "non_conforme", "indetermine"]), "réel"),
+    ligne("[RÉEL] Verdicts modifiés capitalisation -> actifs", int((outF["variantes"].AAOIFI_SS21 != outF["variantes"].AAOIFI_actifs).sum()), "réel"),
     ligne("[RÉEL] Textes A2 : entreprises / passages", f"{comp_r.cik.nunique()} / {len(ch_r)}", "réel, validé"),
-    ligne("[RÉEL] Ratios : nos calculs = code A4.2 de A", "écart 0 (sauf 13 dettes, règle à trancher)", "réel, vérifié"),
+    ligne("[RÉEL] Tests R1-R3 : notre code = ratios.parquet de A", "0 écart avec sa dette (12 écarts R1 = règle des 13 dettes)", "réel, vérifié"),
     ligne("[RÉEL] Filtre sémantique et fusion", "calcul E5 à lancer sur le PC (section 10.4)", "à venir"),
 ])
 synth.to_csv(OUT / "11_synthese.csv", index=False)
@@ -984,7 +976,7 @@ md(r"""
 1. **Intégration.** Les livrables des trois membres sont compatibles une fois alignés par CIK ; le seul piège (ordres de lignes différents entre B et C) est neutralisé par construction.
 2. **Filtre sémantique.** Avec E5, le maximum des z-scores sépare très bien exclues et non exclues (AUC ≈ 0,99). La normalisation par catégorie améliore légèrement l'AUC (0,986 → 0,991) et le **maximum sur les chunks** fait mieux que la moyenne, surtout pour distinguer les mixtes significatives des marginales (0,912 contre 0,892) : c'est l'argument attendu en faveur du maximum, qui devrait peser davantage sur de vrais 10-K, longs et hétérogènes.
 3. **Validation.** L'accord parfait entre annotateurs porte sur 15 cas faciles : il faut l'écrire comme une limite (la simulation avec des cas difficiles donne un Fleiss d'environ 0,55). La règle de seuil a été choisie sur la CV seule ; le test hors échantillon la confirme (rappel ≈ 0,97). Les erreurs restantes sont le confondant **jeux vidéo** et les **mixtes** à activité financière accessoire ; la frontière « marginal / significatif » reste une règle de gestion à écrire dans le guide d'annotation.
-4. **Filtre AAOIFI.** Les formules sont vérifiées sur des cas construits à la main et reproduisent exactement le verdict du groupe sur la base actifs. Le choix du dénominateur change le verdict pour une part importante des entreprises : il doit être justifié et la sensibilité publiée. Les données manquantes ne produisent jamais de « conforme ».
+4. **Filtre AAOIFI.** Les formules sont vérifiées sur des cas construits à la main et reproduisent exactement le verdict du groupe sur la base actifs ; sur les vraies données, elles redonnent les tests de Mohamed Choukri à 0 écart près. Le choix du dénominateur change le verdict pour une part importante des entreprises : il doit être justifié et la sensibilité publiée. Les données manquantes ne produisent jamais de « conforme ».
 5. **Fusion.** Les deux filtres sont faiblement liés (kappa ≈ 0,11) et se complètent : le financier ne voit pas l'activité, le sémantique ne voit pas l'endettement. La règle stricte maximise la précision, ce qui convient à un filtre d'exclusion ; les cas « À VÉRIFIER » sont renvoyés à une relecture humaine.
 
 6. **Apport d'Abdellah Karrouchi.** E5 a été retenu par B sur une comparaison de trois encodeurs (ARI 0,972). UMAP + HDBSCAN retrouve les secteurs, mais la baseline PCA + K-means fait jeu égal sur ce corpus, et l'expérience gaussienne montre que HDBSCAN signale les conglomérats en bruit. Son classifieur, ré-entraîné ici sur les annotations humaines, est le meilleur hors échantillon (SVM F1 0,975), et ses erreurs sont complémentaires de celles du score par similarité. Il sert donc de second avis dans la décision finale.

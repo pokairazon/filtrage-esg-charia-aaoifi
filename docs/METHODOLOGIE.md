@@ -170,7 +170,8 @@ Points documentés :
 - **Revenus non permis** : seuls les intérêts sont publiés (XBRL). Les revenus d'activités interdites
   (`impure_income_est`) restent vides : R3 est une **borne basse**, signalée par `r3_borne_basse`.
   La fusion avec le filtre sémantique couvre cette lacune.
-- Effet du dénominateur (scénario A, simulé) : **30,8 %** des verdicts changent entre capitalisation et actifs.
+- Effet du dénominateur : **30,8 %** des verdicts changent entre capitalisation et actifs dans le scénario A (simulé),
+  **111 sur 355 (31 %)** sur les données réelles (section 9.2).
 
 ### 5.3 Données manquantes
 Un ratio n'est calculé que si le numérateur existe et que le dénominateur est > 0. Un critère non calculable
@@ -293,9 +294,43 @@ vecteurs de substitution ; **aucun de ces chiffres de test n'est livré**.
 cellules Excel) et les 3 passages les plus proches d'une requête, **sans la catégorie**, pour ne pas orienter
 le jugement.
 
-**Encore à demander à A** : les cours A4.1 (son script A4.2 les attend aussi) ; les revenus d'intérêts absents
-(209 entreprises) ; la règle des 13 dettes « ligne sans valeur » ; la relecture des 32 écarts > 25 % et des
-6 dettes supérieures aux actifs (EAF, GALT, CYDY, TKLS, KPTIQ, EMBC).
+**Encore à demander à A** : voir 9.2 (les cours sont arrivés le 24/12).
+
+### 9.2 `ratios.parquet` de A4 avec les cours (reçu le 24/12/2026)
+
+**Reçu** : `data/reel/A4_ratios/ratios.parquet`, 355 entreprises (les mêmes que `financial_clean`, valeurs A3
+identiques), plus `shares`, `price` (clôture au 31/12/2025), `market_cap`, et les tests de A (`pass_r1/r2/r3`,
+`pass_all`). C'est désormais la **source financière par défaut** (`config.REEL_FINANCES`) ; `financial_clean`
+reste lisible par `--financiers`.
+
+**Adaptation** (`io_validation.preparer_ratios_A4`) : on ne reprend pas les tests de A, on recalcule. Règle de dette
+`config.POLITIQUE_DETTE_A3` appliquée à `debt_status` (13 « lignes sans valeur » : A met 0, on garde indéterminé ;
+valeur de A dans `debt_selon_A`). Contrôles ajoutés (non bloquants) : 353/355 cours (FISN, ENHA sans cours) ;
+14 cours pris sur l'action ordinaire (`price_ticker`, ex. USB-PS -> USB) ; 9 nombres d'actions hors FSDS
+(5 saisis dans le 10-K, 3 Yahoo, 1 moyenne pondérée) ; 3 capitalisations ≠ actions × cours (KUST, XXII, ELVG,
+probablement un regroupement d'actions), gardées telles que A les donne et signalées.
+
+**Résultats réels** (`outputs/scenario_B_reel/financier/`) :
+
+| Variante | Conformes | Non conformes | Indéterminées |
+|---|---|---|---|
+| **AAOIFI SS n°21, capitalisation (principale)** | **49** | **177** | **129** |
+| AAOIFI, total des actifs (sensibilité) | 42 | 174 | 139 |
+| MSCI / FTSE, actifs 33,33 % | 47 | 158 | 150 |
+| DJIM / S&P, capitalisation, dette 33 % | 59 | 126 | 170 |
+
+Par critère (capitalisation) : R1 passe 227, échoue 114, non calculable 14 ; R2 passe 260, échoue 93, non
+calculable 2 ; R3 passe 87, échoue 25, non calculable 243. **111 verdicts sur 355 changent** entre capitalisation
+et actifs (19 conformes sur capitalisation échouent sur actifs, 12 l'inverse). Sensibilités : dette de A -> 51
+conformes ; « intérêts absents = 0 » -> 153 conformes (hypothèse, pas un résultat).
+
+**Contrôle croisé avec les tests de A** (`controle_croise_A4.csv`) : avec la dette de A, `pass_r1`, `pass_r2` et
+`pass_r3` sont **identiques pour les 355 entreprises** (0 écart). Avec la règle retenue : 12 écarts, tous sur R1 et
+tous des « lignes sans valeur » (la 13ᵉ, ENHA, n'a pas de cours).
+
+**Encore à demander à A** : les revenus d'intérêts absents (209 entreprises, ils bloquent R3) ; la règle des 13 dettes
+« ligne sans valeur » ; les 3 capitalisations incohérentes et les 2 cours manquants ; la source des 9 nombres
+d'actions hors FSDS (à citer dans la Data Card) ; la relecture des 32 écarts > 25 % et des dettes supérieures aux actifs.
 
 ## 9 bis. Fichiers d'Abdellah Karrouchi encore sur son PC
 

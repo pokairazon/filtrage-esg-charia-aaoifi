@@ -65,6 +65,23 @@ def test_chargeur_A3_reel():
 
 
 
+def test_ratios_A4_reel():
+    """ratios.parquet de A (24/12) : 13 « lignes sans valeur » repassées en indéterminées, cours présents,
+    et nos tests R1-R3 identiques aux pass_* de A quand on prend sa dette."""
+    if not config.REEL_RATIOS_A4.exists():
+        return
+    from esg_charia import pipeline
+    R = io_validation.RapportValidation()
+    fin, type_fin = io_validation.charger_financiers(config.REEL_RATIOS_A4, R)
+    assert type_fin == "brut" and len(fin) == 355 and not R.erreurs
+    assert int(fin.debt.isna().sum()) == 13 and (fin.debt_selon_A.notna()).all()
+    assert fin.market_cap.notna().sum() >= 350
+    import tempfile
+    with tempfile.TemporaryDirectory() as d:
+        tab = pipeline.comparer_avec_A4(fin, d)
+    assert tab.query("calcul == 'dette de A (debt_selon_A)'").ecarts.sum() == 0
+
+
 def test_textes_reels_A2():
     R = io_validation.RapportValidation()
     comp, ch = io_validation.charger_textes(config.REEL_TEXTES, R)
@@ -90,7 +107,8 @@ def test_scenario_reel_bout_en_bout(tmp_path=None):
     out = pipeline.executer(tmp / "textes.parquet", config.REEL_FINANCES, tmp / "emb", tmp / "q.npz", tmp / "out",
                             exclusions=config.REEL_EXCLUSIONS, meta_A1=config.REEL_META_A1)
     assert not out["validation"].erreurs and len(out["fusion"]) == 20
-    assert out["variante"] == "AAOIFI_actifs"                      # pas de cours -> base actifs, signalée
+    # cours livrés (ratios.parquet A4) -> variante principale ; avec financial_clean seul -> base actifs, signalée
+    assert out["variante"] == ("AAOIFI_SS21" if config.REEL_FINANCES == config.REEL_RATIOS_A4 else "AAOIFI_actifs")
     assert len(out["evaluation"]) == 0                             # pas d'annotation -> pas de métrique
     assert (tmp / "out" / "annotation" / "a_annoter_A.csv").exists()
     assert not out["fusion"].decision.eq("CONFORME")[out["fusion"].statut_financier.ne("conforme")].any()

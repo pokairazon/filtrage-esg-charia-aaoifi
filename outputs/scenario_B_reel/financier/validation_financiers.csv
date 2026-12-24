@@ -1,10 +1,12 @@
 controle,statut,detail
 Finances : CIK présents,OK,0 CIK vides
 Finances : CIK uniques,OK,
-Finances A3 : lignes marquées exclues par A,OK,"0 lignes avec motif_exclusion (gardées, signalées)"
-Finances A3 : règle de dette,OK,"{'dette_mesuree': 279, 'zero:aucune_ligne_de_dette_au_bilan': 63, 'indeterminee:ligne_de_dette_sans_valeur_exercice': 13} ; 13 écarts avec dette_finale de A"
-Finances A3 : dépôt trouvé dans les FSDS,OK,0 dépôts absents
+Finances A4 : règle de dette,OK,"{'dette_mesuree': 279, 'zero:aucune_ligne_de_dette_au_bilan': 63, 'indeterminee:ligne_de_dette_sans_valeur_exercice': 13} ; 13 dettes de A repassées en indéterminées"
+Finances A4 : capitalisation = actions x cours,ALERTE,"3 écarts : ['KUST', 'XXII', 'ELVG'] (capitalisation de A gardée, signalée)"
+Finances A4 : nombre d'actions issu des FSDS,ALERTE,"9 hors FSDS : {'saisie_manuelle_10K': 5, 'yahoo_get_shares_full': 3, 'moyenne_ponderee_exercice': 1}"
+Finances A4 : cours au 31/12/2025,ALERTE,"353/355 ; sans cours : ['FISN', 'ENHA']"
+Finances A4 : cours pris sur une autre ligne de cotation,OK,"14 (actions privilégiées, warrants... -> action ordinaire) : USB-PS->USB, STT-PG->STT, BUSEP->BUSE, CFG-PI->CFG, DCOM-P->DCOM, PPLC->PPL, RWTS->RWT, WTFCN->WTFC, ACR-PD->ACR, AMH-PH->AMH, GOOGM->GOOGL, NE-WT->NE, ENHA->APAD, SKYD-WT->SKYD"
 Finances : colonnes requises,OK,manquantes : []
-Finances : taux de remplissage,OK,"{'debt': 0.963, 'cash_inv': 1.0, 'interest_income': 0.411, 'impure_income_est': 0.0, 'revenue': 0.865, 'shares': 0.992, 'price': 0.0, 'market_cap': 0.0, 'total_assets': 1.0}"
+Finances : taux de remplissage,OK,"{'debt': 0.963, 'cash_inv': 1.0, 'interest_income': 0.411, 'impure_income_est': 0.0, 'revenue': 0.865, 'shares': 1.0, 'price': 0.994, 'market_cap': 0.994, 'total_assets': 1.0}"
 Finances : aucune valeur négative,OK,0 valeurs < 0
-Finances : capitalisation disponible,ALERTE,"sans capitalisation, seule la base actifs est calculable"
+Finances : capitalisation disponible,OK,"sans capitalisation, seule la base actifs est calculable"
