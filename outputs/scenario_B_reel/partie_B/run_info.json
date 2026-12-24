@@ -1,0 +1,16 @@
+{
+  "entreprises": 396,
+  "passages": 29396,
+  "config_hdbscan": {
+    "n_neighbors": 10.0,
+    "min_cluster_size": 8.0,
+    "n_clusters": 25.0,
+    "noise_share": 0.07575757575757576,
+    "silhouette": 0.6227728724479675,
+    "davies_bouldin": 0.5331789640507034,
+    "calinski_harabasz": 1762.593822709755
+  },
+  "kmeans_k": 13,
+  "labels": false,
+  "bertopic": false
+}

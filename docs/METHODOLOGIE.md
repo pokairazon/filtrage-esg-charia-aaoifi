@@ -2,7 +2,8 @@
 
 Ce document explique chaque étape, le choix fait et sa justification. Les chiffres cités viennent du
 **scénario A (corpus synthétique)** ; ils sont produits par `notebooks/projet_principal.ipynb` et
-enregistrés dans `outputs/scenario_A_synthetique/`. Aucun chiffre ne concerne encore les données SEC réelles.
+enregistrés dans `outputs/scenario_A_synthetique/`. Les résultats sur les données SEC
+réelles sont décrits en section 9 et dans le README (« Résultats réels »).
 
 ---
 
@@ -288,6 +289,10 @@ fois avec `python run_pipeline.py reel --encoder` ; `scripts/partie_B_reel.py` f
 sans vérité : ≥ 4 clusters, ≤ 30 % de bruit, meilleure silhouette ; c-TF-IDF, cohérence, BERTopic en option,
 classifieurs de B si `labels.csv` existe). Toute la chaîne a été testée ici sur les vrais textes avec des
 vecteurs de substitution ; **aucun de ces chiffres de test n'est livré**.
+
+**Fait le 24/12/2026** : les 29 396 passages ont été encodés avec E5 et toute la chaîne a tourné. Résultats dans
+`outputs/scenario_B_reel/partie_B/` (25 groupes, 7,6 % hors groupe, c_v 0,62) et `outputs/scenario_B_reel/complet/`
+(34 conformes, 238 exclues, 124 à vérifier). Le seuil reste provisoire jusqu'à l'annotation.
 
 **Échantillon à annoter** : 80 entreprises tirées par niveau de score (25 % hauts, 35 % moyens, 40 % bas), dont
 15 communes aux trois annotateurs. Chaque fichier donne le début de l'Item 1 (3 000 caractères, limite des

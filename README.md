@@ -1,5 +1,9 @@
 # Filtrage sémantique et conformité charia (AAOIFI n°21) : projet intégré
 
+**Dashboard en ligne : https://blank-app-hw77z3z9ff.streamlit.app/** (code : https://github.com/pokairazon/blank-app).
+Il montre les décisions pour les 396 vraies entreprises, avec le passage du rapport et les ratios qui les expliquent.
+S'il est endormi, cliquer sur « Yes, get this app back up! ».
+
 > Chaque section du notebook indique son auteur (Mohamed Choukri, Abdellah Karrouchi, Ranya Chebani ou intégration). Le tableau « Qui a fait quoi »
 > est en tête du notebook et dans `docs/METHODOLOGIE.md`, section 0.
 >
@@ -16,8 +20,10 @@ Projet de Machine Learning « Filtrage des entreprises selon leurs activités et
 
 > **Ce qui est réel et ce qui est simulé.** Les résultats sur **données réelles** (10-K 2025, SEC) sont : la validation
 > des textes A2 et des finances A3, et les ratios AAOIFI sur la base actifs pour 355 entreprises, vérifiés contre le
-> code de A (section 10.2 du notebook, `outputs/scenario_B_reel/financier/`). Le filtre sémantique réel attend
-> l'encodage E5, à lancer sur le PC (section 10.4) : **aucun chiffre sémantique réel n'est présenté** avant cela.
+> code de A (section 10.2 du notebook, `outputs/scenario_B_reel/financier/`) ; et, depuis le 24/12/2026, l'encodage E5
+> des 29 396 passages, les groupes d'activité, les scores sémantiques et la fusion (voir « Résultats réels » plus bas).
+> Le seuil sémantique réel est **provisoire** (transféré du corpus synthétique) : aucune précision, aucun rappel ni F1
+> n'est mesuré sur le réel tant que les 80 entreprises ne sont pas annotées.
 > Tous les autres résultats chiffrés portent sur le **corpus synthétique** du groupe (scénario A) : embeddings,
 > clusters et annotations y sont de vrais calculs sur des textes fictifs, et les variables financières brutes sont
 > **simulées**.
@@ -30,7 +36,7 @@ Projet de Machine Learning « Filtrage des entreprises selon leurs activités et
 | 2. Dossier de données synthétiques | `data/synthetique/` (voir son README) |
 | 3. Module pour les données réelles | `src/esg_charia/pipeline.py` + `run_pipeline.py reel` ; `data/reel/README.md` |
 | 4. Calcul et validation des ratios AAOIFI | `src/esg_charia/aaoifi.py` (formules, variantes, NA, indicateur, tests) |
-| 5. Tableaux de résultats | `outputs/scenario_A_synthetique/*.csv` (simulés), `outputs/scenario_B_reel/financier/*.csv` (réels) |
+| 5. Tableaux de résultats | `outputs/scenario_A_synthetique/*.csv` (simulés), `outputs/scenario_B_reel/{financier,partie_B,complet}/` (réels) |
 | 6. Graphiques d'évaluation | `outputs/scenario_A_synthetique/figures/*.png` |
 | 7. Interprétation | notebook (lectures après chaque étape, section 11) et `docs/METHODOLOGIE.md` |
 | 8. Documentation des étapes et des choix | `docs/METHODOLOGIE.md` |
@@ -61,6 +67,22 @@ esg_charia_integre/
 └── contributions/               # travaux d'origine conservés (C) et références (A, B)
 ```
 
+## Résultats réels (24/12/2026)
+
+396 rapports 10-K, exercice 2025, capitalisation au 31/12/2025, seuil sémantique provisoire (z ≥ 1,257).
+
+| Décision | Entreprises | Détail |
+|---|---|---|
+| Conforme | 34 | aucune activité exclue et ratios conformes |
+| Exclue | 238 | 109 par les ratios seuls, 68 par les deux filtres, 46 par l'activité (ratios incomplets), 15 par l'activité seule |
+| À vérifier | 124 | aucune activité exclue, données financières incomplètes |
+
+- **Groupes d'activité** (`outputs/scenario_B_reel/partie_B/`) : 25 groupes avec UMAP + HDBSCAN, 7,6 % d'entreprises hors
+  groupe, cohérence c_v de 0,62 (0,23 au hasard). Selon les réglages, on obtient de 6 à 29 groupes.
+- **Scores et décisions** (`outputs/scenario_B_reel/complet/`) : `resultats_finaux.csv`, une ligne par entreprise.
+- **Limites connues** : fausses alertes (Microsoft, à cause du mot « gaming ») et oublis (7 banques sur 21 non repérées
+  par leur texte).
+
 ## Installation et lancement dans PyCharm
 
 1. **File > Open** : choisir le dossier `esg_charia_integre` dézippé.
@@ -86,12 +108,12 @@ Tout ce que A a livré est dans `data/reel/` : textes A2 (`A2_textes/companies.p
    (`outputs/scenario_B_reel/financier/`). Variante principale (capitalisation) : 49 conformes, 177 non conformes,
    129 indéterminées ; base actifs en sensibilité : 42 / 174 / 139. Nos tests sont identiques à ceux de A (0 écart
    avec sa dette ; 12 écarts R1 dus à la règle des 13 dettes « ligne sans valeur »).
-2. **À lancer une fois sur le PC** (calculs lourds, il faut `pip install sentence-transformers umap-learn gensim`) :
+2. **Déjà calculé le 24/12/2026** ; à relancer seulement pour recréer les vecteurs (calculs lourds, il faut `pip install sentence-transformers umap-learn gensim`) :
    ```
    python run_pipeline.py reel --encoder      # encode les passages de A avec E5 (30-60 min), scores, fusion, échantillon à annoter
    python scripts/partie_B_reel.py            # partie B : UMAP + HDBSCAN, K-means, c-TF-IDF, figure
    ```
-   Les vecteurs sont sauvegardés dans `data/reel/embeddings_e5/` : les lancements suivants ne ré-encodent rien.
+   Les vecteurs des passages (environ 90 Mo) ne sont pas dans le dépôt. Ils sont sauvegardés dans `data/reel/embeddings_e5/` : les lancements suivants ne ré-encodent rien.
 3. **Annoter** `outputs/scenario_B_reel/complet/annotation/a_annoter_A|B|C.csv` (un fichier par annotateur, 15
    entreprises communes), consolider en `data/reel/labels.csv` (`cik, label_exclu, categorie`), puis :
    ```

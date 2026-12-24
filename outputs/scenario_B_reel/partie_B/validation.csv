@@ -1,0 +1,15 @@
+controle,statut,detail
+Textes : filtre de section,OK,section=item_1 : 29396/29396 passages
+"Textes : clé (cik, section, chunk_id) unique",OK,0 doublons de clé
+Textes : format reconnu,OK,chunks A2 (companies.parquet)
+Textes : CIK présents,OK,0 CIK vides
+Textes : CIK uniques,OK,
+Textes : aucun Item 1 vide,OK,0 entreprises sans texte (écartées du filtre sémantique)
+Textes : longueur médiane (mots),OK,"7092 mots (passages concaténés, chevauchements compris)"
+Embeddings chunks : même nombre de lignes que chunks.csv,OK,29396 vecteurs / 29396 passages
+Embeddings chunks : dimension,OK,dim=768 (attendu 768 pour intfloat/multilingual-e5-base)
+Embeddings chunks : normés (norme 1),OK,"normes dans [1.0000, 1.0000]"
+Embeddings chunks : aucune valeur manquante,OK,
+"Embeddings chunks : clé (cik, chunk_id) unique",OK,
+"Passages embeddés = passages de A (cik, chunk_id)",OK,
+Métadonnées A1 : groupes SIC reconnus,OK,"{'alcool': 22, 'jeux_casinos': 22, 'finance_conventionnelle': 21, 'armement': 12, 'tabac': 4}"

@@ -17,10 +17,10 @@ Contrôles (voir `outputs/scenario_B_reel/financier/validation_financiers.csv`) 
 9 nombres d'actions hors FSDS ; 3 capitalisations ≠ actions × cours (KUST, XXII, ELVG) ; les 13 dettes « ligne sans
 valeur » mises à 0 par A repassent en indéterminées (`debt_selon_A` garde sa valeur).
 
-## Encore attendu
+## Absent du dépôt
 | Fichier | Pourquoi |
 |---|---|
-| `embeddings_e5/chunk_embeddings.npy` + `chunks.csv` | produits **sur le PC** par `python run_pipeline.py reel --encoder` (ou par B, sur les passages de A) |
+| `embeddings_e5/chunk_embeddings.npy` + `chunks.csv` | calculés le 24/12/2026, mais hors du dépôt (environ 90 Mo) ; à recréer avec `python run_pipeline.py reel --encoder`. Les résultats sont dans `outputs/scenario_B_reel/` |
 | `labels.csv` (`cik, label_exclu, categorie`) | après l'annotation des fichiers `outputs/scenario_B_reel/complet/annotation/a_annoter_*.csv` |
 
 ## Commandes (terminal PyCharm, à la racine du projet)

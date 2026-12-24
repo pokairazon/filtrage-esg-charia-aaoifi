@@ -1,0 +1,397 @@
+﻿cik,name,Q_exclu,categories_detectees,marge_Q,statut_financier,motif_financier,situation,decision,explication,exclue_par_semantique,exclue_par_financier,reserve_R3,"categorie_SIC_A1 (proxy, pas un label)"
+2098,ACME UNITED CORP,0.0,,-1.2629808,indetermine,R3 non calculable,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+3545,"ALICO, INC.",0.0,,-1.777769,non_conforme,R3 non calculable,S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,
+4977,AFLAC INC,0.0,,-0.51141846,indetermine,R3 non calculable,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+6281,ANALOG DEVICES INC,1.0,armement,0.116993666,conforme,R3 = borne basse (intérêts seuls),S2,EXCLUE,"activité exclue détectée, ratios conformes : exclue par le seul filtre sémantique",True,False,False,
+8063,ASTRONICS CORP,0.0,,-0.012252808,indetermine,R3 non calculable,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+8670,AUTOMATIC DATA PROCESSING INC,0.0,,-1.2004052,indetermine,R3 non calculable,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+12239,Dominari Holdings Inc.,0.0,,-1.2278074,non_conforme,R3 = borne basse (intérêts seuls),S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,
+14693,BROWN FORMAN CORP,1.0,alcool,2.2081413,conforme,R3 = borne basse (intérêts seuls),S2,EXCLUE,"activité exclue détectée, ratios conformes : exclue par le seul filtre sémantique",True,False,False,alcool
+14846,BRT Apartments Corp.,0.0,,-0.33114266,non_conforme,R3 = borne basse (intérêts seuls),S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,
+16875,CANADIAN PACIFIC KANSAS CITY LTD/CN,0.0,,-1.7588639,indetermine,hors périmètre A3 : devise_non_usd,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+16918,"CONSTELLATION BRANDS, INC.",1.0,alcool,2.0682383,non_conforme,R3 non calculable,S4,EXCLUE,activité exclue et ratios non conformes : exclue par les deux filtres,True,True,False,alcool
+21344,COCA COLA CO,1.0,alcool,2.2859282,conforme,R3 = borne basse (intérêts seuls),S2,EXCLUE,"activité exclue détectée, ratios conformes : exclue par le seul filtre sémantique",True,False,False,alcool
+23217,CONAGRA BRANDS INC.,1.0,jeux_de_hasard,1.2342347,non_conforme,R3 non calculable,S4,EXCLUE,activité exclue et ratios non conformes : exclue par les deux filtres,True,True,False,
+24545,MOLSON COORS BEVERAGE CO,1.0,alcool,1.8526195,non_conforme,R3 = borne basse (intérêts seuls),S4,EXCLUE,activité exclue et ratios non conformes : exclue par les deux filtres,True,True,False,alcool
+25445,"Crane NXT, Co.",1.0,jeux_de_hasard,0.19905365,non_conforme,R3 = borne basse (intérêts seuls),S4,EXCLUE,activité exclue et ratios non conformes : exclue par les deux filtres,True,True,False,
+28917,"DILLARD'S, INC.",0.0,,-1.9593449,non_conforme,R3 non calculable,S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,
+36029,FIRST FINANCIAL BANKSHARES INC,1.0,finance_a_interet,0.59717906,non_conforme,R3 non calculable,S4,EXCLUE,activité exclue et ratios non conformes : exclue par les deux filtres,True,True,False,finance_a_interet
+36104,US BANCORP \DE\,0.0,,-0.5373164,non_conforme,R3 non calculable,S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,finance_a_interet
+37785,FMC CORP,0.0,,-0.84705144,non_conforme,R3 non calculable,S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,
+40704,GENERAL MILLS INC,0.0,,-0.49991256,non_conforme,R3 non calculable,S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,
+42682,GORMAN RUPP CO,0.0,,-0.5665207,indetermine,R3 non calculable,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+42888,GRACO INC,0.0,,-0.0007632971,indetermine,R3 non calculable,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+46080,"HASBRO, INC.",1.0,jeux_de_hasard,1.4631063,conforme,R3 = borne basse (intérêts seuls),S2,EXCLUE,"activité exclue détectée, ratios conformes : exclue par le seul filtre sémantique",True,False,False,
+49826,ILLINOIS TOOL WORKS INC,0.0,,-1.4647725,indetermine,R3 non calculable,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+55234,"Global Asset Management Group, Inc.",0.0,,-1.4194534,indetermine,R3 non calculable,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,jeux_de_hasard
+55242,KENNAMETAL INC,0.0,,-0.1547805,indetermine,R3 non calculable,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+57131,LA-Z-BOY INC,1.0,armement,0.34357762,conforme,R3 = borne basse (intérêts seuls),S2,EXCLUE,"activité exclue détectée, ratios conformes : exclue par le seul filtre sémantique",True,False,False,
+59527,LINCOLN ELECTRIC HOLDINGS INC,0.0,,-0.89533514,indetermine,R3 non calculable,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+60519,LOUISIANA-PACIFIC CORP,0.0,,-0.65917706,indetermine,R3 non calculable,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+62362,MARINE PETROLEUM TRUST,0.0,,-2.7925155,indetermine,hors périmètre A3 : depot_absent_des_fsds,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+63276,MATTEL INC /DE/,0.0,,-2.4460495,non_conforme,R3 = borne basse (intérêts seuls),S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,
+69891,NATIONAL BEVERAGE CORP,1.0,alcool,1.8194641,indetermine,R3 non calculable,S6,EXCLUE,"activité exclue détectée, données financières incomplètes",True,False,False,alcool
+71829,NPK International Inc.,0.0,,-0.7093352,indetermine,R3 non calculable,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+74260,OLD REPUBLIC INTERNATIONAL CORP,0.0,,-1.7928457,indetermine,R3 non calculable,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+77476,PEPSICO INC,1.0,alcool,2.834938,indetermine,R3 non calculable,S6,EXCLUE,"activité exclue détectée, données financières incomplètes",True,False,False,alcool
+78890,BRINKS CO,0.0,,-0.3766179,non_conforme,R3 non calculable,S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,
+80172,NATIONAL PRESTO INDUSTRIES INC,1.0,armement,1.0443076,indetermine,R3 non calculable,S6,EXCLUE,"activité exclue détectée, données financières incomplètes",True,False,False,armement
+84246,RLI CORP,1.0,finance_a_interet,0.31846476,indetermine,R3 non calculable,S6,EXCLUE,"activité exclue détectée, données financières incomplètes",True,False,False,
+84748,ROGERS CORP,1.0,armement,0.30448818,indetermine,R3 non calculable,S6,EXCLUE,"activité exclue détectée, données financières incomplètes",True,False,False,
+86312,"TRAVELERS COMPANIES, INC.",0.0,,-0.7769028,indetermine,R3 non calculable,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+89089,SERVICE CORP INTERNATIONAL,0.0,,-0.34107298,non_conforme,R3 non calculable,S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,
+89439,MUELLER INDUSTRIES INC,0.0,,-0.12988424,conforme,R3 = borne basse (intérêts seuls),S1,CONFORME,aucune activité exclue et ratios conformes,False,False,True,
+91668,SOLITRON DEVICES INC,1.0,armement,0.011079788,conforme,R3 = borne basse (intérêts seuls),S2,EXCLUE,"activité exclue détectée, ratios conformes : exclue par le seul filtre sémantique",True,False,False,
+93751,STATE STREET CORP,0.0,,-0.4448213,non_conforme,R3 = borne basse (intérêts seuls),S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,finance_a_interet
+95953,ASCENT INDUSTRIES CO.,0.0,,-1.8553352,non_conforme,R3 non calculable,S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,
+101829,RTX Corp,1.0,armement,1.3118564,indetermine,R3 non calculable,S6,EXCLUE,"activité exclue détectée, données financières incomplètes",True,False,False,
+102729,VALMONT INDUSTRIES INC,0.0,,-0.46021324,conforme,R3 = borne basse (intérêts seuls),S1,CONFORME,aucune activité exclue et ratios conformes,False,False,True,
+102752,VSE CORP,0.0,,-0.8600476,indetermine,hors périmètre A3 : instrument_non_ordinaire,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+103145,VEECO INSTRUMENTS INC,0.0,,-0.62321657,conforme,R3 = borne basse (intérêts seuls),S1,CONFORME,aucune activité exclue et ratios conformes,False,False,True,
+103379,V F CORP,0.0,,-0.7843155,non_conforme,R3 = borne basse (intérêts seuls),S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,
+103730,VISHAY INTERTECHNOLOGY INC,0.0,,-0.1441685,non_conforme,R3 non calculable,S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,
+105319,"WW INTERNATIONAL, INC.",0.0,,-0.17078185,non_conforme,R3 non calculable,S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,
+105418,WEIS MARKETS INC,0.0,,-0.98588,indetermine,R3 non calculable,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+215466,"Coeur Mining, Inc.",0.0,,-0.015031338,indetermine,R3 non calculable,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+216228,ITT INC.,0.0,,-0.900212,conforme,R3 = borne basse (intérêts seuls),S1,CONFORME,aucune activité exclue et ratios conformes,False,False,True,
+277135,"W.W. GRAINGER, INC.",0.0,,-2.8211524,indetermine,R3 non calculable,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+277948,CSX CORP,0.0,,-1.9084309,indetermine,R3 non calculable,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+314489,FIRST BUSEY CORP /NV/,0.0,,-1.0814359,indetermine,R3 non calculable,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,finance_a_interet
+317540,"Coca-Cola Consolidated, Inc.",1.0,alcool,0.10510433,indetermine,R3 non calculable,S6,EXCLUE,"activité exclue détectée, données financières incomplètes",True,False,False,alcool
+719955,WILLIAMS SONOMA INC,0.0,,-0.3711081,indetermine,R3 non calculable,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+720005,RAYMOND JAMES FINANCIAL INC,1.0,finance_a_interet,1.5603312,non_conforme,R3 = borne basse (intérêts seuls),S4,EXCLUE,activité exclue et ratios non conformes : exclue par les deux filtres,True,True,False,
+723603,CULP INC,0.0,,-0.74441254,conforme,R3 = borne basse (intérêts seuls),S1,CONFORME,aucune activité exclue et ratios conformes,False,False,True,
+724004,MESA LABORATORIES INC /CO/,1.0,tabac,0.5076119,non_conforme,R3 non calculable,S4,EXCLUE,activité exclue et ratios non conformes : exclue par les deux filtres,True,True,False,
+728385,Birchtech Corp.,0.0,,-2.3654108,conforme,R3 = borne basse (intérêts seuls),S1,CONFORME,aucune activité exclue et ratios conformes,False,False,True,
+729986,UNITED BANKSHARES INC/WV,0.0,,-1.2354144,non_conforme,R3 non calculable,S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,finance_a_interet
+731766,UNITEDHEALTH GROUP INC,0.0,,-0.7149759,conforme,R3 = borne basse (intérêts seuls),S1,CONFORME,aucune activité exclue et ratios conformes,False,False,True,
+750686,CAMDEN NATIONAL CORP,1.0,finance_a_interet,0.5879041,non_conforme,R3 non calculable,S4,EXCLUE,activité exclue et ratios non conformes : exclue par les deux filtres,True,True,False,finance_a_interet
+755001,UNITIL CORP,0.0,,-3.0033026,non_conforme,R3 non calculable,S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,
+759944,CITIZENS FINANCIAL GROUP INC/RI,1.0,finance_a_interet,0.054683566,non_conforme,R3 non calculable,S4,EXCLUE,activité exclue et ratios non conformes : exclue par les deux filtres,True,True,False,finance_a_interet
+763532,LSI INDUSTRIES INC,0.0,,-0.72185814,indetermine,R3 non calculable,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+764180,"ALTRIA GROUP, INC.",1.0,tabac,1.3056566,indetermine,R3 non calculable,S6,EXCLUE,"activité exclue détectée, données financières incomplètes",True,False,False,tabac
+765880,"HEALTHPEAK PROPERTIES, INC.",1.0,finance_a_interet,1.637292,non_conforme,R3 = borne basse (intérêts seuls),S4,EXCLUE,activité exclue et ratios non conformes : exclue par les deux filtres,True,True,False,
+771497,ABM INDUSTRIES INC /DE/,1.0,jeux_de_hasard,0.5174552,non_conforme,R3 non calculable,S4,EXCLUE,activité exclue et ratios non conformes : exclue par les deux filtres,True,True,False,
+773717,"American Clean Resources Group, Inc.",0.0,,-3.1205647,indetermine,R3 non calculable,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+774415,"King Resources Global, Inc.",1.0,jeux_de_hasard,0.107735634,indetermine,"hors périmètre A3 : actifs_inferieurs_a_1,000,000",S6,EXCLUE,"activité exclue détectée, données financières incomplètes",True,False,False,
+785557,DLH Holdings Corp.,1.0,armement,0.533478,non_conforme,R3 non calculable,S4,EXCLUE,activité exclue et ratios non conformes : exclue par les deux filtres,True,True,False,
+789019,MICROSOFT CORP,1.0,jeux_de_hasard,0.1874572,indetermine,R3 non calculable,S6,EXCLUE,"activité exclue détectée, données financières incomplètes",True,False,False,
+798287,PAMT CORP,0.0,,-1.1324866,non_conforme,R3 non calculable,S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,
+798783,UNIVERSAL HEALTH REALTY INCOME TRUST,0.0,,-2.0212142,non_conforme,R3 non calculable,S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,
+799292,"M/I HOMES, INC.",0.0,,-1.0651906,indetermine,R3 non calculable,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+803578,"FIREFLY NEUROSCIENCE, INC.",0.0,,-1.0356843,non_conforme,R3 = borne basse (intérêts seuls),S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,
+811596,KAISER ALUMINUM CORP,1.0,armement,0.019558549,non_conforme,R3 non calculable,S4,EXCLUE,activité exclue et ratios non conformes : exclue par les deux filtres,True,True,False,
+833444,Johnson Controls International plc,0.0,,-1.0152321,indetermine,R3 non calculable,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+833640,POWER INTEGRATIONS INC,0.0,,-0.3235544,indetermine,R3 non calculable,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+835011,"SEMPREON, INC",1.0,alcool,1.5917798,non_conforme,R3 non calculable,S4,EXCLUE,activité exclue et ratios non conformes : exclue par les deux filtres,True,True,False,alcool
+839470,"WESTWATER RESOURCES, INC.",0.0,,-3.1173894,non_conforme,R1 non calculable ; R3 non calculable,S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,
+846617,"Dime Commercial Bancshares, Inc. /NY/",1.0,finance_a_interet,0.77066433,non_conforme,R3 = borne basse (intérêts seuls),S4,EXCLUE,activité exclue et ratios non conformes : exclue par les deux filtres,True,True,False,finance_a_interet
+863436,BENCHMARK ELECTRONICS INC,0.0,,-0.81385684,conforme,R3 = borne basse (intérêts seuls),S1,CONFORME,aucune activité exclue et ratios conformes,False,False,True,
+865752,Monster Beverage Corp,1.0,alcool,2.2863827,indetermine,R1 non calculable ; R3 non calculable,S6,EXCLUE,"activité exclue détectée, données financières incomplètes",True,False,False,alcool
+866706,ESCO TECHNOLOGIES INC,0.0,,-0.570497,indetermine,R3 non calculable,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+868671,"GLACIER BANCORP, INC.",0.0,,-0.06779158,non_conforme,R3 non calculable,S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,finance_a_interet
+874015,IONIS PHARMACEUTICALS INC,0.0,,-0.59581935,indetermine,R3 non calculable,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+874238,"STERLING INFRASTRUCTURE, INC.",0.0,,-1.5263534,conforme,R3 = borne basse (intérêts seuls),S1,CONFORME,aucune activité exclue et ratios conformes,False,False,True,
+876427,"MONRO, INC.",0.0,,-0.8432466,indetermine,R3 non calculable,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+879169,INCYTE CORP,0.0,,-0.7457595,conforme,R3 = borne basse (intérêts seuls),S1,CONFORME,aucune activité exclue et ratios conformes,False,False,True,
+880641,EAGLE FINANCIAL SERVICES INC,0.0,,-0.4538461,non_conforme,R3 non calculable,S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,finance_a_interet
+884219,"Pursuit Attractions & Hospitality, Inc.",0.0,,-1.0880693,indetermine,R3 non calculable,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,jeux_de_hasard
+884624,Orthofix Medical Inc.,0.0,,-0.58457386,indetermine,R3 non calculable,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+887359,Vericel Corp,0.0,,-0.65722245,conforme,R3 = borne basse (intérêts seuls),S1,CONFORME,aucune activité exclue et ratios conformes,False,False,True,
+887733,CENTRAL GARDEN & PET CO,0.0,,-1.1361668,non_conforme,R3 = borne basse (intérêts seuls),S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,
+889900,PATTERSON UTI ENERGY INC,0.0,,-1.5299015,non_conforme,R3 = borne basse (intérêts seuls),S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,
+890821,"Enveric Biosciences, Inc.",0.0,,-0.4413165,non_conforme,R3 non calculable,S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,
+891103,"Match Group, Inc.",1.0,armement,0.35581172,non_conforme,R3 non calculable,S4,EXCLUE,activité exclue et ratios non conformes : exclue par les deux filtres,True,True,False,
+891482,FULL HOUSE RESORTS INC,1.0,jeux_de_hasard,2.6343875,non_conforme,R3 non calculable,S4,EXCLUE,activité exclue et ratios non conformes : exclue par les deux filtres,True,True,False,jeux_de_hasard
+895126,EXPAND ENERGY Corp,0.0,,-0.9473896,indetermine,R3 non calculable,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+895417,EQUITY LIFESTYLE PROPERTIES INC,0.0,,-0.070741296,conforme,R3 = borne basse (intérêts seuls),S1,CONFORME,aucune activité exclue et ratios conformes,False,False,True,
+899460,MANNKIND CORP,0.0,,-0.7244978,conforme,R3 = borne basse (intérêts seuls),S1,CONFORME,aucune activité exclue et ratios conformes,False,False,True,
+906553,BOYD GAMING CORP,1.0,jeux_de_hasard,1.7931992,non_conforme,R3 = borne basse (intérêts seuls),S4,EXCLUE,activité exclue et ratios non conformes : exclue par les deux filtres,True,True,False,jeux_de_hasard
+907242,MONARCH CASINO & RESORT INC,1.0,jeux_de_hasard,1.7073399,indetermine,R3 non calculable,S6,EXCLUE,"activité exclue détectée, données financières incomplètes",True,False,False,jeux_de_hasard
+911147,CENTURY CASINOS INC /CO/,1.0,jeux_de_hasard,2.3880816,non_conforme,R3 = borne basse (intérêts seuls),S4,EXCLUE,activité exclue et ratios non conformes : exclue par les deux filtres,True,True,False,jeux_de_hasard
+921738,"PENN Entertainment, Inc.",1.0,jeux_de_hasard,2.901514,non_conforme,R3 = borne basse (intérêts seuls),S4,EXCLUE,activité exclue et ratios non conformes : exclue par les deux filtres,True,True,False,jeux_de_hasard
+922224,PPL Corp,0.0,,-3.1171472,non_conforme,R3 non calculable,S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,
+923120,GREENBRIER COMPANIES INC,0.0,,-0.64497274,non_conforme,R3 non calculable,S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,
+928340,Consolidated Water Co. Ltd.,0.0,,-1.5012188,conforme,R3 = borne basse (intérêts seuls),S1,CONFORME,aucune activité exclue et ratios conformes,False,False,True,
+930236,REDWOOD TRUST INC,1.0,finance_a_interet,1.2282411,non_conforme,R3 non calculable,S4,EXCLUE,activité exclue et ratios non conformes : exclue par les deux filtres,True,True,False,
+931148,GRAFTECH INTERNATIONAL LTD,1.0,jeux_de_hasard,0.08107197,non_conforme,R3 = borne basse (intérêts seuls),S4,EXCLUE,activité exclue et ratios non conformes : exclue par les deux filtres,True,True,False,
+936468,LOCKHEED MARTIN CORP,1.0,armement,1.1180564,indetermine,R3 non calculable,S6,EXCLUE,"activité exclue détectée, données financières incomplètes",True,False,False,armement
+945983,"Climb Global Solutions, Inc.",0.0,,-0.7007629,indetermine,R3 non calculable,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+946563,RETRACTABLE TECHNOLOGIES INC,0.0,,-0.338782,indetermine,R3 non calculable,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+949870,BOSTON BEER CO INC,1.0,alcool,1.2289296,indetermine,R3 non calculable,S6,EXCLUE,"activité exclue détectée, données financières incomplètes",True,False,False,alcool
+1000697,WATERS CORP /DE/,0.0,,-0.2789492,conforme,R3 = borne basse (intérêts seuls),S1,CONFORME,aucune activité exclue et ratios conformes,False,False,True,
+1001115,GEOSPACE TECHNOLOGIES CORP,0.0,,-0.34534162,conforme,R3 = borne basse (intérêts seuls),S1,CONFORME,aucune activité exclue et ratios conformes,False,False,True,
+1007587,KVH INDUSTRIES INC \DE\,1.0,armement,0.020940661,non_conforme,R3 = borne basse (intérêts seuls),S4,EXCLUE,activité exclue et ratios non conformes : exclue par les deux filtres,True,True,False,
+1013880,"TTEC Holdings, Inc.",0.0,,-1.2291515,non_conforme,R3 = borne basse (intérêts seuls),S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,
+1013934,"Strategic Education, Inc.",0.0,,-2.0325127,indetermine,R3 non calculable,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+1014739,"Option Care Health, Inc.",0.0,,-0.605749,indetermine,R3 non calculable,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+1015328,WINTRUST FINANCIAL CORP,1.0,finance_a_interet,0.40044272,non_conforme,R3 non calculable,S4,EXCLUE,activité exclue et ratios non conformes : exclue par les deux filtres,True,True,False,finance_a_interet
+1019849,"PENSKE AUTOMOTIVE GROUP, INC.",0.0,,-0.7666796,non_conforme,R3 non calculable,S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,
+1020710,DXP ENTERPRISES INC,0.0,,-0.5724454,non_conforme,R3 non calculable,S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,
+1021561,"NU SKIN ENTERPRISES, INC.",0.0,,-0.60144925,non_conforme,R3 non calculable,S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,
+1022671,STEEL DYNAMICS INC,0.0,,-0.9705051,indetermine,R3 non calculable,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+1025378,W. P. Carey Inc.,1.0,finance_a_interet,0.43247712,non_conforme,R3 non calculable,S4,EXCLUE,activité exclue et ratios non conformes : exclue par les deux filtres,True,True,False,
+1025996,KILROY REALTY CORP,1.0,finance_a_interet,0.35002518,non_conforme,R3 non calculable,S4,EXCLUE,activité exclue et ratios non conformes : exclue par les deux filtres,True,True,False,
+1034670,AUTOLIV INC,0.0,,-1.4723583,conforme,R3 = borne basse (intérêts seuls),S1,CONFORME,aucune activité exclue et ratios conformes,False,False,True,
+1035267,INTUITIVE SURGICAL INC,0.0,,-0.36242002,indetermine,R3 non calculable,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+1037038,RALPH LAUREN CORP,1.0,finance_a_interet,0.13336062,conforme,R3 = borne basse (intérêts seuls),S2,EXCLUE,"activité exclue détectée, ratios conformes : exclue par le seul filtre sémantique",True,False,False,
+1041024,"ROCKWELL MEDICAL, INC.",0.0,,-0.9154569,non_conforme,R3 non calculable,S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,
+1047335,NATIONAL HEALTHCARE CORP,0.0,,-1.6049359,indetermine,R3 non calculable,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+1047340,DEL MONTE CORP,1.0,armement,0.13454211,indetermine,R3 non calculable,S6,EXCLUE,"activité exclue détectée, données financières incomplètes",True,False,False,
+1048286,MARRIOTT INTERNATIONAL INC /MD/,1.0,jeux_de_hasard,0.078654766,conforme,R3 = borne basse (intérêts seuls),S2,EXCLUE,"activité exclue détectée, ratios conformes : exclue par le seul filtre sémantique",True,False,False,jeux_de_hasard
+1055726,"INOVIO PHARMACEUTICALS, INC.",0.0,,-0.17489088,non_conforme,R3 = borne basse (intérêts seuls),S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,
+1056358,MANNATECH INC,1.0,jeux_de_hasard,0.0041621923,non_conforme,R3 non calculable,S4,EXCLUE,activité exclue et ratios non conformes : exclue par les deux filtres,True,True,False,
+1069183,"AXON ENTERPRISE, INC.",1.0,jeux_de_hasard,0.047371507,conforme,R3 = borne basse (intérêts seuls),S2,EXCLUE,"activité exclue détectée, ratios conformes : exclue par le seul filtre sémantique",True,False,False,armement
+1069258,"KRATOS DEFENSE & SECURITY SOLUTIONS, INC.",1.0,armement,1.5852453,indetermine,R3 non calculable,S6,EXCLUE,"activité exclue détectée, données financières incomplètes",True,False,False,armement
+1071739,CENTENE CORP,0.0,,-0.6098828,non_conforme,R3 non calculable,S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,
+1076930,NOVANTA INC,0.0,,-0.9734024,indetermine,hors périmètre A3 : instrument_non_ordinaire,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+1077428,TEXAS CAPITAL BANCSHARES INC/TX,0.0,,-0.14718843,indetermine,hors périmètre A3 : instrument_non_ordinaire,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,finance_a_interet
+1077688,HOOKER FURNISHINGS Corp,0.0,,-0.58506477,indetermine,R3 non calculable,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+1083522,JONES SODA CO.,1.0,alcool,0.59951496,indetermine,R3 non calculable,S6,EXCLUE,"activité exclue détectée, données financières incomplètes",True,False,False,alcool
+1089063,"DICK'S SPORTING GOODS, INC.",0.0,,-0.7361147,indetermine,R3 non calculable,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+1090727,UNITED PARCEL SERVICE INC,0.0,,-0.52533007,indetermine,R3 non calculable,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+1092796,"SMITH & WESSON BRANDS, INC.",1.0,armement,0.85194075,indetermine,R3 non calculable,S6,EXCLUE,"activité exclue détectée, données financières incomplètes",True,False,False,armement
+1094285,TELEDYNE TECHNOLOGIES INC,1.0,armement,0.58412683,indetermine,R3 non calculable,S6,EXCLUE,"activité exclue détectée, données financières incomplètes",True,False,False,
+1103982,"Mondelez International, Inc.",0.0,,-0.25103772,non_conforme,R3 non calculable,S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,
+1107843,"QUALYS, INC.",0.0,,-1.4262632,conforme,R3 = borne basse (intérêts seuls),S1,CONFORME,aucune activité exclue et ratios conformes,False,False,True,
+1111335,VISTEON CORP,0.0,,-2.1481013,non_conforme,R3 = borne basse (intérêts seuls),S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,
+1111928,IPG PHOTONICS CORP,0.0,,-0.42671257,indetermine,R3 non calculable,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+1113169,PRICE T ROWE GROUP INC,1.0,finance_a_interet,0.19962847,indetermine,R3 non calculable,S6,EXCLUE,"activité exclue détectée, données financières incomplètes",True,False,False,
+1113809,BUILD-A-BEAR WORKSHOP INC,0.0,,-0.11155951,indetermine,R3 non calculable,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+1114995,IMPINJ INC,0.0,,-0.79628414,indetermine,R3 non calculable,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+1121484,"OIL STATES INTERNATIONAL, INC",0.0,,-0.09320521,conforme,R3 = borne basse (intérêts seuls),S1,CONFORME,aucune activité exclue et ratios conformes,False,False,True,
+1133416,GALECTIN THERAPEUTICS INC,0.0,,-1.5386847,non_conforme,R3 non calculable,S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,
+1140536,WILLIS TOWERS WATSON PLC,0.0,,-0.05379629,indetermine,R3 non calculable,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+1158324,"COGENT COMMUNICATIONS HOLDINGS, INC.",0.0,,-0.47327793,indetermine,R1 non calculable ; R3 = borne basse (intérêts seuls),S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+1158463,JETBLUE AIRWAYS CORP,0.0,,-0.5068463,non_conforme,R3 = borne basse (intérêts seuls),S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,
+1160420,"Adia Med, Inc.",0.0,,-0.9822414,indetermine,"hors périmètre A3 : actifs_inferieurs_a_1,000,000",S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+1171759,RED ROBIN GOURMET BURGERS INC,1.0,alcool,0.7295197,non_conforme,R3 non calculable,S4,EXCLUE,activité exclue et ratios non conformes : exclue par les deux filtres,True,True,False,
+1172358,"DORCHESTER MINERALS, L.P.",0.0,,-1.02165,indetermine,R3 non calculable,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+1175680,CytoDyn Inc.,0.0,,-1.4154866,indetermine,R3 non calculable,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+1178697,"DNA X, Inc.",1.0,finance_a_interet,0.08246899,non_conforme,R3 non calculable,S4,EXCLUE,activité exclue et ratios non conformes : exclue par les deux filtres,True,True,False,
+1287098,"MAXCYTE, INC.",0.0,,-0.9977082,non_conforme,R3 = borne basse (intérêts seuls),S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,
+1289419,"Morningstar, Inc.",1.0,finance_a_interet,0.5871842,indetermine,R3 non calculable,S6,EXCLUE,"activité exclue détectée, données financières incomplètes",True,False,False,
+1290677,"Turning Point Brands, Inc.",1.0,tabac,3.1558447,indetermine,R3 non calculable,S6,EXCLUE,"activité exclue détectée, données financières incomplètes",True,False,False,tabac
+1297989,"ExlService Holdings, Inc.",0.0,,-0.1876682,indetermine,R3 non calculable,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+1308547,"Dolby Laboratories, Inc.",0.0,,-0.6824046,indetermine,R3 non calculable,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+1309402,Green Plains Inc.,1.0,alcool,0.7159245,non_conforme,R3 = borne basse (intérêts seuls),S4,EXCLUE,activité exclue et ratios non conformes : exclue par les deux filtres,True,True,False,
+1316835,"Builders FirstSource, Inc.",0.0,,-0.7856844,non_conforme,R3 non calculable,S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,
+1321732,Penumbra Inc,0.0,,-0.47616827,indetermine,R3 non calculable,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+1326380,GameStop Corp.,1.0,jeux_de_hasard,0.33999825,non_conforme,R3 non calculable,S4,EXCLUE,activité exclue et ratios non conformes : exclue par les deux filtres,True,True,False,
+1328581,BOISE CASCADE Co,0.0,,-0.7585173,conforme,R3 = borne basse (intérêts seuls),S1,CONFORME,aucune activité exclue et ratios conformes,False,False,True,
+1332551,ACRES Commercial Realty Corp.,1.0,finance_a_interet,0.24975193,non_conforme,R3 = borne basse (intérêts seuls),S4,EXCLUE,activité exclue et ratios non conformes : exclue par les deux filtres,True,True,False,
+1334036,"Crocs, Inc.",0.0,,-1.2206929,conforme,R3 = borne basse (intérêts seuls),S1,CONFORME,aucune activité exclue et ratios conformes,False,False,True,
+1337634,"StubHub Holdings, Inc.",0.0,,-0.98245084,non_conforme,R3 = borne basse (intérêts seuls),S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,jeux_de_hasard
+1342958,"KUSTOM ENTERTAINMENT, INC.",0.0,,-0.3478406,non_conforme,R3 = borne basse (intérêts seuls),S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,jeux_de_hasard
+1347858,"22nd Century Group, Inc.",1.0,tabac,1.4374903,non_conforme,R3 non calculable,S4,EXCLUE,activité exclue et ratios non conformes : exclue par les deux filtres,True,True,False,tabac
+1350593,"Mueller Water Products, Inc.",0.0,,-0.51876897,indetermine,R3 non calculable,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+1361658,Travel & Leisure Co.,0.0,,-0.7605406,non_conforme,R3 non calculable,S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,jeux_de_hasard
+1364954,"CHEGG, INC",0.0,,-0.39029527,non_conforme,R3 non calculable,S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,
+1367083,"Sonoma Pharmaceuticals, Inc.",0.0,,-0.37187594,non_conforme,R3 non calculable,S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,
+1370946,Owens Corning,0.0,,-0.5377261,non_conforme,R3 non calculable,S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,
+1371489,Information Services Group Inc.,0.0,,-0.039391637,conforme,R3 = borne basse (intérêts seuls),S1,CONFORME,aucune activité exclue et ratios conformes,False,False,True,
+1374310,"Cboe Global Markets, Inc.",0.0,,-0.022151947,conforme,R3 = borne basse (intérêts seuls),S1,CONFORME,aucune activité exclue et ratios conformes,False,False,True,
+1376321,ZW Data Action Technologies Inc.,0.0,,-0.8051088,indetermine,R1 non calculable ; R3 non calculable,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+1377149,CareView Communications Inc,0.0,,-0.891793,indetermine,R1 non calculable ; R3 = borne basse (intérêts seuls),S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+1380106,"RAPID MICRO BIOSYSTEMS, INC.",1.0,armement,0.104108095,conforme,R3 = borne basse (intérêts seuls),S2,EXCLUE,"activité exclue détectée, ratios conformes : exclue par le seul filtre sémantique",True,False,False,
+1381197,"Interactive Brokers Group, Inc.",1.0,jeux_de_hasard,0.025976539,non_conforme,R3 = borne basse (intérêts seuls),S4,EXCLUE,activité exclue et ratios non conformes : exclue par les deux filtres,True,True,False,
+1393726,TIPTREE INC.,1.0,finance_a_interet,1.2756253,indetermine,R3 non calculable,S6,EXCLUE,"activité exclue détectée, données financières incomplètes",True,False,False,
+1400891,"iHeartMedia, Inc.",0.0,,-0.7829747,indetermine,hors périmètre A3 : instrument_non_ordinaire,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+1402057,CDW Corp,0.0,,-0.8947953,non_conforme,R3 non calculable,S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,
+1402829,Orion Group Holdings Inc,0.0,,-0.77807915,indetermine,R3 non calculable,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+1404644,Neurogene Inc.,0.0,,-0.07237697,non_conforme,R3 non calculable,S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,
+1404912,KKR & Co. Inc.,1.0,finance_a_interet,0.23307633,non_conforme,R1 non calculable ; R3 = borne basse (intérêts seuls),S4,EXCLUE,activité exclue et ratios non conformes : exclue par les deux filtres,True,True,False,
+1408075,GRAPHIC PACKAGING HOLDING CO,0.0,,-0.71875596,non_conforme,R3 non calculable,S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,
+1413329,Philip Morris International Inc.,1.0,tabac,1.3638736,indetermine,R3 non calculable,S6,EXCLUE,"activité exclue détectée, données financières incomplètes",True,False,False,tabac
+1413447,NXP Semiconductors N.V.,0.0,,-0.6341992,indetermine,R3 non calculable,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+1414953,EQUATOR Beverage Co,1.0,alcool,0.44756818,indetermine,R3 non calculable,S6,EXCLUE,"activité exclue détectée, données financières incomplètes",True,False,False,alcool
+1418135,Keurig Dr Pepper Inc.,1.0,alcool,0.33270562,non_conforme,R3 non calculable,S4,EXCLUE,activité exclue et ratios non conformes : exclue par les deux filtres,True,True,False,alcool
+1419951,Data Storage Corp,0.0,,-1.4951994,non_conforme,R3 = borne basse (intérêts seuls),S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,
+1424657,Cuentas Inc.,0.0,,-0.6229141,indetermine,"hors périmètre A3 : actifs_inferieurs_a_1,000,000",S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+1425627,"SOBR Safe, Inc.",1.0,alcool,0.03239107,non_conforme,R3 non calculable,S4,EXCLUE,activité exclue et ratios non conformes : exclue par les deux filtres,True,True,False,
+1429393,"Trutankless, Inc.",0.0,,-0.96837807,indetermine,R3 non calculable,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+1441236,Clearwater Paper Corp,0.0,,-1.5483154,non_conforme,R3 non calculable,S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,
+1444839,Bravo Multinational Inc.,1.0,jeux_de_hasard,0.03222418,indetermine,"hors périmètre A3 : actifs_inferieurs_a_1,000,000",S6,EXCLUE,"activité exclue détectée, données financières incomplètes",True,False,False,jeux_de_hasard
+1447362,CASTLE BIOSCIENCES INC,0.0,,-1.0545412,conforme,R3 = borne basse (intérêts seuls),S1,CONFORME,aucune activité exclue et ratios conformes,False,False,True,
+1463972,Vuzix Corp,0.0,,-0.47382504,non_conforme,R3 = borne basse (intérêts seuls),S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,
+1466085,"INDEPENDENCE REALTY TRUST, INC.",0.0,,-0.6492305,indetermine,R1 non calculable ; R3 non calculable,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+1467373,Accenture plc,0.0,,-1.0060551,conforme,R3 = borne basse (intérêts seuls),S1,CONFORME,aucune activité exclue et ratios conformes,False,False,True,
+1469443,"Arcadia Biosciences, Inc.",0.0,,-0.56010544,non_conforme,R3 non calculable,S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,alcool
+1471727,SRX Global Inc.,0.0,,-0.43683058,non_conforme,R3 non calculable,S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,alcool
+1474735,GENERAC HOLDINGS INC.,0.0,,-0.084503174,indetermine,R3 non calculable,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+1474903,"BGSF, INC.",0.0,,-1.3876195,non_conforme,R3 non calculable,S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,
+1477845,"Annovis Bio, Inc.",0.0,,-1.6712351,indetermine,R3 non calculable,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+1478454,"Opportunity Bancorp, Inc.",1.0,finance_a_interet,0.7993144,non_conforme,R3 non calculable,S4,EXCLUE,activité exclue et ratios non conformes : exclue par les deux filtres,True,True,False,finance_a_interet
+1479419,"KALA BIO, Inc.",0.0,,-0.098974705,non_conforme,R1 non calculable ; R3 non calculable,S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,
+1482981,"Vita Coco Company, Inc.",1.0,tabac,0.53584385,conforme,R3 = borne basse (intérêts seuls),S2,EXCLUE,"activité exclue détectée, ratios conformes : exclue par le seul filtre sémantique",True,False,False,alcool
+1493712,Stimcell Energetics Inc.,0.0,,-3.804874,indetermine,"hors périmètre A3 : actifs_inferieurs_a_1,000,000",S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+1494259,"CarGurus, Inc.",0.0,,-0.36389124,conforme,R3 = borne basse (intérêts seuls),S1,CONFORME,aucune activité exclue et ratios conformes,False,False,True,
+1497649,Graphene & Solar Technologies Ltd,0.0,,-0.102852345,indetermine,"hors périmètre A3 : actifs_inferieurs_a_1,000,000",S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+1501585,"HUNTINGTON INGALLS INDUSTRIES, INC.",1.0,armement,0.5130724,indetermine,R3 non calculable,S6,EXCLUE,"activité exclue détectée, données financières incomplètes",True,False,False,
+1501989,"CytomX Therapeutics, Inc.",0.0,,-0.6937498,non_conforme,R3 = borne basse (intérêts seuls),S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,
+1503274,Quanterix Corp,0.0,,-0.8831848,non_conforme,R3 non calculable,S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,
+1503802,Karyopharm Therapeutics Inc.,0.0,,-0.39221346,non_conforme,R3 = borne basse (intérêts seuls),S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,
+1514991,AMC Global Media Inc.,0.0,,-1.0251409,non_conforme,R3 = borne basse (intérêts seuls),S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,
+1518715,Mechanics Bancorp,1.0,finance_a_interet,0.40862465,non_conforme,R3 = borne basse (intérêts seuls),S4,EXCLUE,activité exclue et ratios non conformes : exclue par les deux filtres,True,True,False,finance_a_interet
+1519472,"SolarMax Technology, Inc.",0.0,,-0.48955446,non_conforme,R3 = borne basse (intérêts seuls),S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,
+1520048,Permianville Royalty Trust,0.0,,-1.9005606,indetermine,hors périmètre A3 : depot_absent_des_fsds,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+1522540,"Marqeta, Inc.",0.0,,-0.22620344,non_conforme,R3 non calculable,S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,
+1522767,MARIMED INC.,1.0,tabac,0.61034226,non_conforme,R3 = borne basse (intérêts seuls),S4,EXCLUE,activité exclue et ratios non conformes : exclue par les deux filtres,True,True,False,
+1524472,Xylem Inc.,1.0,armement,0.15094101,indetermine,R3 non calculable,S6,EXCLUE,"activité exclue détectée, données financières incomplètes",True,False,False,
+1530425,"Artisan Consumer Goods, Inc.",0.0,,-0.97123814,indetermine,"hors périmètre A3 : actifs_inferieurs_a_1,000,000",S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+1530721,Capri Holdings Ltd,0.0,,-0.22997403,non_conforme,R3 non calculable,S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,
+1533040,Phio Pharmaceuticals Corp.,0.0,,-0.7508687,non_conforme,R3 non calculable,S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,
+1538716,Oportun Financial Corp,1.0,finance_a_interet,0.31335545,non_conforme,R3 non calculable,S4,EXCLUE,activité exclue et ratios non conformes : exclue par les deux filtres,True,True,False,
+1543418,Trilogy Metals Inc.,0.0,,-3.372551,indetermine,R3 non calculable,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+1553788,"Endovia Health Sciences, Inc.",1.0,alcool,1.0897127,indetermine,"hors périmètre A3 : actifs_inferieurs_a_1,000,000",S6,EXCLUE,"activité exclue détectée, données financières incomplètes",True,False,False,alcool
+1555017,"Sky Century Investment, Inc.",0.0,,-2.4734373,indetermine,"hors périmètre A3 : actifs_inferieurs_a_1,000,000",S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+1556727,First Northwest Bancorp,1.0,finance_a_interet,1.7196385,non_conforme,R3 non calculable,S4,EXCLUE,activité exclue et ratios non conformes : exclue par les deux filtres,True,True,False,finance_a_interet
+1556739,"Thryv Holdings, Inc.",0.0,,-0.9808527,indetermine,R3 non calculable,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+1561921,"TELA Bio, Inc.",0.0,,-0.4396636,non_conforme,R3 non calculable,S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,
+1562088,"Duolingo, Inc.",0.0,,-1.1427578,conforme,R3 = borne basse (intérêts seuls),S1,CONFORME,aucune activité exclue et ratios conformes,False,False,True,
+1562151,"Crimson Wine Group, Ltd",1.0,alcool,0.19910431,indetermine,R3 non calculable,S6,EXCLUE,"activité exclue détectée, données financières incomplètes",True,False,False,alcool
+1562401,American Homes 4 Rent,1.0,finance_a_interet,0.022868633,non_conforme,R3 non calculable,S4,EXCLUE,activité exclue et ratios non conformes : exclue par les deux filtres,True,True,False,
+1563190,"Compass, Inc.",0.0,,-1.0670716,indetermine,R1 non calculable ; R3 non calculable,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+1563568,"AZIO AI HOLDINGS, INC.",1.0,armement,0.38767433,indetermine,R3 non calculable,S6,EXCLUE,"activité exclue détectée, données financières incomplètes",True,False,False,
+1563665,"Harvard Apparatus Regenerative Technology, Inc.",0.0,,-1.0884776,non_conforme,R3 = borne basse (intérêts seuls),S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,
+1564902,United Parks & Resorts Inc.,0.0,,-0.62264776,non_conforme,R3 non calculable,S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,jeux_de_hasard
+1567900,REALLOYS INC.,0.0,,-0.41505903,indetermine,R3 non calculable,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+1569187,"AH Realty Trust, Inc.",0.0,,-1.0966543,indetermine,hors périmètre A3 : instrument_non_ordinaire,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+1571949,"Intercontinental Exchange, Inc.",1.0,finance_a_interet,0.31712604,indetermine,R3 non calculable,S6,EXCLUE,"activité exclue détectée, données financières incomplètes",True,False,False,
+1579157,VINCE HOLDING CORP.,0.0,,-1.3655186,non_conforme,R3 non calculable,S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,
+1588978,PROCEPT BioRobotics Corp,0.0,,-0.13777053,indetermine,R3 non calculable,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+1590584,Civeo Corp,0.0,,-0.0032291412,non_conforme,R3 = borne basse (intérêts seuls),S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,
+1590895,"Caesars Entertainment, Inc.",1.0,jeux_de_hasard,1.4276427,non_conforme,R3 non calculable,S4,EXCLUE,activité exclue et ratios non conformes : exclue par les deux filtres,True,True,False,jeux_de_hasard
+1609253,California Resources Corp,0.0,,-0.15078843,non_conforme,R3 non calculable,S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,
+1610718,"Outdoor Specialty Products, Inc.",0.0,,-0.8940395,indetermine,"hors périmètre A3 : actifs_inferieurs_a_1,000,000",S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+1616000,"Xenia Hotels & Resorts, Inc.",1.0,finance_a_interet,0.12432265,non_conforme,R3 non calculable,S4,EXCLUE,activité exclue et ratios non conformes : exclue par les deux filtres,True,True,False,jeux_de_hasard
+1617406,Park Hotels & Resorts Inc.,1.0,alcool,1.4994012,non_conforme,R3 = borne basse (intérêts seuls),S4,EXCLUE,activité exclue et ratios non conformes : exclue par les deux filtres,True,True,False,jeux_de_hasard
+1622229,"Cogent Biosciences, Inc.",0.0,,-1.1333649,indetermine,R3 non calculable,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+1626115,PJT Partners Inc.,0.0,,-1.0295455,indetermine,R3 non calculable,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+1628808,Profound Medical Corp.,0.0,,-0.99991345,indetermine,R3 non calculable,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+1641614,CPI Card Group Inc.,1.0,finance_a_interet,0.28000855,non_conforme,R3 non calculable,S4,EXCLUE,activité exclue et ratios non conformes : exclue par les deux filtres,True,True,False,
+1651562,"Coursera, Inc.",0.0,,-0.22928905,non_conforme,R3 = borne basse (intérêts seuls),S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,
+1652044,Alphabet Inc.,1.0,jeux_de_hasard,0.66683996,indetermine,R3 non calculable,S6,EXCLUE,"activité exclue détectée, données financières incomplètes",True,False,False,
+1662774,IRulya Therapeutics Inc.,0.0,,-1.5555177,indetermine,R3 non calculable,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+1664710,"Keros Therapeutics, Inc.",0.0,,-0.13503289,non_conforme,R3 non calculable,S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,
+1668010,"Digital Brands Group, Inc.",0.0,,-0.5999586,indetermine,R3 non calculable,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+1675149,Alcoa Corp,0.0,,-0.947366,indetermine,R3 non calculable,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+1675644,"FVCBankcorp, Inc.",1.0,finance_a_interet,1.3553954,non_conforme,R3 non calculable,S4,EXCLUE,activité exclue et ratios non conformes : exclue par les deux filtres,True,True,False,finance_a_interet
+1678105,Caro Holdings Inc.,1.0,jeux_de_hasard,0.3603444,indetermine,"hors périmètre A3 : actifs_inferieurs_a_1,000,000",S6,EXCLUE,"activité exclue détectée, données financières incomplètes",True,False,False,
+1679273,"Lamb Weston Holdings, Inc.",0.0,,-0.008700609,non_conforme,R3 non calculable,S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,
+1679788,"Coinbase Global, Inc.",1.0,armement,0.3191421,indetermine,R3 non calculable,S6,EXCLUE,"activité exclue détectée, données financières incomplètes",True,False,False,
+1694617,"Royale Energy, Inc.",0.0,,-2.4836764,non_conforme,R3 = borne basse (intérêts seuls),S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,
+1697500,"Solaris Energy Infrastructure, Inc.",0.0,,-0.8654107,non_conforme,R3 = borne basse (intérêts seuls),S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,
+1699031,"GRAIL, Inc.",0.0,,-0.97909474,non_conforme,R3 = borne basse (intérêts seuls),S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,
+1702744,Simply Good Foods Co,0.0,,-0.51032925,conforme,R3 = borne basse (intérêts seuls),S1,CONFORME,aucune activité exclue et ratios conformes,False,False,True,
+1702924,"WRAP TECHNOLOGIES, INC.",1.0,armement,0.20449364,conforme,R3 = borne basse (intérêts seuls),S2,EXCLUE,"activité exclue détectée, ratios conformes : exclue par le seul filtre sémantique",True,False,False,armement
+1703056,ADT Inc.,1.0,finance_a_interet,0.023211002,non_conforme,R3 non calculable,S4,EXCLUE,activité exclue et ratios non conformes : exclue par les deux filtres,True,True,False,
+1705110,Angi Inc.,0.0,,-0.8071558,non_conforme,R3 non calculable,S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,
+1706431,"Vir Biotechnology, Inc.",0.0,,-1.0474648,non_conforme,R3 = borne basse (intérêts seuls),S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,
+1708035,Ecovyst Inc.,0.0,,-0.18117547,non_conforme,R3 non calculable,S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,
+1714174,Burford Capital Ltd,1.0,finance_a_interet,0.30545437,non_conforme,R3 non calculable,S4,EXCLUE,activité exclue et ratios non conformes : exclue par les deux filtres,True,True,False,
+1718224,"BT Brands, Inc.",0.0,,-1.3406761,non_conforme,R3 non calculable,S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,
+1721056,HOOPS SCOUTING USA,0.0,,-0.6916206,indetermine,"hors périmètre A3 : actifs_inferieurs_a_1,000,000",S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+1722684,"WYNDHAM HOTELS & RESORTS, INC.",0.0,,-0.31493366,non_conforme,R3 non calculable,S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,jeux_de_hasard
+1726445,"Seer, Inc.",0.0,,-1.6746349,non_conforme,R3 = borne basse (intérêts seuls),S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,
+1727196,Scholar Rock Holding Corp,0.0,,-0.28417397,indetermine,R3 non calculable,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+1736297,"Astera Labs, Inc.",1.0,armement,0.20502877,non_conforme,R3 = borne basse (intérêts seuls),S4,EXCLUE,activité exclue et ratios non conformes : exclue par les deux filtres,True,True,False,
+1741489,"Elvictor Group, Inc.",0.0,,-1.9342322,indetermine,R3 non calculable,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+1743725,"GRID DYNAMICS HOLDINGS, INC.",0.0,,-1.1353167,non_conforme,R3 non calculable,S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,
+1746109,Bank First Corp,1.0,finance_a_interet,0.86623204,non_conforme,R3 non calculable,S4,EXCLUE,activité exclue et ratios non conformes : exclue par les deux filtres,True,True,False,finance_a_interet
+1751783,"Rhinebeck Bancorp, Inc.",1.0,finance_a_interet,1.5411097,non_conforme,R3 = borne basse (intérêts seuls),S4,EXCLUE,activité exclue et ratios non conformes : exclue par les deux filtres,True,True,False,finance_a_interet
+1755347,Certiplex Corp,0.0,,-1.6143897,indetermine,"hors périmètre A3 : actifs_inferieurs_a_1,000,000",S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+1756180,"NOCERA, INC.",0.0,,-0.47043014,indetermine,hors périmètre A3 : dette_indeterminee,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+1758730,Tradeweb Markets Inc.,0.0,,-0.019879937,conforme,R3 = borne basse (intérêts seuls),S1,CONFORME,aucune activité exclue et ratios conformes,False,False,True,
+1759774,"Postal Realty Trust, Inc.",0.0,,-0.6681184,non_conforme,R3 = borne basse (intérêts seuls),S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,
+1761918,"Erasca, Inc.",0.0,,-0.71326375,indetermine,R3 non calculable,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+1770450,Xerox Holdings Corp,0.0,,-0.49173164,indetermine,hors périmètre A3 : instrument_non_ordinaire,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+1772720,SPRUCE POWER HOLDING CORP,1.0,finance_a_interet,0.04710293,non_conforme,R3 = borne basse (intérêts seuls),S4,EXCLUE,activité exclue et ratios non conformes : exclue par les deux filtres,True,True,False,
+1781162,Momentus Inc.,0.0,,-0.7522537,non_conforme,R3 = borne basse (intérêts seuls),S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,armement
+1782107,"Onconetix, Inc.",0.0,,-0.7199669,non_conforme,R1 non calculable ; R3 = borne basse (intérêts seuls),S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,
+1784254,Mediaco Holding Inc.,0.0,,-0.9262593,non_conforme,R3 non calculable,S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,
+1788060,"Voyager Technologies, Inc./TX",1.0,armement,0.40982032,non_conforme,R3 non calculable,S4,EXCLUE,activité exclue et ratios non conformes : exclue par les deux filtres,True,True,False,armement
+1788230,"IP STRATEGY HOLDINGS, INC.",1.0,alcool,2.9706721,indetermine,R3 non calculable,S6,EXCLUE,"activité exclue détectée, données financières incomplètes",True,False,False,alcool
+1790340,Immuneering Corp,0.0,,-1.4942744,non_conforme,R3 non calculable,S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,
+1792789,"DoorDash, Inc.",1.0,tabac,0.6310574,indetermine,R3 non calculable,S6,EXCLUE,"activité exclue détectée, données financières incomplètes",True,False,False,
+1794783,"SelectQuote, Inc.",1.0,jeux_de_hasard,0.6341783,non_conforme,R3 non calculable,S4,EXCLUE,activité exclue et ratios non conformes : exclue par les deux filtres,True,True,False,
+1795250,Sphere Entertainment Co.,0.0,,-0.19617593,indetermine,R3 non calculable,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+1795815,California BanCorp \ CA,1.0,finance_a_interet,1.3152536,non_conforme,R3 non calculable,S4,EXCLUE,activité exclue et ratios non conformes : exclue par les deux filtres,True,True,False,finance_a_interet
+1799011,Lucid Diagnostics Inc.,1.0,armement,0.2143079,non_conforme,R3 = borne basse (intérêts seuls),S4,EXCLUE,activité exclue et ratios non conformes : exclue par les deux filtres,True,True,False,
+1800637,"RYTHM, Inc.",0.0,,-0.5898543,non_conforme,R3 non calculable,S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,
+1802665,"Harmony Biosciences Holdings, Inc.",0.0,,-0.44419146,non_conforme,R3 non calculable,S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,
+1814215,"Nuburu, Inc.",1.0,armement,1.359527,indetermine,hors périmètre A3 : instrument_non_ordinaire,S6,EXCLUE,"activité exclue détectée, données financières incomplètes",True,False,False,
+1816431,Quantum-Si Inc,0.0,,-0.9818578,non_conforme,R3 = borne basse (intérêts seuls),S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,
+1817232,Global Gas Corp,0.0,,-0.07764399,indetermine,"hors périmètre A3 : actifs_inferieurs_a_1,000,000",S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+1819810,Redwire Corp,0.0,,-0.614119,indetermine,R3 non calculable,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,armement
+1819994,Rocket Lab Corp,0.0,,-0.37455636,indetermine,R3 non calculable,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,armement
+1822492,Hillman Solutions Corp.,0.0,,-1.4133632,non_conforme,R3 non calculable,S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,
+1825079,"Velo3D, Inc.",1.0,armement,1.1248225,indetermine,R3 non calculable,S6,EXCLUE,"activité exclue détectée, données financières incomplètes",True,False,False,
+1825088,"Dream Finders Homes, Inc.",0.0,,-0.31880385,non_conforme,R3 non calculable,S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,
+1826011,"Parabolic Technologies, Inc.",0.0,,-1.2255607,indetermine,hors périmètre A3 : instrument_non_ordinaire,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+1826660,Wetouch Technology Inc.,0.0,,-0.6873569,non_conforme,R3 = borne basse (intérêts seuls),S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,
+1826667,"TriSalus Life Sciences, Inc.",0.0,,-0.44045037,indetermine,hors périmètre A3 : instrument_non_ordinaire,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+1827899,Crown PropTech Acquisitions,1.0,finance_a_interet,0.90504825,indetermine,hors périmètre A3 : instrument_non_ordinaire,S6,EXCLUE,"activité exclue détectée, données financières incomplètes",True,False,False,
+1828105,Hippo Holdings Inc.,0.0,,-0.17837131,indetermine,R3 non calculable,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+1830043,Bumble Inc.,0.0,,-1.2850859,non_conforme,R3 non calculable,S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,
+1831915,"Cytek Biosciences, Inc.",0.0,,-0.6847946,conforme,R3 = borne basse (intérêts seuls),S1,CONFORME,aucune activité exclue et ratios conformes,False,False,True,
+1832038,"Invivyd, Inc.",0.0,,-0.31219465,non_conforme,R3 non calculable,S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,
+1833214,"SAB Biotherapeutics, Inc.",0.0,,-1.1632689,non_conforme,R3 non calculable,S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,
+1835385,"Marathon Bancorp, Inc. /MD/",1.0,finance_a_interet,1.44545,non_conforme,R3 non calculable,S4,EXCLUE,activité exclue et ratios non conformes : exclue par les deux filtres,True,True,False,finance_a_interet
+1836875,Nuvve Holding Corp.,0.0,,-1.1645973,non_conforme,R3 non calculable,S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,
+1837254,Functional Brands Inc.,1.0,alcool,0.11743665,non_conforme,R3 = borne basse (intérêts seuls),S4,EXCLUE,activité exclue et ratios non conformes : exclue par les deux filtres,True,True,False,
+1839140,Revium Rx.,0.0,,-0.89818466,indetermine,R3 non calculable,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+1840572,Lucky Strike Entertainment Corp,1.0,jeux_de_hasard,0.1592902,non_conforme,R3 non calculable,S4,EXCLUE,activité exclue et ratios non conformes : exclue par les deux filtres,True,True,False,
+1841666,APA Corp,0.0,,-1.14464,non_conforme,R3 non calculable,S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,
+1843165,LQR House Inc.,1.0,alcool,2.3471003,non_conforme,R1 non calculable ; R3 non calculable,S4,EXCLUE,activité exclue et ratios non conformes : exclue par les deux filtres,True,True,False,alcool
+1852019,IX Acquisition Corp.,0.0,,-0.9415538,indetermine,R3 non calculable,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+1856031,Vivid Seats Inc.,1.0,jeux_de_hasard,0.18661821,non_conforme,R3 non calculable,S4,EXCLUE,activité exclue et ratios non conformes : exclue par les deux filtres,True,True,False,jeux_de_hasard
+1860160,Firefly Aerospace Inc.,1.0,armement,1.5876325,non_conforme,R3 = borne basse (intérêts seuls),S4,EXCLUE,activité exclue et ratios non conformes : exclue par les deux filtres,True,True,False,armement
+1869198,"Life Time Group Holdings, Inc.",0.0,,-0.23838198,indetermine,R3 non calculable,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+1872292,Rainmaker Worldwide Inc.,0.0,,-1.6909236,indetermine,hors périmètre A3 : depot_absent_des_fsds,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,alcool
+1872789,Embecta Corp.,0.0,,-0.031524062,non_conforme,R3 non calculable,S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,
+1873923,Orion Properties Inc.,1.0,finance_a_interet,0.4202261,non_conforme,R3 non calculable,S4,EXCLUE,activité exclue et ratios non conformes : exclue par les deux filtres,True,True,False,
+1874097,Cyngn Inc.,0.0,,-1.1974968,non_conforme,R3 non calculable,S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,
+1882198,"ACE GREEN HOLDINGS, INC.",0.0,,-0.910874,indetermine,R1 non calculable ; R3 non calculable,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+1891101,BRC Inc.,1.0,tabac,0.14176571,indetermine,R3 non calculable,S6,EXCLUE,"activité exclue détectée, données financières incomplètes",True,False,False,alcool
+1894525,"Apimeds Pharmaceuticals US, Inc.",1.0,tabac,0.058059573,non_conforme,R3 non calculable,S4,EXCLUE,activité exclue et ratios non conformes : exclue par les deux filtres,True,True,False,
+1895262,Noble Corp plc,0.0,,-1.7757804,non_conforme,R3 non calculable,S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,
+1895618,GAXOS.AI INC.,0.0,,-0.8658476,non_conforme,R3 = borne basse (intérêts seuls),S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,
+1910139,Mobileye Global Inc.,0.0,,-0.24718058,indetermine,R3 non calculable,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+1912582,"Thunder Power Holdings, Inc.",0.0,,-1.2687172,indetermine,R3 non calculable,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+1918102,"DEEP FISSION, INC.",0.0,,-0.04349649,indetermine,R1 non calculable ; R2 non calculable ; R3 non calculable,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+1919246,Pelthos Therapeutics Inc.,0.0,,-0.516279,non_conforme,R3 = borne basse (intérêts seuls),S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,
+1931055,Medinotec Inc.,1.0,tabac,0.6178075,conforme,R3 = borne basse (intérêts seuls),S2,EXCLUE,"activité exclue détectée, ratios conformes : exclue par le seul filtre sémantique",True,False,False,
+1933414,"Mineralys Therapeutics, Inc.",0.0,,-0.61476177,indetermine,R3 non calculable,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+1937987,"Falcon's Beyond Global, Inc.",0.0,,-0.35755366,indetermine,hors périmètre A3 : instrument_non_ordinaire,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,jeux_de_hasard
+1949864,Mag Magna Corp,0.0,,-2.8901634,indetermine,"hors périmètre A3 : actifs_inferieurs_a_1,000,000",S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+1952073,Madison Square Garden Entertainment Corp.,1.0,jeux_de_hasard,0.32372737,conforme,R3 = borne basse (intérêts seuls),S2,EXCLUE,"activité exclue détectée, ratios conformes : exclue par le seul filtre sémantique",True,False,False,jeux_de_hasard
+1956439,Enhanced Group Inc.,0.0,,-0.4683138,indetermine,R1 non calculable ; R2 non calculable ; R3 non calculable,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,jeux_de_hasard
+1958086,Core Laboratories Inc. /DE/,0.0,,-1.0828855,indetermine,R3 non calculable,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+1967306,"Mercer Bancorp, Inc.",1.0,finance_a_interet,1.6280829,non_conforme,R3 non calculable,S4,EXCLUE,activité exclue et ratios non conformes : exclue par les deux filtres,True,True,False,finance_a_interet
+1970129,"LEGEND SPICES, INC.",0.0,,-0.53970504,indetermine,hors périmètre A3 : actifs_nuls_ou_absents,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+1981599,"Centuri Holdings, Inc.",0.0,,-1.8262413,indetermine,R3 non calculable,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+1989788,Guru App Factory Corp,0.0,,-0.77846,indetermine,hors périmètre A3 : actifs_nuls_ou_absents,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+1996192,"Quanome Technologies, Inc.",0.0,,-0.2560327,non_conforme,R3 = borne basse (intérêts seuls),S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,
+1997296,Medicus Pharma Ltd.,0.0,,-0.7438622,indetermine,hors périmètre A3 : instrument_non_ordinaire,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+1999001,Six Flags Entertainment Corporation/NEW,0.0,,-1.3243845,non_conforme,R3 non calculable,S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,
+2001184,"PACS Group, Inc.",0.0,,-0.14059544,indetermine,R3 non calculable,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+2009684,Seaport Entertainment Group Inc.,0.0,,-0.5676176,non_conforme,R3 non calculable,S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,jeux_de_hasard
+2017526,"Freenome, Inc.",0.0,,-0.2286396,indetermine,R3 non calculable,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+2019410,"Caris Life Sciences, Inc.",0.0,,-0.28930372,conforme,R3 = borne basse (intérêts seuls),S1,CONFORME,aucune activité exclue et ratios conformes,False,False,True,
+2019505,"Health In Tech, Inc.",0.0,,-0.26325423,conforme,R3 = borne basse (intérêts seuls),S1,CONFORME,aucune activité exclue et ratios conformes,False,False,True,
+2023554,Sandisk Corp,1.0,armement,0.22302854,conforme,R3 = borne basse (intérêts seuls),S2,EXCLUE,"activité exclue détectée, ratios conformes : exclue par le seul filtre sémantique",True,False,False,
+2028336,"New ERA Energy & Digital, Inc.",0.0,,-0.5152787,indetermine,hors périmètre A3 : instrument_non_ordinaire,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+2028707,"Merlin, Inc.",1.0,tabac,0.4303398,indetermine,R3 non calculable,S6,EXCLUE,"activité exclue détectée, données financières incomplètes",True,False,False,
+2038439,"VisionWave Holdings, Inc.",1.0,armement,1.0234133,indetermine,hors périmètre A3 : instrument_non_ordinaire,S6,EXCLUE,"activité exclue détectée, données financières incomplètes",True,False,False,
+2041610,Skydance Corp,1.0,jeux_de_hasard,0.0324589,non_conforme,R3 non calculable,S4,EXCLUE,activité exclue et ratios non conformes : exclue par les deux filtres,True,True,False,
+2051820,Mount Logan Capital Inc.,0.0,,-0.0142223835,indetermine,hors périmètre A3 : instrument_non_ordinaire,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+2052959,Lionsgate Studios Corp.,0.0,,-0.35709763,non_conforme,R3 = borne basse (intérêts seuls),S3,EXCLUE,"aucune activité exclue, ratios non conformes : exclue par le seul filtre financier",False,True,False,
+2068577,"Black Rock Coffee Bar, Inc.",1.0,alcool,0.10128057,indetermine,R3 non calculable,S6,EXCLUE,"activité exclue détectée, données financières incomplètes",True,False,False,
+2069604,"Park Dental Partners, Inc.",0.0,,-1.5691688,indetermine,hors périmètre A3 : depot_absent_des_fsds,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+2070849,"BillionToOne, Inc.",0.0,,-1.2205616,conforme,R3 = borne basse (intérêts seuls),S1,CONFORME,aucune activité exclue et ratios conformes,False,False,True,
+2071778,Fermi Inc.,0.0,,-0.5469549,indetermine,R3 non calculable,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+2078416,"Liberty Live Holdings, Inc.",0.0,,-2.095437,conforme,R3 = borne basse (intérêts seuls),S1,CONFORME,aucune activité exclue et ratios conformes,False,False,True,
+2079013,Hall Chadwick Acquisition Corp,0.0,,-0.22278404,indetermine,hors périmètre A3 : instrument_non_ordinaire,S5,À VÉRIFIER,"aucune activité exclue, données financières incomplètes",False,False,False,
+2086587,York Space Systems Inc.,1.0,armement,0.91147316,indetermine,hors périmètre A3 : depot_absent_des_fsds,S6,EXCLUE,"activité exclue détectée, données financières incomplètes",True,False,False,armement
+2090452,FG Imperii Acquisition Corp.,1.0,finance_a_interet,0.12102175,indetermine,"hors périmètre A3 : actifs_inferieurs_a_1,000,000",S6,EXCLUE,"activité exclue détectée, données financières incomplètes",True,False,False,
